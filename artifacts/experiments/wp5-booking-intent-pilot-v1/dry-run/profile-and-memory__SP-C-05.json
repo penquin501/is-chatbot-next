@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "wp5-booking-intent-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-runner-v1",
+  "experimentId": "wp5-booking-intent-pilot-v1",
+  "runId": "wp5-booking-intent-sp-c-05-profile-and-memory",
+  "callId": "wp5-booking-intent-sp-c-05-profile-and-memory__01__booking-intent",
+  "profileId": "SP-C-05",
+  "conditionId": "profile-and-memory",
+  "exposureId": "wp5-booking-intent-exposure-sp-c-05-v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "dryRun": true,
+    "runId": "wp5-booking-intent-sp-c-05-profile-and-memory",
+    "callId": "wp5-booking-intent-sp-c-05-profile-and-memory__01__booking-intent",
+    "profileSignals": [
+      "brands=toyota|honda",
+      "budgetMax=600000",
+      "transmission=automatic",
+      "exclude=hatchback"
+    ],
+    "memorySignals": [],
+    "exposureId": "wp5-booking-intent-exposure-sp-c-05-v1",
+    "candidateIds": [
+      "sp-c-05-car-1",
+      "sp-c-05-car-2",
+      "sp-c-05-car-3"
+    ],
+    "attempt": 1
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T04:42:06.920Z",
+  "updatedAt": "2026-07-30T04:42:06.920Z"
+}

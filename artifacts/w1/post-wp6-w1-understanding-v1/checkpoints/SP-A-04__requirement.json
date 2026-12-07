@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "00dbab71-6e38-422a-a753-e45a01c4d714",
+  "profileId": "SP-A-04",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-16T13:08:18.470Z",
+  "completedAt": "2026-11-16T13:08:26.882Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "เลขไมล์สำคัญกว่านะ"
+    },
+    {
+      "role": "assistant",
+      "content": "เข้าใจครับ เน้นเลขไมล์เป็นหลักได้เลย แล้วตั้งงบไว้ประมาณไหนครับ จะได้คัดรถให้ตรงช่วงราคาครับ"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"mileage\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"เลขไมล์สำคัญกว่านะ\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์มีความสำคัญมากกว่า แต่ไม่ได้ระบุปัจจัยที่นำมาเปรียบเทียบ\"},\"source\":\"explicit\",\"evidenceText\":\"เลขไมล์สำคัญกว่านะ\",\"reason\":\"เพิ่มเลขไมล์เป็นปัจจัยจัดอันดับที่ผู้ใช้ให้ความสำคัญ\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"mileage\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"เลขไมล์สำคัญกว่านะ\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์มีความสำคัญมากกว่า แต่ไม่ได้ระบุปัจจัยที่นำมาเปรียบเทียบ\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":{\"type\":\"relative\",\"emphasizedFactors\":[\"mileage\"],\"deemphasizedFactors\":[],\"complete\":false,\"evidenceText\":\"เลขไมล์สำคัญกว่านะ\",\"reason\":\"มีการเปรียบเทียบเชิงความสำคัญ แต่ไม่ระบุว่ามากกว่าปัจจัยใด\"},\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-A-04",
+    "understoodAssertions": [
+      "importance relation incomplete"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": false,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-A-04",
+    "fieldUnderstanding": {
+      "expected": 1,
+      "understood": 1,
+      "matched": 1,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 1,
+      "expected": 1,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": false,
+      "reasons": [
+        "unsupported_clarification_target"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

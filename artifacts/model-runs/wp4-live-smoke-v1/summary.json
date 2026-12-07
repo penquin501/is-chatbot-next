@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "model-run-summary-v1",
+  "experimentId": "wp4-live-smoke-v1",
+  "generatedAt": "2026-07-29T07:41:22.557Z",
+  "totals": {
+    "runs": 6,
+    "inputTokens": 269,
+    "outputTokens": 427,
+    "estimatedCostUsd": 0,
+    "estimatedCostThb": 0
+  },
+  "groups": [
+    {
+      "role": "advisor",
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "status": "success",
+      "runs": 2,
+      "averageLatencyMs": 3692.5,
+      "p95LatencyMs": 5311,
+      "inputTokens": 100,
+      "outputTokens": 201,
+      "estimatedCostUsd": 0,
+      "estimatedCostThb": 0
+    },
+    {
+      "role": "intent",
+      "provider": "ollama",
+      "model": "qwen2.5:7b-instruct",
+      "status": "success",
+      "runs": 1,
+      "averageLatencyMs": 5998,
+      "p95LatencyMs": 5998,
+      "inputTokens": 34,
+      "outputTokens": 3,
+      "estimatedCostUsd": 0,
+      "estimatedCostThb": 0
+    },
+    {
+      "role": "profile",
+      "provider": "ollama",
+      "model": "qwen2.5:7b-instruct",
+      "status": "success",
+      "runs": 1,
+      "averageLatencyMs": 1162,
+      "p95LatencyMs": 1162,
+      "inputTokens": 45,
+      "outputTokens": 28,
+      "estimatedCostUsd": 0,
+      "estimatedCostThb": 0
+    },
+    {
+      "role": "sales",
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "status": "success",
+      "runs": 2,
+      "averageLatencyMs": 6160.5,
+      "p95LatencyMs": 6636,
+      "inputTokens": 90,
+      "outputTokens": 195,
+      "estimatedCostUsd": 0,
+      "estimatedCostThb": 0
+    }
+  ]
+}

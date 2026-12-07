@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "wp5-phase-b-checkpoint-v2",
+  "runnerVersion": "wp5-phase-b-runner-v2",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "profileId": "SP-A-04",
+  "conditionId": "conditional-multi",
+  "runId": "wp5-b-sp-a-04-conditional-multi",
+  "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-A-04",
+  "status": "completed",
+  "calls": [
+    {
+      "callId": "wp5-b-sp-a-04-conditional-multi__01__advisor_selection",
+      "role": "advisor_selection",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "action": "clarify",
+        "specialists": [],
+        "reason": "ยังไม่ชัดเจนว่าผู้ใช้ต้องการให้น้ำหนักเลขไมล์มากกว่าเกณฑ์หรือปัจจัยใด จึงยังไม่ควรจัดอันดับใหม่",
+        "clarification": "คุณต้องการให้เราให้น้ำหนักเลขไมล์มากกว่าราคา สภาพรถ หรือปัจจัยอื่นในการจัดอันดับรถใช่หรือไม่?"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:49:51.059Z",
+      "completedAt": "2026-07-29T13:49:52.983Z"
+    }
+  ],
+  "createdAt": "2026-07-29T13:49:51.025Z",
+  "updatedAt": "2026-07-29T13:49:52.985Z"
+}

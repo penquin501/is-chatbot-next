@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "47bc6714-3009-4c97-8a70-e3c8ecc47489",
+  "profileId": "SP-R-04",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T12:56:49.008Z",
+  "completedAt": "2026-07-29T12:57:24.476Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่ อยากได้รถกระบะไว้ขนของ งบไม่เกิน 700,000"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"update\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": 600000,\n      \"value\": 700000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 700,000\",\n      \"reason\": \"User updates maximum budget from 600,000 to 700,000 THB\"\n    },\n    {\n      \"operation\": \"update\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": [\"sedan\"],\n      \"value\": [\"pickup\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถกระบะไว้ขนของ\",\n      \"reason\": \"User changes preferred body type from sedan to pickup for carrying goods\"\n    },\n    {\n      \"operation\": \"remove\",\n      \"field\": \"preferredBrands\",\n      \"previousValue\": [\"toyota\"],\n      \"value\": [],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไม่เอาแบบเดิมแล้ว\",\n      \"reason\": \"User explicitly states not to keep previous preference, removing Toyota as preferred brand\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ขนของ\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถกระบะไว้ขนของ\",\n      \"reason\": \"User states the vehicle will be used for carrying goods\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [\n    {\n      \"factor\": \"body_type\",\n      \"expectedValue\": \"pickup\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถกระบะไว้ขนของ\",\n      \"reason\": \"User requires a pickup truck specifically for transporting goods\"\n    }\n  ],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 700000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\"pickup\"],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-R-04",
+    "understoodAssertions": [
+      "confirmed reset",
+      "bodyType=pickup",
+      "budgetMax=700000",
+      "usageContext=cargo"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-R-04",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 4,
+      "matched": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

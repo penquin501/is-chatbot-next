@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "wp5-phase-c-checkpoint-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "runId": "wp5-c-sp-r-04-profile-and-memory",
+  "callId": "wp5-c-sp-r-04-profile-and-memory__01__personalization",
+  "profileId": "SP-R-04",
+  "conditionId": "profile-and-memory",
+  "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-04",
+  "candidateExposureKey": "wp5-c-candidates:SP-R-04:v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "dryRun": true,
+    "runId": "wp5-c-sp-r-04-profile-and-memory",
+    "callId": "wp5-c-sp-r-04-profile-and-memory__01__personalization",
+    "profileSignals": [
+      "previous_family_profile"
+    ],
+    "memorySignals": [
+      "historical_evidence_only"
+    ],
+    "candidateExposureKey": "wp5-c-candidates:SP-R-04:v1",
+    "attempt": 1
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-29T15:03:44.252Z",
+  "updatedAt": "2026-07-29T15:03:44.252Z"
+}

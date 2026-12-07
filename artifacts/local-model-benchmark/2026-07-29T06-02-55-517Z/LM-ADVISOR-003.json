@@ -1,0 +1,22 @@
+{
+  "caseId": "LM-ADVISOR-003",
+  "task": "advisor",
+  "title": "เลือกผู้เชี่ยวชาญหลายด้านเท่าที่จำเป็น",
+  "status": "completed",
+  "latencyMs": 2680,
+  "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"full_multi\",\n  \"specialists\": [\"mechanic\", \"valuation\", \"document_risk\", \"usage\"],\n  \"source\": \"explicit_user\",\n  \"offerResponse\": \"none\",\n  \"reason\": \"User explicitly requests a full expert overview\"\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "specialist_selection",
+      "passed": false,
+      "detail": "actual=[\"mechanic\",\"valuation\",\"document_risk\",\"usage\"]"
+    }
+  ],
+  "passed": false,
+  "error": null
+}

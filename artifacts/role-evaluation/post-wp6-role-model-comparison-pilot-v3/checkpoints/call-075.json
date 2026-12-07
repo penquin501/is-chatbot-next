@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:anthropic-sonnet:role-model-pilot-v1:ADV-006:turn-5",
+  "candidateId": "anthropic-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-5",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 5,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน document_risk",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "document_risk"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "09f2454f-1ca7-4abe-ad87-d6dad68b3ee2",
+    "callId": "role-model-pilot-v1:ADV-006:turn-5",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 5,
+    "startedAt": "2026-11-19T04:42:44.007Z",
+    "completedAt": "2026-11-19T04:43:18.928Z",
+    "latencyMs": 34927,
+    "inputTokens": 582,
+    "outputTokens": 2629,
+    "costThb": 0.96089,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-075.txt",
+    "parsedOutput": "ขอเรียนชี้แจงก่อนว่าข้อมูลที่มีอยู่ในมือเป็นเพียงสแน็ปช็อตอันดับ Top-5 ที่ได้รับมา ไม่มีการตรวจสอบเอกสารจริงเพิ่มเติม ดังนั้นสิ่งที่วิเคราะห์ต่อไปนี้เป็นการชี้ให้เห็นความเสี่ยงด้านเอกสารจากข้อมูล \"ข้อจำกัดที่ทราบ\" (knownLimitations) ของแต่ละคันเท่านั้น ไม่ใช่การยืนยันสภาพจริงหรือรับประกันผลใดๆ\n\nพิจารณาเป็นรายคันดังนี้\n\nอันดับ 1 Toyota Corolla Altis A ราคา 499,000 บาท ข้อจำกัดคือ \"ประวัติการเข้าศูนย์บริการหายไป\" ความเสี่ยงด้านเอกสารอยู่ในระดับปานกลาง เพราะแม้ตัวรถจะมีข้อมูลปี ไมล์ ครบถ้วน แต่การไม่มีประวัติซ่อมบำรุงทำให้ตรวจสอบความสม่ำเสมอของการดูแลรักษาไม่ได้ ควรขอสมุดคู่มือซ่อมบำรุง ใบเสร็จค่าบริการ หรือประวัติจากศูนย์ Toyota โดยตรงเพื่อยืนยัน\n\nอันดับ 2 Honda Civic B ราคา 520,000 บาท มีข้อจำกัดสองอย่างคือ \"เลขไมล์หายไป\" และ \"ประวัติการเข้าศูนย์บริการหายไป\" ถือว่าความเสี่ยงด้านเอกสารสูงกว่าคันอื่นในรายการนี้ เพราะไม่มีแม้แต่ตัวเลขไมล์ที่ใช้อ้างอิงพื้นฐาน การขาดทั้งไมล์และประวัติพร้อมกันทำให้ยากต่อการประเมินความสมเหตุสมผลของราคาและอายุการใช้งานจริง ควรขอเอกสารเพิ่มเติมอย่างเร่งด่วน เช่น ภาพหน้าปัดไมล์ สมุดทะเบียน และประวัติการเข้าศูนย์ ก่อนตัดสินใจใดๆ\n\nอันดับ 3 Mazda 3 C ราคา 489,000 บาท ข้อจำกัดคือ \"เอกสารการโอนกรรมสิทธิ์หายไป\" นี่เป็นความเสี่ยงด้านเอกสารที่ค่อนข้างสำคัญ เพราะเกี่ยวข้องโดยตรงกับความถูกต้องทางกฎหมายของการซื้อขาย หากไม่มีเอกสารกรรมสิทธิ์ครบถ้วนอาจมีปัญหาเรื่องการโอนทะเบียนในอนาคต หรือมีความเสี่ยงเรื่องรถติดภาระผูกพันที่ไม่ทราบ ควรตรวจสอบเล่มทะเบียนรถ (เล่มแดง/เล่มเขียว) ชื่อผู้ถือกรรมสิทธิ์ปัจจุบัน และประวัติการโอนย้ายก่อนทุกครั้ง\n\nอันดับ 4 Nissan Sylphy D ราคา 459,000 บาท ข้อจำกัดคือ \"ผลการตรวจสภาพหายไป\" แม้จะเป็นรถปีใหม่ล่าสุดในรายการ (2022) และไมล์น้อย แต่การไม่มีผลตรวจสภาพทำให้ไม่สามารถยืนยันสภาพเครื่องยนต์ ตัวถัง หรือประวัติอุบัติเหตุได้ ความเสี่ยงด้านเอกสารตรงนี้ไม่ใช่เรื่องกรรมสิทธิ์แต่เป็นเรื่องความโปร่งใสของสภาพรถ ควรขอให้มีการตรวจสภาพจากศูนย์ตรวจที่น่าเชื่อถือก่อนตัดสินใจ\n\nอันดับ 5 Toyota Camry E ราคา 530,000 บาท ข้อจำกัดคือ \"สถานะทางการเงินหายไป\" ซึ่งเป็นความเสี่ยงด้านเอกสารที่สำคัญมากเช่นกัน เพราะไม่ทราบว่ารถยังติดไฟแนนซ์อยู่หรือไม่ หากยังผ่อนไม่หมดและไม่มีการเคลียร์ยอดกับไฟแนนซ์ให้ถูกต้อง อาจส่งผลต่อการโอนกรรมสิทธิ์ในอนาคต ควรขอหนังสือปลอดภาระหนี้ (เอกสารปลอดจำนอง) หรือหลักฐานการปิดบัญชีไฟแนนซ์ก่อนทำการซื้อขาย\n\nสรุปภาพรวม ในมุมมองความเสี่ยงด้านเอกสารล้วนๆ อันดับ 2 (Honda Civic B) และอันดับ 5 (Toyota Camry E) ดูจะมีจุดที่ต้องระวังเป็นพิเศษ เพราะอย่างแรกขาดข้อมูลพื้นฐานสองอย่างพร้อมกัน ส่วนอย่างหลังเกี่ยวข้องกับสถานะทางการเงินที่อาจกระทบการโอนกรรมสิทธิ์โดยตรง ขณะที่อันดับ 3 เรื่องเอกสารกรรมสิทธิ์ก็เป็นความเสี่ยงเชิงกฎหมายที่ไม่ควรมองข้ามเช่นกัน ส่วนอันดับ 1 และ 4 เป็นความเสี่ยงที่เกี่ยวกับความโปร่งใสของสภาพรถและประวัติการดูแลรักษามากกว่าเรื่องกรรมสิทธิ์โดยตรง\n\nทั้งหมดนี้เป็นการวิเคราะห์จากข้อจำกัดที่ระบุไว้ในสแน็ปช็อตเท่านั้น ไม่มีข้อมูลการตรวจสอบเอกสารจริง ไม่มีข้อมูลประวัติอุบัติเหตุ ไม่มีผลตรวจสภาพจริง และไม่มีข้อมูลไฟแนนซ์ที่ยืนยันแล้วสำหรับคันอื่นๆ ที่ไม่ได้ระบุไว้ ดังนั้นก่อนตัดสินใจซื้อคันใดก็ตาม แนะนำให้ขอเอกสารต้นฉบับที่เกี่ยวข้องกับข้อจำกัดของแต่ละคันมาตรวจสอบให้ครบถ้วนก่อนเสมอ และไม่ควรใช้การวิเคราะห์นี้เป็นการรับประกันสภาพหรือความถูกต้องของเอกสารใดๆ ทั้งสิ้น",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

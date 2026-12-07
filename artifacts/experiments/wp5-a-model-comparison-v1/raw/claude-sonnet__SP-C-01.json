@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "505a99c5-ae08-4b58-8953-123ec8633ac2",
+  "profileId": "SP-C-01",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:23:54.034Z",
+  "completedAt": "2026-07-29T12:24:21.375Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง อยากได้รถขึ้นลงง่าย ใส่ของได้ งบไม่เกิน 800,000"
+    },
+    {
+      "role": "assistant",
+      "content": "เข้าใจเลยครับ แบบนี้น่าจะเหมาะกับรถประเภทเอสยูวีหรือครอบครัวที่นั่งสูงหน่อย ขึ้นลงสบาย ไม่ทราบว่าพี่เล็งแบรนด์ไหนไว้ในใจบ้างไหมครับ หรือเปิดกว้างเลย?"
+    }
+  ],
+  "rawExtractionResponse": "```json\n{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 800000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 800,000\",\n      \"reason\": \"User explicitly set a maximum budget.\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"บ้านมีเด็กกับผู้สูงอายุ\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"บ้านมีเด็กกับผู้สูงอายุ\",\n      \"reason\": \"User states household composition relevant to car needs.\"\n    },\n    {\n      \"value\": \"ใช้รับส่งทุกวัน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้รับส่งทุกวัน\",\n      \"reason\": \"User describes daily usage pattern for pickup/drop-off.\"\n    },\n    {\n      \"value\": \"ออกต่างจังหวัดเดือนละสองครั้ง\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ออกต่างจังหวัดเดือนละสองครั้ง\",\n      \"reason\": \"User describes periodic out-of-town travel usage.\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"รถขึ้นลงง่าย\",\n      \"rawWeight\": null,\n      \"importance\": \"unclear\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถขึ้นลงง่าย\",\n      \"reason\": \"User expresses a want for easy entry/exit, likely for elderly/children, but no ranking given.\"\n    },\n    {\n      \"factor\": \"ใส่ของได้\",\n      \"rawWeight\": null,\n      \"importance\": \"unclear\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใส่ของได้\",\n      \"reason\": \"User expresses a want for cargo capacity, no ranking given.\"\n    }\n  ],\n  \"importanceResolution\": \"unresolved\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 800000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}\n```",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-01",
+    "understoodAssertions": [
+      "budgetMax=800000",
+      "usageContext=family+long-distance",
+      "accessibility and cargo preferences"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": false,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-01",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": false,
+      "reasons": [
+        "unsupported_clarification_target"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

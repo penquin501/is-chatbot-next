@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-S-04",
+  "turnIndex": 1,
+  "input": "หารถคันเล็กขับในเมือง จอดง่าย เกียร์ออโต้ งบประมาณ 350,000 บาท",
+  "expected": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

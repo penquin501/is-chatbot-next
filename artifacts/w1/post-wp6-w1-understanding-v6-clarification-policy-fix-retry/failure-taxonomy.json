@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "w1-targeted-attribution-taxonomy-v2",
+  "sourceReport": "report.json",
+  "providerRerun": true,
+  "scope": {
+    "caseType": "requirement_only",
+    "profiles": ["SP-C-01", "SP-A-03", "SP-A-04", "SP-H-03", "SP-R-02"]
+  },
+  "failures": [],
+  "summary": {
+    "targetCases": 5,
+    "rawTargetSupported": 5,
+    "fallbackApplied": 0,
+    "finalContractPassed": 5,
+    "technicalOrQualityFailures": 0
+  },
+  "interpretation": "The shared clarification policy fix produced raw provider questions that matched all five locked targets. The earlier v5 SP-C-01 malformed extraction is preserved as diagnostic evidence; v6 is the completed retry within the same approved scope."
+}

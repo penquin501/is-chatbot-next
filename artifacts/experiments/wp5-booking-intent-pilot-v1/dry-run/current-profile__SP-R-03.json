@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "wp5-booking-intent-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-runner-v1",
+  "experimentId": "wp5-booking-intent-pilot-v1",
+  "runId": "wp5-booking-intent-sp-r-03-current-profile",
+  "callId": "wp5-booking-intent-sp-r-03-current-profile__01__booking-intent",
+  "profileId": "SP-R-03",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-booking-intent-exposure-sp-r-03-v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "dryRun": true,
+    "runId": "wp5-booking-intent-sp-r-03-current-profile",
+    "callId": "wp5-booking-intent-sp-r-03-current-profile__01__booking-intent",
+    "profileSignals": [
+      "existing_confirmed_profile"
+    ],
+    "memorySignals": [],
+    "exposureId": "wp5-booking-intent-exposure-sp-r-03-v1",
+    "candidateIds": [
+      "sp-r-03-car-1",
+      "sp-r-03-car-2",
+      "sp-r-03-car-3"
+    ],
+    "attempt": 1
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T04:42:06.919Z",
+  "updatedAt": "2026-07-30T04:42:06.919Z"
+}

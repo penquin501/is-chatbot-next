@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "w1-targeted-attribution-taxonomy-v1",
+  "sourceReport": "report.json",
+  "providerRerun": true,
+  "scope": {
+    "caseType": "requirement_only",
+    "profiles": ["SP-C-01", "SP-A-03", "SP-A-04", "SP-H-03", "SP-R-02"]
+  },
+  "failures": [
+    {
+      "profileId": "SP-C-01",
+      "failureClass": "raw_sales_question_missed_locked_target",
+      "fallbackApplied": true
+    },
+    {
+      "profileId": "SP-A-04",
+      "failureClass": "raw_sales_question_missed_locked_target",
+      "fallbackApplied": true
+    },
+    {
+      "profileId": "SP-H-03",
+      "failureClass": "raw_sales_question_missed_locked_target",
+      "fallbackApplied": true
+    },
+    {
+      "profileId": "SP-R-02",
+      "failureClass": "raw_sales_question_missed_locked_target",
+      "fallbackApplied": true
+    }
+  ],
+  "summary": {
+    "targetCases": 5,
+    "rawTargetSupported": 1,
+    "fallbackApplied": 4,
+    "finalContractPassed": 5
+  },
+  "interpretation": "The raw provider sales-question target passed 1/5 cases. The deterministic locked-target guard recovered the other 4 cases, so final contract output passed 5/5. These are raw-model attribution findings, not evidence that the final W1 contract failed."
+}

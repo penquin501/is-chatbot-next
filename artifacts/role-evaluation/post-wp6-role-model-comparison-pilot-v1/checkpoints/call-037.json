@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-astra:role-model-pilot-v1:REQ-003:turn-3",
+  "candidateId": "openai-astra",
+  "provider": "openai",
+  "model": "gpt-6-astra",
+  "call": {
+    "callId": "role-model-pilot-v1:REQ-003:turn-3",
+    "itemId": "REQ-003",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "turnIndex": 3,
+    "modelInput": {
+      "userMessage": "และงบยังไม่เกิน 600,000 บาทเหมือนเดิม",
+      "currentState": {
+        "budgetMax": 600000,
+        "yearMin": 2018,
+        "maxMileage": 40000,
+        "preferredBrands": [
+          "toyota"
+        ]
+      }
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "outputMode": "strict_json",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "provider_failure",
+      "errorCode": "unsupported_value",
+      "errorStatus": 400
+    },
+    {
+      "attempt": 2,
+      "status": "provider_failure",
+      "errorCode": "unsupported_value",
+      "errorStatus": 400
+    }
+  ],
+  "result": {
+    "runId": "3cdf8e36-f44d-431d-ad2d-eefd287e8078",
+    "callId": "role-model-pilot-v1:REQ-003:turn-3",
+    "itemId": "REQ-003",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6-astra",
+    "runtimeRole": "profile",
+    "repeatIndex": 0,
+    "turnIndex": 3,
+    "startedAt": "2026-11-18T14:32:45.128Z",
+    "completedAt": "2026-11-18T14:32:46.288Z",
+    "latencyMs": 710,
+    "inputTokens": null,
+    "outputTokens": null,
+    "costThb": null,
+    "technicalStatus": "transport_failure",
+    "rawOutputRef": null,
+    "parsedOutput": null,
+    "deterministicChecks": [],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "technical_failure",
+    "decisionReasons": [
+      "transport_failure: unsupported_value"
+    ]
+  }
+}

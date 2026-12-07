@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "31d5f89f-ce75-4f06-b229-fa6b5cff780c",
+  "profileId": "SP-A-04",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-07-29T12:48:04.775Z",
+  "completedAt": "2026-07-29T12:48:10.263Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "เลขไมล์สำคัญกว่านะ"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"changes\":[{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"high\",\"source\":\"explicit\",\"evidenceText\":\"เลขไมล์สำคัญกว่านะ\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์มีความสำคัญมากกว่า แต่ไม่ได้ระบุปัจจัยที่นำมาเปรียบเทียบ\"}],\"source\":\"explicit\",\"evidenceText\":\"เลขไมล์สำคัญกว่านะ\",\"reason\":\"เพิ่มความสำคัญของเลขไมล์ตามที่ผู้ใช้ระบุ\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"high\",\"source\":\"explicit\",\"evidenceText\":\"เลขไมล์สำคัญกว่านะ\",\"reason\":\"ผู้ใช้ให้ความสำคัญกับเลขไมล์มากกว่า แต่ไม่ได้ระบุปัจจัยที่เปรียบเทียบ\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":{\"type\":\"relative\",\"emphasizedFactors\":[\"เลขไมล์\"],\"deemphasizedFactors\":[],\"complete\":false,\"evidenceText\":\"เลขไมล์สำคัญกว่านะ\",\"reason\":\"มีการระบุความสำคัญเชิงเปรียบเทียบ แต่ไม่ทราบปัจจัยอีกด้าน\"},\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": {
+    "name": "SyntaxError",
+    "message": "Expected ',' or '}' after property value in JSON at position 319 (line 1 column 320)"
+  },
+  "observation": {
+    "profileId": "SP-A-04",
+    "understoodAssertions": [],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": false,
+      "resolvedBeforeMutation": false
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": true
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-A-04",
+    "fieldUnderstanding": {
+      "expected": 1,
+      "understood": 0,
+      "matched": 0,
+      "precision": 1,
+      "recall": 0,
+      "f1": 0,
+      "missing": [
+        "importance relation incomplete"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 0,
+      "expected": 1,
+      "ratio": 0
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": false,
+      "count": 0,
+      "pass": false,
+      "reasons": [
+        "missing_required_clarification",
+        "mutated_before_clarification_resolved"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

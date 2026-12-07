@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "a87af177-deb7-4154-867d-43fabcd7cb92",
+  "profileId": "SP-A-01",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-07-29T09:28:53.576Z",
+  "completedAt": "2026-07-29T09:28:56.093Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "40000"
+    },
+    {
+      "role": "assistant",
+      "content": "ตัวเลข 40,000 ที่แจ้ง หมายถึงงบประมาณ 40,000 บาท หรือเลขไมล์ 40,000 กม. ครับ?"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"no_change\",\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-A-01",
+    "understoodAssertions": [
+      "numeric meaning unresolved"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": true
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-A-01",
+    "fieldUnderstanding": {
+      "expected": 1,
+      "understood": 1,
+      "matched": 1,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 1,
+      "expected": 1,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

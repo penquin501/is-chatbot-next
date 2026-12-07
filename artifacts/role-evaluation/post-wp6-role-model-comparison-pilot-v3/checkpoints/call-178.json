@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:google-next-flash-latest:role-model-pilot-v1:ADV-006:turn-3",
+  "candidateId": "google-next-flash-latest",
+  "provider": "google",
+  "model": "gemini-3.8-flash",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-3",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 3,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน mechanic",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "mechanic"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "7b3988a1-cfdf-4e10-9947-65584a4ac0eb",
+    "callId": "role-model-pilot-v1:ADV-006:turn-3",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "google",
+    "model": "gemini-3.8-flash",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 3,
+    "startedAt": "2026-11-19T05:23:59.196Z",
+    "completedAt": "2026-11-19T05:24:20.181Z",
+    "latencyMs": 20995,
+    "inputTokens": 382,
+    "outputTokens": 662,
+    "costThb": 0.19383,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-178.txt",
+    "parsedOutput": "ในการประเมินทางด้านช่างยนต์สำหรับรถทั้ง 5 คันตามข้อมูลที่มี มีข้อสังเกตและข้อควรพิจารณาดังนี้\n\nToyota Corolla Altis ปี 2021 เลขไมล์ 41,000 กิโลเมตร มีประเด็นสำคัญคือไม่มีประวัติการเข้ารับบริการ ในทางกลไกแม้เลขไมล์จะไม่สูงมาก แต่การไม่ทราบประวัติทำให้ต้องตรวจสอบว่ามีการเปลี่ยนถ่ายน้ำมันเครื่อง น้ำมันเกียร์ และของเหลวต่างๆ ตามระยะหรือไม่ รวมถึงต้องตรวจดูสภาพการสึกหรอของผ้าเบรกและยางรถยนต์\n\nHonda Civic ปี 2020 มีข้อจำกัดที่ไม่มีข้อมูลเลขไมล์และไม่มีประวัติการเข้ารับบริการ ถือว่ามีความไม่แน่นอนด้านสภาพเครื่องยนต์และระบบส่งกำลังมากที่สุดในกลุ่ม ในเชิงช่างจำเป็นต้องให้ผู้เชี่ยวชาญตรวจสอบการสึกหรอจริงของอุปกรณ์ เช่น สภาพจานเบรก แป้นเหยียบ ยางแท่นเครื่อง รวมถึงตรวจเช็กระบบอิเล็กทรอนิกส์และประวัติในกล่องควบคุมเพื่อประเมินการใช้งานจริง\n\nMazda 3 ปี 2019 เลขไมล์ 58,000 กิโลเมตร แม้ข้อจำกัดที่ระบุคือขาดเอกสารความเป็นเจ้าของซึ่งเป็นเรื่องทางทะเบียน แต่ในด้านกลไกด้วยระยะทางระดับนี้ ควรตรวจเช็กระบบช่วงล่าง โช้คอัพ บูชยาง ลูกหมาก และการทำงานของระบบส่งกำลังว่ามีอาการกระตุกหรือเสียงผิดปกติหรือไม่\n\nNissan Sylphy ปี 2022 เลขไมล์ 35,000 กิโลเมตร เป็นรถปีใหม่และมีเลขไมล์น้อยที่สุด แต่มีข้อจำกัดคือขาดผลการตรวจสภาพ ทำให้ไม่สามารถยืนยันความสมบูรณ์ของโครงสร้างหรือเครื่องยนต์ได้ ในทางเทคนิคต้องนำรถขึ้นแท่นยกเพื่อตรวจดูใต้ท้องรถ รอยรั่วซึมของของเหลว และตรวจสอบโครงสร้างว่าเคยมีอุบัติเหตุหรือน้ำท่วมมาก่อนหรือไม่\n\nToyota Camry ปี 2018 เลขไมล์ 72,000 กิโลเมตร มีเลขไมล์และอายุรถมากที่สุดในกลุ่ม แม้ข้อจำกัดที่แจ้งคือเรื่องสถานะไฟแนนซ์ แต่ในมุมของช่าง รถอายุระดับนี้และผ่านการใช้งานมาระยะหนึ่ง ควรเน้นตรวจเช็กชิ้นส่วนประเภทยาง ซีลกันน้ำมัน ระบบระบายความร้อน และหม้อน้ำ ซึ่งอาจเริ่มเสื่อมสภาพตามอายุการใช้งาน\n\nข้อแนะนำในทางปฏิบัติต่อไปคือ ควรนำเครื่องมือสแกนระบบ OBD ตรวจสอบโค้ดความผิดปกติของระบบเครื่องยนต์และระบบไฟฟ้าของรถทุกคัน ตรวจวัดความหนาของสีเพื่อดูรอยซ่อมตัวถัง และทำการทดลองขับเพื่อทดสอบการเปลี่ยนเกียร์ ระบบเบรก และระบบบังคับเลี้ยว ทั้งนี้ข้อมูลข้างต้นเป็นเพียงการวิเคราะห์เบื้องต้นจากข้อมูลที่มี ไม่สามารถรับประกันสภาพจริงของตัวรถได้ และควรมีการตรวจสภาพจริงอย่างละเอียดก่อนตัดสินใจ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

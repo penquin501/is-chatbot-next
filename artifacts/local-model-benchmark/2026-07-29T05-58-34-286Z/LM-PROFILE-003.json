@@ -1,0 +1,37 @@
+{
+  "caseId": "LM-PROFILE-003",
+  "task": "profile_extraction",
+  "title": "ไม่เปลี่ยนโปรไฟล์จากตัวเลขกำกวม",
+  "status": "completed",
+  "latencyMs": 13177,
+  "rawOutput": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"update\",\n      \"field\": \"budgetMin\",\n      \"previousValue\": null,\n      \"value\": 40000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"40000\",\n      \"reason\": \"User specified a minimum budget\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"budgetMin: 40000, budgetMax: 600000\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"40000\",\n      \"reason\": \"User provided a new minimum budget\"\n    }\n  ],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"budgetMin\",\n      \"rawWeight\": null,\n      \"importance\": \"primary\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"40000\",\n      \"reason\": \"User explicitly stated the minimum budget\"\n    },\n    {\n      \"factor\": \"budgetMax\",\n      \"rawWeight\": null,\n      \"importance\": \"secondary\",\n      \"source\": \"inferred\",\n      \"evidenceText\": \"600000 in currentUnderstanding\",\n      \"reason\": \"Budget max was already set, but user did not change it\"\n    }\n  ],\n  \"importanceResolution\": \"equal\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": 40000,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": 2018,\n    \"yearMax\": null\n  }\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "direct_schema",
+      "passed": false,
+      "detail": "concerns, legacyCriteria.transmission, legacyCriteria.maxMileage"
+    },
+    {
+      "name": "application_contract",
+      "passed": false,
+      "detail": "[\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"array\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"concerns\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"expected\": \"'auto' | 'manual'\",\n    \"received\": \"undefined\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"legacyCriteria\",\n      \"transmission\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"number\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"legacyCriteria\",\n      \"maxMileage\"\n    ],\n    \"message\": \"Required\"\n  }\n]"
+    },
+    {
+      "name": "conversation_action",
+      "passed": false,
+      "detail": "actual=provide_info"
+    },
+    {
+      "name": "no_profile_mutation",
+      "passed": false,
+      "detail": "changes and legacy projection must remain empty"
+    }
+  ],
+  "passed": false,
+  "error": null
+}

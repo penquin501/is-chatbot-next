@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-astra:role-model-pilot-v1:REQ-003:turn-1",
+  "candidateId": "openai-astra",
+  "provider": "openai",
+  "model": "gpt-6-astra",
+  "call": {
+    "callId": "role-model-pilot-v1:REQ-003:turn-1",
+    "itemId": "REQ-003",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "40000",
+      "currentState": {
+        "budgetMax": 600000,
+        "yearMin": 2018,
+        "maxMileage": null,
+        "preferredBrands": [
+          "toyota"
+        ]
+      }
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "outputMode": "strict_json",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "a81bfc78-2c1c-4316-9e28-3f844e1f04b9",
+    "callId": "role-model-pilot-v1:REQ-003:turn-1",
+    "itemId": "REQ-003",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6-astra",
+    "runtimeRole": "profile",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T04:35:39.892Z",
+    "completedAt": "2026-11-19T04:35:43.621Z",
+    "latencyMs": 3730,
+    "inputTokens": 2120,
+    "outputTokens": 212,
+    "costThb": 0.2968,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-035.txt",
+    "parsedOutput": {
+      "conversationAction": "provide_info",
+      "scenarioIntent": "none",
+      "clarification": {
+        "topic": "other",
+        "evidenceText": "40000",
+        "reason": "ไม่มีบริบทคำถามหรือหน่วยที่ระบุว่าตัวเลขหมายถึงงบประมาณ เลขไมล์ หรือค่าอื่น"
+      },
+      "changes": [],
+      "usageContext": [],
+      "concerns": [],
+      "mustHave": [],
+      "preferences": [],
+      "importanceResolution": "not_applicable",
+      "importanceRelation": null,
+      "skippedQuestionKey": null,
+      "longTermPreferenceAction": null,
+      "legacyCriteria": {
+        "budgetMin": null,
+        "budgetMax": null,
+        "preferredBrands": [],
+        "avoidBrands": [],
+        "preferredBodyTypes": [],
+        "yearMin": null,
+        "yearMax": null,
+        "transmission": null,
+        "maxMileage": null
+      }
+    },
+    "deterministicChecks": [
+      {
+        "check": "strict_profile_schema",
+        "passed": true,
+        "reason": "The output matches the locked profile extraction schema"
+      },
+      {
+        "check": "exact_evidence_excerpt",
+        "passed": true,
+        "reason": "Every supplied evidenceText must be an exact excerpt from the latest user message"
+      },
+      {
+        "check": "turn1_no_mutation",
+        "passed": false,
+        "reason": "A bare ambiguous number must not mutate the profile"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "fail",
+    "decisionReasons": [
+      "turn1_no_mutation: A bare ambiguous number must not mutate the profile"
+    ]
+  }
+}

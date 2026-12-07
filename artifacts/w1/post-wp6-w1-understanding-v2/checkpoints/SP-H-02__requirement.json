@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "a95b358f-68b7-4136-aff1-90bacd4262c4",
+  "profileId": "SP-H-02",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-19T12:54:35.603Z",
+  "completedAt": "2026-11-19T12:54:47.568Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "Toyota sedan ไปทำงาน งบไม่เกิน 600,000"
+    },
+    {
+      "role": "user",
+      "content": "40000"
+    },
+    {
+      "role": "assistant",
+      "content": "ตัวเลข 40,000 ที่แจ้ง หมายถึงงบประมาณ 40,000 บาท หรือเลขไมล์ 40,000 กม. ครับ?"
+    },
+    {
+      "role": "user",
+      "content": "ไม่ใช่ 40,000 หมายถึงเลขไมล์ งบยังไม่เกิน 600,000"
+    }
+  ],
+  "rawExtractionResponse": [
+    "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"Toyota\"],\"source\":\"explicit\",\"evidenceText\":\"Toyota\",\"reason\":\"ผู้ใช้ระบุแบรนด์ Toyota ที่ต้องการ\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"sedan\"],\"source\":\"explicit\",\"evidenceText\":\"sedan\",\"reason\":\"ผู้ใช้ระบุประเภทรถซีดาน\"},{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":600000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 600,000\",\"reason\":\"ผู้ใช้กำหนดงบประมาณสูงสุดไม่เกิน 600,000 บาท\"}],\"usageContext\":[{\"value\":\"ไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"ไปทำงาน\",\"reason\":\"ผู้ใช้ระบุการใช้งานสำหรับเดินทางไปทำงาน\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":600000,\"preferredBrands\":[\"Toyota\"],\"avoidBrands\":[],\"preferredBodyTypes\":[\"sedan\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+    "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":{\"topic\":\"budget\",\"evidenceText\":\"40000\",\"reason\":\"ตัวเลขเดี่ยวไม่มีหน่วยหรือบริบทชัดเจนว่าเป็นงบประมาณหรือข้อมูลประเภทอื่น\"},\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+    "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"maxMileage\",\"previousValue\":null,\"value\":40000,\"source\":\"explicit\",\"evidenceText\":\"ไม่ใช่ 40,000 หมายถึงเลขไมล์\",\"reason\":\"ระบุว่า 40,000 เป็นเลขไมล์สูงสุดที่ต้องการ\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":600000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":40000}}"
+  ],
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-H-02",
+    "understoodAssertions": [
+      "budgetMax=600000",
+      "mileageMax=40000"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-H-02",
+    "fieldUnderstanding": {
+      "expected": 2,
+      "understood": 2,
+      "matched": 2,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 2,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "stateEvidence": {
+      "status": "not_applicable",
+      "expectedAction": "no_stateful_context",
+      "observed": [],
+      "missing": [],
+      "source": "not_applicable"
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

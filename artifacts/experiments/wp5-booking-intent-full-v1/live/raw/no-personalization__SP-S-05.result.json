@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-s-05-no-personalization",
+  "profileId": "SP-S-05",
+  "conditionId": "no-personalization",
+  "exposureId": "wp5-real-exposure-sp-s-05-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-s-05-no-personalization",
+    "callId": "wp5-booking-intent-full-v1-sp-s-05-no-personalization__01",
+    "profileId": "SP-S-05",
+    "conditionId": "no-personalization",
+    "exposureId": "wp5-real-exposure-sp-s-05-2026-07-30T14:29:20.228Z",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-S-05",
+        "conditionId": "no-personalization",
+        "exposureId": "wp5-real-exposure-sp-s-05-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "667d12815590edc818094ea6",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_bodyType",
+              "price",
+              "mileage"
+            ],
+            "rationale": "ผ่านงบและประเภทรถ ราคา 489000 บาท แต่ยังไม่มีข้อมูลยืนยันว่าเป็นดีเซล จึงเก็บไว้เปรียบเทียบต่อ"
+          },
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_bodyType",
+              "price",
+              "mileage"
+            ],
+            "rationale": "ผ่านงบและประเภทรถ ราคา 579000 บาท แต่ยังไม่มีข้อมูลยืนยันว่าเป็นดีเซล จึงเก็บไว้เปรียบเทียบต่อ"
+          },
+          {
+            "vehicleId": "667d17f98a2e3cdf0e0f4446",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_bodyType",
+              "price",
+              "mileage"
+            ],
+            "rationale": "ผ่านงบและประเภทรถ ราคา 499000 บาท แต่ยังไม่มีข้อมูลยืนยันว่าเป็นดีเซล จึงเก็บไว้เปรียบเทียบต่อ"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T15:41:09.007Z",
+    "updatedAt": "2026-07-30T15:41:14.374Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 5256,
+      "status": "success",
+      "input_tokens": "865",
+      "output_tokens": "641",
+      "estimated_cost_thb": "0.164885",
+      "error_code": null
+    }
+  ]
+}

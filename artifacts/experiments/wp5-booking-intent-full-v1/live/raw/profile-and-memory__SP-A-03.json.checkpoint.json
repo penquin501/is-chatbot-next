@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-full-runner-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-a-03-profile-and-memory",
+  "callId": "wp5-booking-intent-full-v1-sp-a-03-profile-and-memory__01",
+  "profileId": "SP-A-03",
+  "conditionId": "profile-and-memory",
+  "exposureId": "wp5-real-exposure-sp-a-03-2026-07-30T14:29:20.228Z",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "proposal": {
+      "contractVersion": "wp5-booking-intent-contract-v1",
+      "profileId": "SP-A-03",
+      "conditionId": "profile-and-memory",
+      "exposureId": "wp5-real-exposure-sp-a-03-2026-07-30T14:29:20.228Z",
+      "decisions": [
+        {
+          "vehicleId": "667013ce0e03770b75039836",
+          "decision": "interested",
+          "evidenceKeys": [
+            "inventory_eligibility",
+            "price",
+            "mileage",
+            "rank_1",
+            "filter_status_eligible",
+            "title_ISUZU D-MAX"
+          ],
+          "rationale": "รถผ่านเกณฑ์การแสดงผลและมีข้อมูลราคาและเลขไมล์ครบ แต่ยังยืนยันไม่ได้ว่าเป็นคันเดิมหรือดีกว่าตามที่ต้องการ"
+        },
+        {
+          "vehicleId": "6670ffae5aff0a819002b263",
+          "decision": "interested",
+          "evidenceKeys": [
+            "inventory_eligibility",
+            "price",
+            "mileage",
+            "rank_2",
+            "filter_status_eligible",
+            "title_TOYOTA HILUX REVO"
+          ],
+          "rationale": "เก็บไว้เปรียบเทียบได้เนื่องจากผ่านเกณฑ์และมีข้อมูลสำคัญครบ แต่เงื่อนไขว่าต้องเป็นคันเดิมที่ดีกว่ายังไม่ชัดเจน"
+        },
+        {
+          "vehicleId": "6662ce092939d2268008e383",
+          "decision": "interested",
+          "evidenceKeys": [
+            "inventory_eligibility",
+            "price",
+            "mileage",
+            "rank_3",
+            "filter_status_eligible",
+            "title_MG MG5 X SUNROOF"
+          ],
+          "rationale": "เก็บไว้เปรียบเทียบได้จากการผ่านเกณฑ์และมีข้อมูลราคาและเลขไมล์ แต่ยังไม่มีหลักฐานพอว่าเป็นตัวเลือกที่ดีกว่าคันเดิม"
+        }
+      ]
+    },
+    "policy": {
+      "policyVersion": "wp5-booking-intent-policy-v1",
+      "accepted": true,
+      "issues": []
+    }
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T15:02:30.826Z",
+  "updatedAt": "2026-07-30T15:31:35.380Z"
+}

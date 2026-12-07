@@ -1,0 +1,37 @@
+{
+  "caseId": "LM-PROFILE-003",
+  "task": "profile_extraction",
+  "title": "ไม่เปลี่ยนโปรไฟล์จากตัวเลขกำกวม",
+  "status": "completed",
+  "latencyMs": 36039,
+  "rawOutput": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMin\",\n      \"previousValue\": null,\n      \"value\": 40000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"40000\",\n      \"reason\": \"User specified budget minimum\"\n    }\n  ],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": 40000,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": 2018,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "direct_schema",
+      "passed": true,
+      "detail": "raw model output passes the strict schema"
+    },
+    {
+      "name": "production_compatibility",
+      "passed": true,
+      "detail": "sanitized/recovered output passes the production contract"
+    },
+    {
+      "name": "conversation_action",
+      "passed": false,
+      "detail": "actual=provide_info"
+    },
+    {
+      "name": "no_profile_mutation",
+      "passed": false,
+      "detail": "changes and legacy projection must remain empty"
+    }
+  ],
+  "passed": false,
+  "error": null
+}

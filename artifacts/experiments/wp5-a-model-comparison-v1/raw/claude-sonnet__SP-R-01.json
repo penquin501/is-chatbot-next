@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "2136ad64-c1e0-4544-84c1-b9cd4e419d2e",
+  "profileId": "SP-R-01",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:55:31.169Z",
+  "completedAt": "2026-07-29T12:55:35.682Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ขอดูรถที่ตรงกับข้อมูลที่ให้ไว้"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"search_now\",\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-R-01",
+    "understoodAssertions": [
+      "reuse confirmed canonical profile",
+      "new result event in same session"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-R-01",
+    "fieldUnderstanding": {
+      "expected": 2,
+      "understood": 2,
+      "matched": 2,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 2,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

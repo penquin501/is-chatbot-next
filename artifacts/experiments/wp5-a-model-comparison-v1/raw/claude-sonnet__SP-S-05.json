@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "575a80c1-033e-4540-9daf-8168753c7dc4",
+  "profileId": "SP-S-05",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:22:33.072Z",
+  "completedAt": "2026-07-29T12:22:55.666Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ต้องการกระบะดีเซลไว้ขนของร้านและวิ่งต่างจังหวัด งบไม่เกิน 650,000"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": null,\n      \"value\": [\"กระบะ\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"กระบะ\",\n      \"reason\": \"User explicitly wants a pickup truck body type\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 650000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"650,000\",\n      \"reason\": \"User set a maximum budget of 650,000 THB\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ขนของร้าน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ขนของร้าน\",\n      \"reason\": \"User states the truck will be used to haul goods for their shop\"\n    },\n    {\n      \"value\": \"วิ่งต่างจังหวัด\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"วิ่งต่างจังหวัด\",\n      \"reason\": \"User states the truck will be used for driving to other provinces\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [\n    {\n      \"factor\": \"fuelType\",\n      \"expectedValue\": \"diesel\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ดีเซล\",\n      \"reason\": \"User explicitly requires a diesel engine pickup truck\"\n    }\n  ],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 650000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\"กระบะ\"],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-05",
+    "understoodAssertions": [
+      "bodyType=pickup",
+      "fuel=diesel",
+      "budgetMax=650000",
+      "usageContext=cargo"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-05",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 4,
+      "matched": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

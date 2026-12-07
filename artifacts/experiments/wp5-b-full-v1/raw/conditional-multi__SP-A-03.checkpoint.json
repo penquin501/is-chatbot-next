@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "wp5-phase-b-checkpoint-v2",
+  "runnerVersion": "wp5-phase-b-runner-v2",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "profileId": "SP-A-03",
+  "conditionId": "conditional-multi",
+  "runId": "wp5-b-sp-a-03-conditional-multi",
+  "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-A-03",
+  "status": "completed",
+  "calls": [
+    {
+      "callId": "wp5-b-sp-a-03-conditional-multi__01__advisor_selection",
+      "role": "advisor_selection",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "action": "clarify",
+        "specialists": [],
+        "reason": "ยังไม่มีข้อมูลรถเดิมหรือเกณฑ์ที่ต้องการให้ดีขึ้น จึงยังเปรียบเทียบและเลือกผู้เชี่ยวชาญไม่ได้",
+        "clarification": "รถเดิมคือรุ่น ปี และเลขไมล์อะไร และต้องการให้รถใหม่ดีกว่าในด้านใดเป็นหลัก เช่น ความประหยัด ความนุ่มนวล สมรรถนะ ความปลอดภัย หรือค่าดูแลรักษา?"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:16:18.295Z",
+      "completedAt": "2026-07-29T14:16:20.479Z"
+    }
+  ],
+  "createdAt": "2026-07-29T14:16:18.262Z",
+  "updatedAt": "2026-07-29T14:16:20.481Z"
+}

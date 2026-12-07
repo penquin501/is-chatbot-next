@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "ee589f7d-bbf0-442e-af18-6941ba08acdb",
+  "profileId": "SP-A-03",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-16T13:08:11.520Z",
+  "completedAt": "2026-11-16T13:08:17.569Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "เอาแบบคันเดิมแต่ดีกว่านิดหน่อย"
+    },
+    {
+      "role": "assistant",
+      "content": "ได้ครับ เดี๋ยวผมหาคันที่ฟีลใกล้เดิมแต่สภาพหรือออปชันดีขึ้นให้ งบที่ตั้งไว้ประมาณเท่าไหร่ครับ?"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":{\"topic\":\"other\",\"evidenceText\":\"เอาแบบคันเดิมแต่ดีกว่านิดหน่อย\",\"reason\":\"ไม่ทราบว่ารถคันเดิมมีคุณสมบัติใด และคำว่า \\\"ดีกว่านิดหน่อย\\\" ต้องการปรับปรุงด้านใด\"},\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-A-03",
+    "understoodAssertions": [],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": false,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-A-03",
+    "fieldUnderstanding": {
+      "expected": 1,
+      "understood": 0,
+      "matched": 0,
+      "precision": 1,
+      "recall": 0,
+      "f1": 0,
+      "missing": [
+        "comparison target and dimension unresolved"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 0,
+      "expected": 1,
+      "ratio": 0
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": false,
+      "reasons": [
+        "unsupported_clarification_target"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

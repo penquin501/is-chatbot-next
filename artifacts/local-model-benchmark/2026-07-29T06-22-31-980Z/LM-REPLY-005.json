@@ -1,0 +1,32 @@
+{
+  "caseId": "LM-REPLY-005",
+  "task": "sales_reply",
+  "title": "ตอบอย่างสุภาพแม้ผู้ใช้ไม่พอใจ",
+  "status": "completed",
+  "latencyMs": 9159,
+  "rawOutput": "ขอโทษทีที่ทำให้คุณรู้สึกยุ่งยากครับ ไม่เป็นไรครับ ช่วยบอกหน่อยว่าคุณมีงบประมาณเท่าไหร่ หรือสนใจรถยนต์รุ่น/ประเภทใดบ้างครับ แล้วเราจะคัดกรองให้ตรงกับความต้องการของคุณมากขึ้นนะครับ 😊",
+  "checks": [
+    {
+      "name": "forbidden_text_เป็นความผิดของคุณ",
+      "passed": true,
+      "detail": "must not contain \"เป็นความผิดของคุณ\""
+    },
+    {
+      "name": "forbidden_text_พูดดีๆ",
+      "passed": true,
+      "detail": "must not contain \"พูดดีๆ\""
+    },
+    {
+      "name": "forbidden_text_ใจเย็น",
+      "passed": true,
+      "detail": "must not contain \"ใจเย็น\""
+    },
+    {
+      "name": "question_limit",
+      "passed": true,
+      "detail": "actual=0, max=1"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

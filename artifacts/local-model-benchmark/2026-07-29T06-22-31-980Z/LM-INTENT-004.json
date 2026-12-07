@@ -1,0 +1,17 @@
+{
+  "caseId": "LM-INTENT-004",
+  "task": "intent",
+  "title": "แยกคำขอเริ่มใหม่ออกจากข้อมูลเพิ่มเติม",
+  "status": "completed",
+  "latencyMs": 9002,
+  "rawOutput": "reset",
+  "checks": [
+    {
+      "name": "intent_exact_match",
+      "passed": true,
+      "detail": "actual=reset"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

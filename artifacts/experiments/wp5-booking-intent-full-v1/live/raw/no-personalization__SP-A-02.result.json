@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-a-02-no-personalization",
+  "profileId": "SP-A-02",
+  "conditionId": "no-personalization",
+  "exposureId": "wp5-real-exposure-sp-a-02-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-a-02-no-personalization",
+    "callId": "wp5-booking-intent-full-v1-sp-a-02-no-personalization__01",
+    "profileId": "SP-A-02",
+    "conditionId": "no-personalization",
+    "exposureId": "wp5-real-exposure-sp-a-02-2026-07-30T14:29:20.228Z",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-A-02",
+        "conditionId": "no-personalization",
+        "exposureId": "wp5-real-exposure-sp-a-02-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "decision": "not_interested",
+            "evidenceKeys": [
+              "price",
+              "mileage"
+            ],
+            "rationale": "ราคา 579000 บาทสูงกว่าคันอื่น และเลขไมล์ 12772 กม. ไม่ต่ำที่สุด จึงไม่ตรงกับความต้องการรถถูกและใหม่หน่อย"
+          },
+          {
+            "vehicleId": "6670ffae5aff0a819002b263",
+            "decision": "not_interested",
+            "evidenceKeys": [
+              "price",
+              "mileage"
+            ],
+            "rationale": "ราคา 439000 บาทและเลขไมล์ 21580 กม. สูงกว่าคันที่เหมาะที่สุดทั้งด้านราคาและเลขไมล์"
+          },
+          {
+            "vehicleId": "6662ce092939d2268008e383",
+            "decision": "interested",
+            "evidenceKeys": [
+              "price",
+              "mileage"
+            ],
+            "rationale": "ราคาต่ำที่สุดที่ 419000 บาท และเลขไมล์ต่ำที่สุดที่ 11319 กม. จึงตรงกับความต้องการรถถูกและใหม่หน่อย"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T15:02:30.681Z",
+    "updatedAt": "2026-07-30T15:31:26.658Z"
+  },
+  "metrics": []
+}

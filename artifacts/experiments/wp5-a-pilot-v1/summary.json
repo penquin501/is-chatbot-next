@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "wp5-a-pilot-summary-v1",
+  "experimentId": "wp5-a-pilot-v1",
+  "protocolVersion": "wp5-protocol-v2",
+  "datasetVersion": "wp5-synthetic-2026-07-29-v1",
+  "evaluatorVersion": "requirement-understanding-v1",
+  "generatedAt": "2026-07-29T09:32:40.273Z",
+  "storesContentInSupabase": false,
+  "profileIds": [
+    "SP-S-01",
+    "SP-C-01",
+    "SP-A-01"
+  ],
+  "conditions": [
+    {
+      "id": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
+    {
+      "id": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5"
+    },
+    {
+      "id": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507"
+    }
+  ],
+  "plannedConversations": 9,
+  "completedConversations": 9,
+  "passedConversations": 8,
+  "qualityFailures": 1,
+  "technicalFailures": 0,
+  "totalCostThb": 1.8853179999999998,
+  "hardLimitThb": 50,
+  "withinBudget": true,
+  "modelCalls": 11,
+  "metrics": [
+    {
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "role": "profile",
+      "latency_ms": 5333,
+      "status": "success",
+      "input_tokens": "1792",
+      "output_tokens": "543",
+      "estimated_cost_thb": "0.176750",
+      "error_code": null
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "role": "profile",
+      "latency_ms": 8325,
+      "status": "success",
+      "input_tokens": "1805",
+      "output_tokens": "1116",
+      "estimated_cost_thb": "0.297535",
+      "error_code": null
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "role": "sales",
+      "latency_ms": 1970,
+      "status": "success",
+      "input_tokens": "1223",
+      "output_tokens": "100",
+      "estimated_cost_thb": "0.063805",
+      "error_code": null
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "role": "profile",
+      "latency_ms": 2443,
+      "status": "success",
+      "input_tokens": "1764",
+      "output_tokens": "149",
+      "estimated_cost_thb": "0.093030",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "role": "profile",
+      "latency_ms": 9963,
+      "status": "success",
+      "input_tokens": "2962",
+      "output_tokens": "1088",
+      "estimated_cost_thb": "0.588140",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "role": "profile",
+      "latency_ms": 14083,
+      "status": "error",
+      "input_tokens": null,
+      "output_tokens": null,
+      "estimated_cost_thb": null,
+      "error_code": "model_call_failed"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "role": "profile",
+      "latency_ms": 12864,
+      "status": "success",
+      "input_tokens": "2897",
+      "output_tokens": "1164",
+      "estimated_cost_thb": "0.610190",
+      "error_code": null
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "role": "profile",
+      "latency_ms": 55181,
+      "status": "success",
+      "input_tokens": "1836",
+      "output_tokens": "611",
+      "estimated_cost_thb": "0.017545",
+      "error_code": null
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "role": "profile",
+      "latency_ms": 22323,
+      "status": "success",
+      "input_tokens": "1871",
+      "output_tokens": "886",
+      "estimated_cost_thb": "0.022949",
+      "error_code": null
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "role": "sales",
+      "latency_ms": 2059,
+      "status": "success",
+      "input_tokens": "1296",
+      "output_tokens": "62",
+      "estimated_cost_thb": "0.005276",
+      "error_code": null
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "role": "profile",
+      "latency_ms": 11312,
+      "status": "success",
+      "input_tokens": "1800",
+      "output_tokens": "230",
+      "estimated_cost_thb": "0.010098",
+      "error_code": null
+    }
+  ],
+  "leakageCheck": {
+    "expectedAnswersPassedToModel": false,
+    "rawContentStoredOnlyLocally": true,
+    "supabaseContentColumnsWritten": false,
+    "passed": true
+  },
+  "readiness": "ready_for_po_review"
+}

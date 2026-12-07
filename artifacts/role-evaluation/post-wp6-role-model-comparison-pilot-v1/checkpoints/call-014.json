@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-terra:role-model-pilot-v1:ADV-006:turn-4",
+  "candidateId": "openai-terra",
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-4",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 4,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน valuation",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "valuation"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "provider_failure",
+      "errorCode": "unsupported_value",
+      "errorStatus": 400
+    },
+    {
+      "attempt": 2,
+      "status": "provider_failure",
+      "errorCode": "unsupported_value",
+      "errorStatus": 400
+    }
+  ],
+  "result": {
+    "runId": "4f83d938-1152-48e7-b39c-e59c162548d2",
+    "callId": "role-model-pilot-v1:ADV-006:turn-4",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 4,
+    "startedAt": "2026-11-18T14:32:24.226Z",
+    "completedAt": "2026-11-18T14:32:27.117Z",
+    "latencyMs": 353,
+    "inputTokens": null,
+    "outputTokens": null,
+    "costThb": null,
+    "technicalStatus": "transport_failure",
+    "rawOutputRef": null,
+    "parsedOutput": null,
+    "deterministicChecks": [],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "technical_failure",
+    "decisionReasons": [
+      "transport_failure: unsupported_value"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "efc8f9bd-bf1b-4235-b820-ef7d1335200e",
+  "profileId": "SP-S-06",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:23:27.138Z",
+  "completedAt": "2026-07-29T12:23:46.560Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ขอรถญี่ปุ่นปี 2020 ขึ้นไป ไมล์ไม่เกิน 60,000 กม. งบไม่เกิน 750,000 ช่วยหาเลย"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBrands\",\n      \"previousValue\": null,\n      \"value\": [\"ญี่ปุ่น\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ขอรถญี่ปุ่น\",\n      \"reason\": \"User explicitly requested Japanese-brand cars.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"yearMin\",\n      \"previousValue\": null,\n      \"value\": 2020,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ปี 2020 ขึ้นไป\",\n      \"reason\": \"User specified minimum year of 2020.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"maxMileage\",\n      \"previousValue\": null,\n      \"value\": 60000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไมล์ไม่เกิน 60,000 กม.\",\n      \"reason\": \"User specified maximum mileage of 60,000 km.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 750000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 750,000\",\n      \"reason\": \"User specified maximum budget of 750,000 THB.\"\n    }\n  ],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 750000,\n    \"preferredBrands\": [\"ญี่ปุ่น\"],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": 2020,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": 60000\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-06",
+    "understoodAssertions": [
+      "yearMin=2020",
+      "mileageMax=60000",
+      "budgetMax=750000"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-06",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "wp5-booking-intent-live-manifest-v1",
+  "experimentId": "wp5-booking-intent-pilot-v1-live",
+  "checkpointVersion": "wp5-booking-intent-checkpoint-v1",
+  "createdAt": "2026-07-30T05:07:05.387Z",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "plannedConversations": 18,
+  "hardLimitThb": 100,
+  "technicalRetryLimit": 1,
+  "qualityRetryLimit": 0,
+  "storesContentInSupabase": false,
+  "schedule": [
+    {
+      "executionOrder": 1,
+      "runId": "wp5-booking-intent-sp-s-01-no-personalization",
+      "profileId": "SP-S-01",
+      "conditionId": "no-personalization",
+      "callId": "wp5-booking-intent-sp-s-01-no-personalization__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-s-01-v1"
+    },
+    {
+      "executionOrder": 2,
+      "runId": "wp5-booking-intent-sp-s-01-current-profile",
+      "profileId": "SP-S-01",
+      "conditionId": "current-profile",
+      "callId": "wp5-booking-intent-sp-s-01-current-profile__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-s-01-v1"
+    },
+    {
+      "executionOrder": 3,
+      "runId": "wp5-booking-intent-sp-s-01-profile-and-memory",
+      "profileId": "SP-S-01",
+      "conditionId": "profile-and-memory",
+      "callId": "wp5-booking-intent-sp-s-01-profile-and-memory__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-s-01-v1"
+    },
+    {
+      "executionOrder": 4,
+      "runId": "wp5-booking-intent-sp-c-06-current-profile",
+      "profileId": "SP-C-06",
+      "conditionId": "current-profile",
+      "callId": "wp5-booking-intent-sp-c-06-current-profile__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-c-06-v1"
+    },
+    {
+      "executionOrder": 5,
+      "runId": "wp5-booking-intent-sp-c-06-profile-and-memory",
+      "profileId": "SP-C-06",
+      "conditionId": "profile-and-memory",
+      "callId": "wp5-booking-intent-sp-c-06-profile-and-memory__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-c-06-v1"
+    },
+    {
+      "executionOrder": 6,
+      "runId": "wp5-booking-intent-sp-c-06-no-personalization",
+      "profileId": "SP-C-06",
+      "conditionId": "no-personalization",
+      "callId": "wp5-booking-intent-sp-c-06-no-personalization__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-c-06-v1"
+    },
+    {
+      "executionOrder": 7,
+      "runId": "wp5-booking-intent-sp-h-03-profile-and-memory",
+      "profileId": "SP-H-03",
+      "conditionId": "profile-and-memory",
+      "callId": "wp5-booking-intent-sp-h-03-profile-and-memory__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-h-03-v1"
+    },
+    {
+      "executionOrder": 8,
+      "runId": "wp5-booking-intent-sp-h-03-no-personalization",
+      "profileId": "SP-H-03",
+      "conditionId": "no-personalization",
+      "callId": "wp5-booking-intent-sp-h-03-no-personalization__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-h-03-v1"
+    },
+    {
+      "executionOrder": 9,
+      "runId": "wp5-booking-intent-sp-h-03-current-profile",
+      "profileId": "SP-H-03",
+      "conditionId": "current-profile",
+      "callId": "wp5-booking-intent-sp-h-03-current-profile__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-h-03-v1"
+    },
+    {
+      "executionOrder": 10,
+      "runId": "wp5-booking-intent-sp-r-02-no-personalization",
+      "profileId": "SP-R-02",
+      "conditionId": "no-personalization",
+      "callId": "wp5-booking-intent-sp-r-02-no-personalization__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-r-02-v1"
+    },
+    {
+      "executionOrder": 11,
+      "runId": "wp5-booking-intent-sp-r-02-current-profile",
+      "profileId": "SP-R-02",
+      "conditionId": "current-profile",
+      "callId": "wp5-booking-intent-sp-r-02-current-profile__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-r-02-v1"
+    },
+    {
+      "executionOrder": 12,
+      "runId": "wp5-booking-intent-sp-r-02-profile-and-memory",
+      "profileId": "SP-R-02",
+      "conditionId": "profile-and-memory",
+      "callId": "wp5-booking-intent-sp-r-02-profile-and-memory__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-r-02-v1"
+    },
+    {
+      "executionOrder": 13,
+      "runId": "wp5-booking-intent-sp-r-03-current-profile",
+      "profileId": "SP-R-03",
+      "conditionId": "current-profile",
+      "callId": "wp5-booking-intent-sp-r-03-current-profile__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-r-03-v1"
+    },
+    {
+      "executionOrder": 14,
+      "runId": "wp5-booking-intent-sp-r-03-profile-and-memory",
+      "profileId": "SP-R-03",
+      "conditionId": "profile-and-memory",
+      "callId": "wp5-booking-intent-sp-r-03-profile-and-memory__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-r-03-v1"
+    },
+    {
+      "executionOrder": 15,
+      "runId": "wp5-booking-intent-sp-r-03-no-personalization",
+      "profileId": "SP-R-03",
+      "conditionId": "no-personalization",
+      "callId": "wp5-booking-intent-sp-r-03-no-personalization__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-r-03-v1"
+    },
+    {
+      "executionOrder": 16,
+      "runId": "wp5-booking-intent-sp-c-05-profile-and-memory",
+      "profileId": "SP-C-05",
+      "conditionId": "profile-and-memory",
+      "callId": "wp5-booking-intent-sp-c-05-profile-and-memory__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-c-05-v1"
+    },
+    {
+      "executionOrder": 17,
+      "runId": "wp5-booking-intent-sp-c-05-no-personalization",
+      "profileId": "SP-C-05",
+      "conditionId": "no-personalization",
+      "callId": "wp5-booking-intent-sp-c-05-no-personalization__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-c-05-v1"
+    },
+    {
+      "executionOrder": 18,
+      "runId": "wp5-booking-intent-sp-c-05-current-profile",
+      "profileId": "SP-C-05",
+      "conditionId": "current-profile",
+      "callId": "wp5-booking-intent-sp-c-05-current-profile__01__booking-intent",
+      "exposureId": "wp5-booking-intent-exposure-sp-c-05-v1"
+    }
+  ]
+}

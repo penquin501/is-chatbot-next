@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "w1-failure-taxonomy-v1",
+  "sourceReport": "report.json",
+  "providerRerun": true,
+  "failures": [
+    {
+      "profileId": "SP-C-01",
+      "caseType": "requirement",
+      "turnIndex": null,
+      "status": "quality_failure",
+      "classification": {
+        "category": "clarification_contract_gap",
+        "reason": "Observed clarification did not satisfy the locked target policy",
+        "claimable": false
+      }
+    },
+    {
+      "profileId": "SP-A-03",
+      "caseType": "requirement",
+      "turnIndex": null,
+      "status": "quality_failure",
+      "classification": {
+        "category": "clarification_contract_gap",
+        "reason": "Observed clarification did not satisfy the locked target policy",
+        "claimable": false
+      }
+    },
+    {
+      "profileId": "SP-A-04",
+      "caseType": "requirement",
+      "turnIndex": null,
+      "status": "quality_failure",
+      "classification": {
+        "category": "clarification_contract_gap",
+        "reason": "Observed clarification did not satisfy the locked target policy",
+        "claimable": false
+      }
+    },
+    {
+      "profileId": "SP-H-01",
+      "caseType": "requirement",
+      "turnIndex": null,
+      "status": "quality_failure",
+      "classification": {
+        "category": "insufficient_state_evidence",
+        "reason": "The raw extraction does not prove the required state transition or protected history",
+        "claimable": false
+      }
+    },
+    {
+      "profileId": "SP-H-03",
+      "caseType": "requirement",
+      "turnIndex": null,
+      "status": "quality_failure",
+      "classification": {
+        "category": "clarification_contract_gap",
+        "reason": "Observed clarification did not satisfy the locked target policy",
+        "claimable": false
+      }
+    },
+    {
+      "profileId": "SP-R-02",
+      "caseType": "requirement",
+      "turnIndex": null,
+      "status": "quality_failure",
+      "classification": {
+        "category": "insufficient_state_evidence",
+        "reason": "The raw extraction does not prove the required state transition or protected history",
+        "claimable": false
+      }
+    },
+    {
+      "profileId": "SP-R-03",
+      "caseType": "requirement",
+      "turnIndex": null,
+      "status": "quality_failure",
+      "classification": {
+        "category": "insufficient_state_evidence",
+        "reason": "The raw extraction does not prove the required state transition or protected history",
+        "claimable": false
+      }
+    },
+    {
+      "profileId": "SP-R-04",
+      "caseType": "requirement",
+      "turnIndex": null,
+      "status": "quality_failure",
+      "classification": {
+        "category": "insufficient_state_evidence",
+        "reason": "The raw extraction does not prove the required state transition or protected history",
+        "claimable": false
+      }
+    }
+  ],
+  "summary": {
+    "clarification_contract_gap": 4,
+    "insufficient_state_evidence": 4
+  },
+  "interpretation": "Only failures classified as model_quality_gap are eligible for a model-quality claim; runner/contract gaps require correction and rerun before judging the model."
+}

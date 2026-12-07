@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "6e3eee25-5837-4149-8e72-69803717d9d9",
+  "profileId": "SP-R-01",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T12:55:10.162Z",
+  "completedAt": "2026-07-29T12:55:14.262Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ขอดูรถที่ตรงกับข้อมูลที่ให้ไว้"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\"toyota\"],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\"sedan\"],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": \"auto\",\n    \"maxMileage\": 40000\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-R-01",
+    "understoodAssertions": [
+      "reuse confirmed canonical profile",
+      "new result event in same session",
+      "budgetMax=600000",
+      "mileageMax=40000",
+      "brand=toyota",
+      "bodyType=sedan",
+      "transmission=automatic"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-R-01",
+    "fieldUnderstanding": {
+      "expected": 2,
+      "understood": 7,
+      "matched": 2,
+      "precision": 0.2857,
+      "recall": 1,
+      "f1": 0.4444,
+      "missing": [],
+      "unsupported": [
+        "budgetMax=600000",
+        "mileageMax=40000",
+        "brand=toyota",
+        "bodyType=sedan",
+        "transmission=automatic"
+      ]
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 2,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 5,
+      "assertions": [
+        "budgetMax=600000",
+        "mileageMax=40000",
+        "brand=toyota",
+        "bodyType=sedan",
+        "transmission=automatic"
+      ],
+      "pass": false
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": false,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

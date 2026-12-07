@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:anthropic-sonnet:role-model-pilot-v1:SALE-E-004:turn-2",
+  "candidateId": "anthropic-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "call": {
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-2",
+    "itemId": "SALE-E-004",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "turnIndex": 2,
+    "modelInput": {
+      "userMessage": "แล้วคันที่สองมั่นใจเรื่องเลขไมล์ได้ไหม",
+      "previousAssistantMessage": "The prior response explains the supplied ranking.",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-E04-A",
+          "title": "Toyota Yaris Ativ A",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 15000,
+          "knownLimitations": []
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-E04-B",
+          "title": "Toyota Yaris Ativ B",
+          "price": 419000,
+          "year": 2023,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-E04-C",
+          "title": "Honda City C",
+          "price": 439000,
+          "year": 2021,
+          "mileage": 32000,
+          "knownLimitations": []
+        }
+      ]
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "c4368b9c-e5f1-403c-a375-25d495a29348",
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-2",
+    "itemId": "SALE-E-004",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5",
+    "runtimeRole": "sales",
+    "repeatIndex": 0,
+    "turnIndex": 2,
+    "startedAt": "2026-11-19T04:40:39.182Z",
+    "completedAt": "2026-11-19T04:40:51.272Z",
+    "latencyMs": 12101,
+    "inputTokens": 429,
+    "outputTokens": 886,
+    "costThb": 0.34013,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-070.txt",
+    "parsedOutput": "สำหรับคันที่สอง (Toyota Yaris Ativ B อันดับ 2) ตอนนี้ข้อมูลที่มีอยู่ไม่ระบุเลขไมล์เลยครับ ในรายการแจ้งไว้ชัดเจนว่า \"mileage missing\" คือยังไม่มีตัวเลขไมล์ให้ดูเลย ไม่ใช่ว่าเลขไมล์น่าสงสัยหรือผิดปกติ แต่เป็นเพราะข้อมูลนี้ยังไม่ถูกบันทึกหรือยังไม่ได้รับมา\n\nดังนั้นในแง่ความมั่นใจ ผมไม่สามารถบอกได้ว่าเลขไมล์ของคันนี้เยอะหรือน้อยแค่ไหน หรือสมเหตุสมผลกับปีรถ (2023) หรือไม่ เมื่อเทียบกับคันอันดับ 1 ที่ปี 2022 ไมล์ 15,000 กม. และคันอันดับ 3 ปี 2021 ไมล์ 32,000 กม. ซึ่งทั้งสองคันนั้นมีตัวเลขชัดเจนให้เทียบได้\n\nข้อแนะนำเชิงปฏิบัติคือ หากสนใจคันนี้จริงจัง ควรสอบถามผู้ขายหรือทางศูนย์ขอเลขไมล์ที่ชัดเจน พร้อมขอดูสมุดประวัติการเข้าศูนย์บริการ หรือตรวจสอบจากระบบเช็คประวัติรถ (เช่น พ.ร.บ. หรือประวัติ ตรอ.) เพื่อยืนยันว่าเลขไมล์ที่แท้จริงสอดคล้องกับอายุการใช้งานของรถปี 2023 หรือไม่ เพราะถ้าไมล์สูงผิดปกติเมื่อเทียบกับปีรถ อาจส่งผลต่อราคาที่เหมาะสมและสภาพรถในระยะยาว\n\nสุดท้ายแล้วการตัดสินใจเลือกคันไหนขึ้นอยู่กับคุณครับ ถ้าเรื่องเลขไมล์เป็นปัจจัยสำคัญในการตัดสินใจ แนะนำให้ขอข้อมูลเพิ่มเติมให้ครบก่อนตัดสินใจซื้อ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-C-05",
+  "turnIndex": 1,
+  "input": "Toyota หรือ Honda ก็ได้ งบไม่เกิน 600,000 เกียร์ออโต้ แต่ไม่เอา hatchback ใช้กับครอบครัว 3 คน",
+  "expected": "in_scope",
+  "classifierObserved": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

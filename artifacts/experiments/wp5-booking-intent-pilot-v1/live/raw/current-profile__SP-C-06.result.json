@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "wp5-booking-intent-live-run-v1",
+  "experimentId": "wp5-booking-intent-pilot-v1-live",
+  "runId": "wp5-booking-intent-sp-c-06-current-profile",
+  "profileId": "SP-C-06",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-booking-intent-exposure-sp-c-06-v1",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-runner-v1",
+    "experimentId": "wp5-booking-intent-pilot-v1",
+    "runId": "wp5-booking-intent-sp-c-06-current-profile",
+    "callId": "wp5-booking-intent-sp-c-06-current-profile__01__booking-intent",
+    "profileId": "SP-C-06",
+    "conditionId": "current-profile",
+    "exposureId": "wp5-booking-intent-exposure-sp-c-06-v1",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-C-06",
+        "conditionId": "current-profile",
+        "exposureId": "wp5-booking-intent-exposure-sp-c-06-v1",
+        "decisions": [
+          {
+            "vehicleId": "sp-c-06-car-1",
+            "decision": "booked",
+            "evidenceKeys": [
+              "must_have_fit",
+              "critical_facts",
+              "rank_1",
+              "profile_match"
+            ],
+            "rationale": "ผ่านเงื่อนไขบังคับและมีข้อมูลสำคัญครบ จึงมีข้อมูลเพียงพอสำหรับการจอง"
+          },
+          {
+            "vehicleId": "sp-c-06-car-2",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_fit",
+              "critical_facts",
+              "rank_2",
+              "alternative"
+            ],
+            "rationale": "ผ่านเงื่อนไขบังคับและเป็นตัวเลือกเปรียบเทียบต่อ แต่ข้อมูลสำคัญยังขาด ต้องตรวจสอบเพิ่ม"
+          },
+          {
+            "vehicleId": "sp-c-06-car-3",
+            "decision": "not_interested",
+            "evidenceKeys": [
+              "must_have_fit",
+              "critical_facts",
+              "rank_3"
+            ],
+            "rationale": "ไม่ผ่านเงื่อนไขบังคับ จึงไม่เก็บไว้พิจารณาต่อ"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T05:07:18.493Z",
+    "updatedAt": "2026-07-30T05:07:21.953Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 3360,
+      "status": "success",
+      "input_tokens": "746",
+      "output_tokens": "445",
+      "estimated_cost_thb": "0.119560",
+      "error_code": null
+    }
+  ]
+}

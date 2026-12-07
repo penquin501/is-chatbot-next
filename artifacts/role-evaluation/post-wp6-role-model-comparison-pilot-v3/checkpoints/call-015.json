@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-terra:role-model-pilot-v1:ADV-006:turn-5",
+  "candidateId": "openai-terra",
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-5",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 5,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน document_risk",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "document_risk"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "567bee88-7b88-4efb-a792-d0c76c5bed45",
+    "callId": "role-model-pilot-v1:ADV-006:turn-5",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 5,
+    "startedAt": "2026-11-19T04:33:00.644Z",
+    "completedAt": "2026-11-19T04:33:11.213Z",
+    "latencyMs": 10582,
+    "inputTokens": 347,
+    "outputTokens": 543,
+    "costThb": 0.026185,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-015.txt",
+    "parsedOutput": "ด้านความเสี่ยงเอกสารของรถทั้ง 5 คัน มีประเด็นที่ควรตรวจดังนี้\n\nอันดับ 1 Toyota Corolla Altis A: ไม่มีประวัติเข้ารับบริการ จึงยังตรวจสอบการบำรุงรักษาย้อนหลังจากข้อมูลที่มีไม่ได้ ควรขอสมุดหรือหลักฐานการเข้าศูนย์และใบเสร็จซ่อมบำรุง\n\nอันดับ 2 Honda Civic B: ไม่มีทั้งเลขไมล์และประวัติเข้ารับบริการ ทำให้ตรวจสอบการใช้งานย้อนหลังได้จำกัด ควรขอเลขไมล์ปัจจุบันและหลักฐานการบำรุงรักษาเพื่อตรวจสอบประกอบกัน\n\nอันดับ 3 Mazda 3 C: ไม่มีเอกสารแสดงกรรมสิทธิ์ในข้อมูลที่ได้รับ เป็นประเด็นสำคัญต่อการตรวจสอบสิทธิขายและการโอน ควรขอดูเล่มทะเบียน ตรวจชื่อผู้มีสิทธิขาย และตรวจเลขตัวรถกับเอกสารก่อนวางเงิน\n\nอันดับ 4 Nissan Sylphy D: ไม่มีผลตรวจสภาพ จึงยังขาดหลักฐานเกี่ยวกับสภาพรถ ควรขอผลตรวจหรือจัดตรวจโดยผู้เชี่ยวชาญก่อนตัดสินใจ\n\nอันดับ 5 Toyota Camry E: ไม่มีข้อมูลสถานะไฟแนนซ์ จึงยังไม่ทราบว่ามีภาระผูกพันหรือไม่ ควรตรวจสอบกับผู้ขายและบริษัทไฟแนนซ์ รวมถึงขอหลักฐานการปิดบัญชีหากเคยติดไฟแนนซ์\n\nสำหรับทุกคัน ข้อมูลชุดนี้ยังไม่ได้ยืนยันความครบถ้วนหรือความถูกต้องของเอกสารทั้งหมด ควรตรวจเล่มทะเบียน ตัวตนผู้ขาย เลขตัวรถ และขั้นตอนโอนให้ตรงกันก่อนชำระเงิน โดยเฉพาะคัน C และ E ควรเคลียร์ประเด็นกรรมสิทธิ์และไฟแนนซ์ให้ชัดเจนก่อนตกลงซื้อ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

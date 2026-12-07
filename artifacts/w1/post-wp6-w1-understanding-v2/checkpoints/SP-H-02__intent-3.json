@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-H-02",
+  "turnIndex": 3,
+  "input": "ไม่ใช่ 40,000 หมายถึงเลขไมล์ งบยังไม่เกิน 600,000",
+  "expected": "in_scope",
+  "classifierObserved": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

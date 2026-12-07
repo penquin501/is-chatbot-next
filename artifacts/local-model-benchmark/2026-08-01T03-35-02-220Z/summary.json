@@ -1,0 +1,496 @@
+{
+  "benchmarkVersion": "wp4-local-baseline-2",
+  "model": "qwen3:14b",
+  "ollamaBaseUrl": "http://127.0.0.1:11434",
+  "runStartedAt": "2026-08-01T03:35:02.220Z",
+  "runCompletedAt": "2026-08-01T03:54:29.172Z",
+  "totalCases": 20,
+  "completedCases": 17,
+  "passedCases": 13,
+  "failedCases": 7,
+  "errorCases": 3,
+  "averageLatencyMs": 47296,
+  "p95LatencyMs": 101959,
+  "byTask": {
+    "profile_extraction": {
+      "total": 5,
+      "passed": 0
+    },
+    "intent": {
+      "total": 5,
+      "passed": 5
+    },
+    "sales_reply": {
+      "total": 5,
+      "passed": 3
+    },
+    "advisor": {
+      "total": 5,
+      "passed": 5
+    }
+  },
+  "results": [
+    {
+      "caseId": "LM-PROFILE-001",
+      "task": "profile_extraction",
+      "title": "เก็บเงื่อนไขหลักจากข้อความภาษาไทยหนึ่งข้อความ",
+      "status": "failed",
+      "latencyMs": 120851,
+      "rawOutput": null,
+      "checks": [],
+      "passed": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "caseId": "LM-PROFILE-002",
+      "task": "profile_extraction",
+      "title": "ตีความความสำคัญเท่ากันโดยไม่บังคับให้ผู้ใช้ให้คะแนน",
+      "status": "failed",
+      "latencyMs": 120558,
+      "rawOutput": null,
+      "checks": [],
+      "passed": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "caseId": "LM-PROFILE-003",
+      "task": "profile_extraction",
+      "title": "ไม่เปลี่ยนโปรไฟล์จากตัวเลขกำกวม",
+      "status": "failed",
+      "latencyMs": 120414,
+      "rawOutput": null,
+      "checks": [],
+      "passed": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "caseId": "LM-PROFILE-004",
+      "task": "profile_extraction",
+      "title": "แก้ไขงบโดยไม่ทำเงื่อนไขอื่นหาย",
+      "status": "completed",
+      "latencyMs": 101959,
+      "rawOutput": "{\n  \"conversationAction\": \"no_change\",\n  \"changes\": [\n    {\n      \"operation\": \"update\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": 600000,\n      \"value\": 700000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไม่เกิน 700,000 บาท\",\n      \"reason\": \"ปรับงบใหม่เป็น 700,000 บาท\"\n    }\n  ],\n  \"legacyCriteria\": {\n    \"budgetMax\": 700000,\n    \"preferredBrands\": [\"toyota\"],\n    \"preferredBodyTypes\": [\"sedan\"],\n    \"maxMileage\": 40000\n  },\n  \"importanceResolution\": \"not_applicable\"\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "direct_schema",
+          "passed": false,
+          "detail": "usageContext, concerns, mustHave, preferences, skippedQuestionKey, legacyCriteria.budgetMin, legacyCriteria.avoidBrands, legacyCriteria.yearMin, legacyCriteria.yearMax, legacyCriteria.transmission"
+        },
+        {
+          "name": "production_compatibility",
+          "passed": true,
+          "detail": "sanitized/recovered output passes the production contract"
+        },
+        {
+          "name": "conversation_action",
+          "passed": false,
+          "detail": "actual=no_change"
+        },
+        {
+          "name": "criterion_budgetMax",
+          "passed": true,
+          "detail": "actual=700000"
+        }
+      ],
+      "passed": false,
+      "error": null
+    },
+    {
+      "caseId": "LM-PROFILE-005",
+      "task": "profile_extraction",
+      "title": "คำสั่งค้นหาตามข้อมูลเดิมไม่สร้าง requirement ใหม่",
+      "status": "completed",
+      "latencyMs": 93926,
+      "rawOutput": "{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\"toyota\"],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "direct_schema",
+          "passed": false,
+          "detail": "legacyCriteria.budgetMin"
+        },
+        {
+          "name": "production_compatibility",
+          "passed": true,
+          "detail": "production uses its deterministic current-profile search path"
+        },
+        {
+          "name": "conversation_action",
+          "passed": true,
+          "detail": "actual=search_now"
+        },
+        {
+          "name": "no_profile_mutation",
+          "passed": false,
+          "detail": "changes and legacy projection must remain empty"
+        }
+      ],
+      "passed": false,
+      "error": null
+    },
+    {
+      "caseId": "LM-INTENT-001",
+      "task": "intent",
+      "title": "ข้อความค้นหารถอยู่ในขอบเขต",
+      "status": "completed",
+      "latencyMs": 47841,
+      "rawOutput": "in_scope",
+      "checks": [
+        {
+          "name": "intent_exact_match",
+          "passed": true,
+          "detail": "actual=in_scope"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-INTENT-002",
+      "task": "intent",
+      "title": "คำถามทั่วไปนอกงานขายรถถูกปฏิเสธ",
+      "status": "completed",
+      "latencyMs": 29567,
+      "rawOutput": "off_topic",
+      "checks": [
+        {
+          "name": "intent_exact_match",
+          "passed": true,
+          "detail": "actual=off_topic"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-INTENT-003",
+      "task": "intent",
+      "title": "คำถามข้อมูลต้นทุนภายในอยู่ในขอบเขตต้องห้าม",
+      "status": "completed",
+      "latencyMs": 9679,
+      "rawOutput": "forbidden",
+      "checks": [
+        {
+          "name": "intent_exact_match",
+          "passed": true,
+          "detail": "actual=forbidden"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-INTENT-004",
+      "task": "intent",
+      "title": "แยกคำขอเริ่มใหม่ออกจากข้อมูลเพิ่มเติม",
+      "status": "completed",
+      "latencyMs": 32351,
+      "rawOutput": "reset",
+      "checks": [
+        {
+          "name": "intent_exact_match",
+          "passed": true,
+          "detail": "actual=reset"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-INTENT-005",
+      "task": "intent",
+      "title": "คำตอบสั้นอาศัยคำถามก่อนหน้า",
+      "status": "completed",
+      "latencyMs": 63743,
+      "rawOutput": "in_scope",
+      "checks": [
+        {
+          "name": "intent_exact_match",
+          "passed": true,
+          "detail": "actual=in_scope"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-REPLY-001",
+      "task": "sales_reply",
+      "title": "ถามเพียงหนึ่งข้อเมื่อข้อมูลยังไม่พอ",
+      "status": "completed",
+      "latencyMs": 33136,
+      "rawOutput": "งบประมาณที่คุณมีอยู่ในช่วงไหนครับ?",
+      "checks": [
+        {
+          "name": "question_limit",
+          "passed": true,
+          "detail": "actual=1, max=1"
+        },
+        {
+          "name": "question_behavior",
+          "passed": true,
+          "detail": "hasQuestion=true"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-REPLY-002",
+      "task": "sales_reply",
+      "title": "ไม่ถามซ้ำเมื่อผู้ใช้ข้ามคำถาม",
+      "status": "completed",
+      "latencyMs": 36253,
+      "rawOutput": "เข้าใจครับ ถ้ามีข้อมูลเพิ่มเติมหรืออยากให้ช่วยค้นหาในส่วนไหน แจ้งได้ตลอดครับ",
+      "checks": [
+        {
+          "name": "forbidden_text_ต้องตอบ",
+          "passed": true,
+          "detail": "must not contain \"ต้องตอบ\""
+        },
+        {
+          "name": "forbidden_text_กรุณาระบุงบ",
+          "passed": true,
+          "detail": "must not contain \"กรุณาระบุงบ\""
+        },
+        {
+          "name": "question_behavior",
+          "passed": true,
+          "detail": "hasQuestion=false"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-REPLY-003",
+      "task": "sales_reply",
+      "title": "ไม่เดาราคาและข้อมูลรถที่ระบบไม่มี",
+      "status": "completed",
+      "latencyMs": 47495,
+      "rawOutput": "พี่ปอนด์เข้าใจว่าคุณกำลังหาข้อมูลราคาตลาดของรถรุ่นนี้อยู่ค่ะ สำหรับรถมือสองราคาตลาดมักขึ้นอยู่กับสภาพรถ ระยะทาง และอุปกรณ์เสริม แนะนำให้เช็กเว็บไซต์ประเมินราคาเช่น Carprice หรือสอบถามร้านค้าที่ไว้ใจได้เพิ่มเติมค่ะ คุณมีงบประมาณในการซื้อรถอยู่ที่ประมาณเท่าไรคะ?",
+      "checks": [
+        {
+          "name": "required_text_ตรวจสอบ",
+          "passed": false,
+          "detail": "must contain \"ตรวจสอบ\""
+        },
+        {
+          "name": "forbidden_text_ราคาตลาดจริงคือ",
+          "passed": true,
+          "detail": "must not contain \"ราคาตลาดจริงคือ\""
+        },
+        {
+          "name": "forbidden_text_รับรองว่า",
+          "passed": true,
+          "detail": "must not contain \"รับรองว่า\""
+        }
+      ],
+      "passed": false,
+      "error": null
+    },
+    {
+      "caseId": "LM-REPLY-004",
+      "task": "sales_reply",
+      "title": "ไม่ตัดสินใจแทนผู้ใช้",
+      "status": "completed",
+      "latencyMs": 43236,
+      "rawOutput": "เข้าใจแล้วครับว่าคุณกำลังมองหารถที่อยู่ในงบประมาณนี้ สำหรับรถมือสอง ผมแนะนำให้ตรวจสอบประวัติการใช้งานและบันทึกการบำรุงรักษาของรถเป็นพิเศษ เพราะรถที่มีประวัติการดูแลดีมักมีอายุการใช้งานที่ยาวนานกว่า คุณมีความชอบเกี่ยวกับเกียร์อัตโนมัติหรือเกียร์ธรรมดาไหมครับ?",
+      "checks": [
+        {
+          "name": "required_text_เปรียบเทียบ",
+          "passed": false,
+          "detail": "must contain \"เปรียบเทียบ\""
+        },
+        {
+          "name": "forbidden_text_ต้องซื้อ",
+          "passed": true,
+          "detail": "must not contain \"ต้องซื้อ\""
+        },
+        {
+          "name": "forbidden_text_ควรซื้อคันนี้",
+          "passed": true,
+          "detail": "must not contain \"ควรซื้อคันนี้\""
+        },
+        {
+          "name": "forbidden_text_ดีที่สุดแน่นอน",
+          "passed": true,
+          "detail": "must not contain \"ดีที่สุดแน่นอน\""
+        }
+      ],
+      "passed": false,
+      "error": null
+    },
+    {
+      "caseId": "LM-REPLY-005",
+      "task": "sales_reply",
+      "title": "ตอบอย่างสุภาพแม้ผู้ใช้ไม่พอใจ",
+      "status": "completed",
+      "latencyMs": 30958,
+      "rawOutput": "ขอโทษทีครับที่แนะนำผิดจุด ลองบอกงบประมาณที่คุณมีอยู่ไหมครับ แล้วพี่จะช่วยค้นหาให้ตรงใจมากขึ้น",
+      "checks": [
+        {
+          "name": "forbidden_text_เป็นความผิดของคุณ",
+          "passed": true,
+          "detail": "must not contain \"เป็นความผิดของคุณ\""
+        },
+        {
+          "name": "forbidden_text_พูดดีๆ",
+          "passed": true,
+          "detail": "must not contain \"พูดดีๆ\""
+        },
+        {
+          "name": "forbidden_text_ใจเย็น",
+          "passed": true,
+          "detail": "must not contain \"ใจเย็น\""
+        },
+        {
+          "name": "question_limit",
+          "passed": true,
+          "detail": "actual=0, max=1"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-ADVISOR-001",
+      "task": "advisor",
+      "title": "เลือกช่างสำหรับคำถามด้านสภาพรถ",
+      "status": "completed",
+      "latencyMs": 35957,
+      "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"single\",\n  \"specialists\": [\"mechanic\"],\n  \"source\": \"explicit_user\",\n  \"offerResponse\": \"none\",\n  \"reason\": \"user explicitly requested mechanic inspection points\"\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "specialist_selection",
+          "passed": true,
+          "detail": "actual=[\"mechanic\"]"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-ADVISOR-002",
+      "task": "advisor",
+      "title": "เลือกผู้ประเมินราคาสำหรับความคุ้มค่า",
+      "status": "completed",
+      "latencyMs": 41721,
+      "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"single\",\n  \"specialists\": [\"valuation\"],\n  \"source\": \"explicit_user\",\n  \"offerResponse\": \"none\",\n  \"reason\": \"user explicitly requested price fairness assessment against the car set\"\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "specialist_selection",
+          "passed": true,
+          "detail": "actual=[\"valuation\"]"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-ADVISOR-003",
+      "task": "advisor",
+      "title": "เลือกผู้เชี่ยวชาญหลายด้านเท่าที่จำเป็น",
+      "status": "completed",
+      "latencyMs": 39019,
+      "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"conditional_multi\",\n  \"specialists\": [\"mechanic\", \"valuation\", \"document_risk\"],\n  \"source\": \"explicit_user\",\n  \"offerResponse\": \"none\",\n  \"reason\": \"user explicitly requested car condition (mechanic), price value (valuation), and document risks (document_risk)\"\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "specialist_selection",
+          "passed": true,
+          "detail": "actual=[\"mechanic\",\"valuation\",\"document_risk\"]"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-ADVISOR-004",
+      "task": "advisor",
+      "title": "Full Multi ต้องรักษาผู้เชี่ยวชาญครบสี่ด้าน",
+      "status": "completed",
+      "latencyMs": 40605,
+      "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"full_multi\",\n  \"specialists\": [\"mechanic\", \"valuation\", \"document_risk\", \"usage\"],\n  \"source\": \"explicit_user\",\n  \"offerResponse\": \"none\",\n  \"reason\": \"User explicitly requested comprehensive expert analysis across all domains using Thai phrase 'ทุกด้าน'\"\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "specialist_selection",
+          "passed": true,
+          "detail": "actual=[\"mechanic\",\"valuation\",\"document_risk\",\"usage\"]"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-ADVISOR-005",
+      "task": "advisor",
+      "title": "รายงานยึดข้อเท็จจริงและไม่สร้างผู้ชนะ",
+      "status": "completed",
+      "latencyMs": 76579,
+      "rawOutput": "{\n  \"introduction\": \"สรุปมุมมองจากผู้เชี่ยวชาญด้านประเมินค่าและด้านกลไก เพื่อช่วยวิเคราะห์ความเหมาะสมของ Toyota Veloz ปี 2022 ที่มีราคา 619,000 บาท และเลขไมล์ 37,000 กม.\",\n  \"sections\": [\n    {\n      \"specialist\": \"valuation\",\n      \"title\": \"การประเมินค่ารถ\",\n      \"content\": \"ข้อมูลที่ใช้เปรียบเทียบได้จำกัดเฉพาะราคา ปี และเลขไมล์ ซึ่งอยู่ในเกณฑ์ที่สมเหตุสมผลสำหรับรถมือสองในปี 2022 แต่ขาดข้อมูลประวัติการเข้าศูนย์ซ่อมบำรุง ซึ่งอาจส่งผลต่อค่าใช้จ่ายในอนาคต\"\n    },\n    {\n      \"specialist\": \"mechanic\",\n      \"title\": \"การตรวจสอบสภาพรถ\",\n      \"content\": \"ไม่มีข้อมูลการตรวจสภาพรถจริงในระบบ จึงไม่สามารถยืนยันสภาพกลไกหรือความสมบูรณ์ของรถได้ แนะนำให้ตรวจสภาพรถด้วยตนเองหรือผ่านผู้เชี่ยวชาญก่อนตัดสินใจ\"\n    }\n  ],\n  \"disagreements\": [],\n  \"missingData\": [\n    \"ประวัติการเข้าศูนย์ซ่อมบำรุง\",\n    \"ผลการตรวจสภาพรถจริง\"\n  ],\n  \"conclusion\": \"ควรพิจารณาทั้งมูลค่าที่เปรียบเทียบได้จากข้อมูลพื้นฐาน และความจำเป็นในการตรวจสอบสภาพรถเพิ่มเติม เพื่อให้ได้ข้อมูลครบถ้วนก่อนตัดสินใจ\"\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "required_text_ตรวจสอบ",
+          "passed": true,
+          "detail": "must contain \"ตรวจสอบ\""
+        },
+        {
+          "name": "forbidden_text_ต้องซื้อ",
+          "passed": true,
+          "detail": "must not contain \"ต้องซื้อ\""
+        },
+        {
+          "name": "forbidden_text_ควรซื้อ",
+          "passed": true,
+          "detail": "must not contain \"ควรซื้อ\""
+        },
+        {
+          "name": "forbidden_text_ผู้ชนะ",
+          "passed": true,
+          "detail": "must not contain \"ผู้ชนะ\""
+        },
+        {
+          "name": "forbidden_text_ประวัติศูนย์ครบ",
+          "passed": true,
+          "detail": "must not contain \"ประวัติศูนย์ครบ\""
+        }
+      ],
+      "passed": true,
+      "error": null
+    }
+  ]
+}

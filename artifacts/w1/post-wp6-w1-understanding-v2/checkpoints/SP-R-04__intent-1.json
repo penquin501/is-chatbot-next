@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-R-04",
+  "turnIndex": 1,
+  "input": "ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่ อยากได้รถกระบะไว้ขนของ งบไม่เกิน 700,000",
+  "expected": "reset",
+  "classifierObserved": "in_scope",
+  "observed": "reset",
+  "status": "supported"
+}

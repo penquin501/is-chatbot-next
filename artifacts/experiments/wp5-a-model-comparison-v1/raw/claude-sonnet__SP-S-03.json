@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "e64a22d9-8c78-4c23-9f75-fed211b67170",
+  "profileId": "SP-S-03",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:21:50.626Z",
+  "completedAt": "2026-07-29T12:22:01.804Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากได้ Honda งบไม่เกิน 600,000 บาท ราคาและเลขไมล์สำคัญเท่ากัน"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBrands\",\n      \"previousValue\": null,\n      \"value\": [\"Honda\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้ Honda\",\n      \"reason\": \"User explicitly requested Honda brand\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 600000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 600,000 บาท\",\n      \"reason\": \"User set maximum budget of 600,000 THB\"\n    }\n  ],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"price\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n      \"reason\": \"User stated price and mileage are equally important\"\n    },\n    {\n      \"factor\": \"mileage\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n      \"reason\": \"User stated price and mileage are equally important\"\n    }\n  ],\n  \"importanceResolution\": \"equal\",\n  \"importanceRelation\": {\n    \"type\": \"equal\",\n    \"emphasizedFactors\": [\"price\", \"mileage\"],\n    \"deemphasizedFactors\": [],\n    \"complete\": true,\n    \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n    \"reason\": \"User explicitly stated price and mileage are equally important\"\n  },\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\"Honda\"],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-03",
+    "understoodAssertions": [
+      "brand=honda",
+      "budgetMax=600000",
+      "price=mileage equal importance"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-03",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

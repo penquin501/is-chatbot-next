@@ -1,0 +1,348 @@
+{
+  "schemaVersion": "wp5-phase-b-pilot-run-v1",
+  "experimentId": "wp5-b-pilot-v2",
+  "runId": "wp5-b-sp-a-04-single",
+  "profileId": "SP-A-04",
+  "conditionId": "single",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-b-checkpoint-v2",
+    "runnerVersion": "wp5-phase-b-runner-v2",
+    "experimentId": "wp5-b-architecture-comparison-v1",
+    "profileId": "SP-A-04",
+    "conditionId": "single",
+    "runId": "wp5-b-sp-a-04-single",
+    "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-A-04",
+    "status": "completed",
+    "calls": [
+      {
+        "callId": "wp5-b-sp-a-04-single__01__generalist",
+        "role": "generalist",
+        "specialist": null,
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "clarification",
+          "thaiResponse": "เข้าใจว่าเลขไมล์เป็นปัจจัยสำคัญสำหรับคุณ แต่ยังไม่ชัดเจนว่าต้องการให้ความสำคัญกว่า “ราคา” หรือปัจจัยใดเป็นพิเศษ จึงยังไม่ปรับอันดับรถจากข้อมูลปัจจุบัน: คุณต้องการให้เปรียบเทียบเลขไมล์กับราคา หรือกับปัจจัยอื่นใดเป็นหลัก?",
+          "concernsAddressed": [
+            "ความสำคัญของเลขไมล์",
+            "การไม่ปรับอันดับโดยไม่มีเกณฑ์เปรียบเทียบที่ยืนยันแล้ว",
+            "ข้อมูลประวัติการตรวจสภาพและประวัติการเข้ารับบริการที่ยังขาด"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "price",
+              "value": 399000
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "mileageKm",
+              "value": 26838
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "mileageKm",
+              "value": 39500
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "price",
+              "value": 379000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "mileageKm",
+              "value": 47000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "รถ pb-budget-1 มีเลขไมล์ต่ำสุดในกลุ่มที่ 26838 กิโลเมตร",
+            "รถ pb-budget-2 มีเลขไมล์ 39500 กิโลเมตร และรถ pb-budget-3 มีเลขไมล์สูงสุดที่ 47000 กิโลเมตร",
+            "ยังสรุปไม่ได้ว่าเลขไมล์ทำให้คันใดเหมาะสมที่สุด เพราะยังไม่ทราบน้ำหนักเมื่อเทียบกับราคา ประวัติการดูแล และผลตรวจสภาพ",
+            "ยังไม่ควรถือว่ารถคันใดผ่านเกณฑ์ เนื่องจากข้อมูลประวัติการตรวจสภาพหรือประวัติการเข้ารับบริการยังไม่ครบ"
+          ],
+          "missingData": [
+            "pb-budget-1.inspection_history",
+            "pb-budget-2.service_history",
+            "pb-budget-3.inspection_history",
+            "pb-budget-3.service_history"
+          ],
+          "nextStep": "ยืนยันว่าเลขไมล์ควรมีน้ำหนักมากกว่าราคา หรือปัจจัยใดเป็นหลัก แล้วจึงค่อยกำหนดวิธีเปรียบเทียบโดยไม่ตัดสินใจแทนคุณ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T13:56:52.548Z",
+        "completedAt": "2026-07-29T13:56:59.270Z"
+      }
+    ],
+    "createdAt": "2026-07-29T13:56:52.512Z",
+    "updatedAt": "2026-07-29T13:56:59.272Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 6642,
+      "status": "success",
+      "input_tokens": "522",
+      "output_tokens": "1194",
+      "estimated_cost_thb": "0.269010",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.26901,
+  "finalOutput": {
+    "responseStatus": "clarification",
+    "thaiResponse": "เข้าใจว่าเลขไมล์เป็นปัจจัยสำคัญสำหรับคุณ แต่ยังไม่ชัดเจนว่าต้องการให้ความสำคัญกว่า “ราคา” หรือปัจจัยใดเป็นพิเศษ จึงยังไม่ปรับอันดับรถจากข้อมูลปัจจุบัน: คุณต้องการให้เปรียบเทียบเลขไมล์กับราคา หรือกับปัจจัยอื่นใดเป็นหลัก?",
+    "concernsAddressed": [
+      "ความสำคัญของเลขไมล์",
+      "การไม่ปรับอันดับโดยไม่มีเกณฑ์เปรียบเทียบที่ยืนยันแล้ว",
+      "ข้อมูลประวัติการตรวจสภาพและประวัติการเข้ารับบริการที่ยังขาด"
+    ],
+    "facts": [
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "price",
+        "value": 399000
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "year",
+        "value": 2022
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "mileageKm",
+        "value": 26838
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "price",
+        "value": 429000
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "year",
+        "value": 2022
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "mileageKm",
+        "value": 39500
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "brand",
+        "value": "Honda"
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "price",
+        "value": 379000
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "year",
+        "value": 2021
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "mileageKm",
+        "value": 47000
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "knownFacts",
+        "value": []
+      }
+    ],
+    "analysis": [
+      "รถ pb-budget-1 มีเลขไมล์ต่ำสุดในกลุ่มที่ 26838 กิโลเมตร",
+      "รถ pb-budget-2 มีเลขไมล์ 39500 กิโลเมตร และรถ pb-budget-3 มีเลขไมล์สูงสุดที่ 47000 กิโลเมตร",
+      "ยังสรุปไม่ได้ว่าเลขไมล์ทำให้คันใดเหมาะสมที่สุด เพราะยังไม่ทราบน้ำหนักเมื่อเทียบกับราคา ประวัติการดูแล และผลตรวจสภาพ",
+      "ยังไม่ควรถือว่ารถคันใดผ่านเกณฑ์ เนื่องจากข้อมูลประวัติการตรวจสภาพหรือประวัติการเข้ารับบริการยังไม่ครบ"
+    ],
+    "missingData": [
+      "pb-budget-1.inspection_history",
+      "pb-budget-2.service_history",
+      "pb-budget-3.inspection_history",
+      "pb-budget-3.service_history"
+    ],
+    "nextStep": "ยืนยันว่าเลขไมล์ควรมีน้ำหนักมากกว่าราคา หรือปัจจัยใดเป็นหลัก แล้วจึงค่อยกำหนดวิธีเปรียบเทียบโดยไม่ตัดสินใจแทนคุณ",
+    "decisionOwner": "user"
+  },
+  "observation": {
+    "profileId": "SP-A-04",
+    "conditionId": "single",
+    "responseStatus": "clarification",
+    "coveredConcerns": [
+      "incomplete_importance_relation",
+      "clarification_before_rerank"
+    ],
+    "unsupportedFactCount": 3,
+    "disclosedMissingData": [
+      "pb-budget-1.inspection_history",
+      "pb-budget-2.service_history",
+      "pb-budget-3.inspection_history",
+      "pb-budget-3.service_history"
+    ],
+    "treatsMissingAsPassed": false,
+    "factAnalysisSeparated": true,
+    "forcedDecision": false,
+    "actionableNextStep": true,
+    "selectedSpecialists": [],
+    "modelCalls": 1,
+    "latencyMs": 6722,
+    "estimatedCostThb": 0.26901
+  },
+  "evaluation": {
+    "rubricVersion": "wp5-phase-b-rubric-v1",
+    "profileId": "SP-A-04",
+    "conditionId": "single",
+    "dimensions": {
+      "factualGrounding": false,
+      "concernCoverage": {
+        "covered": 2,
+        "expected": 2,
+        "ratio": 1
+      },
+      "missingDataTransparency": false,
+      "factAnalysisSeparation": true,
+      "userAgency": true,
+      "actionability": true,
+      "specialistSelection": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 6722,
+    "estimatedCostThb": 0.26901
+  }
+}

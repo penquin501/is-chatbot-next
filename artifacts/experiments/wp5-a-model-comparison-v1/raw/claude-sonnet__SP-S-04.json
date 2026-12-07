@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "911c4170-b84c-4509-9734-c4eb3c94ceee",
+  "profileId": "SP-S-04",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:22:08.868Z",
+  "completedAt": "2026-07-29T12:22:21.771Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "หารถคันเล็กขับในเมือง จอดง่าย เกียร์ออโต้ งบประมาณ 350,000 บาท"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": null,\n      \"value\": [\"รถคันเล็ก\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"รถคันเล็ก\",\n      \"reason\": \"User explicitly requested a small car body type.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"transmission\",\n      \"previousValue\": null,\n      \"value\": \"auto\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เกียร์ออโต้\",\n      \"reason\": \"User explicitly requested automatic transmission.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 350000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบประมาณ 350,000 บาท\",\n      \"reason\": \"User explicitly stated a budget of 350,000 baht.\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ขับในเมือง\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ขับในเมือง\",\n      \"reason\": \"User explicitly stated the car will be used for city driving.\"\n    },\n    {\n      \"value\": \"จอดง่าย\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"จอดง่าย\",\n      \"reason\": \"User explicitly stated they want a car that is easy to park.\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 350000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\"รถคันเล็ก\"],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": \"auto\",\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-04",
+    "understoodAssertions": [
+      "budgetTarget=350000",
+      "transmission=automatic",
+      "usageContext=city",
+      "compact preference"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-04",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 4,
+      "matched": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

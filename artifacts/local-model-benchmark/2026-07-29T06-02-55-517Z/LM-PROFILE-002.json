@@ -1,0 +1,37 @@
+{
+  "caseId": "LM-PROFILE-002",
+  "task": "profile_extraction",
+  "title": "ตีความความสำคัญเท่ากันโดยไม่บังคับให้ผู้ใช้ให้คะแนน",
+  "status": "completed",
+  "latencyMs": 16629,
+  "rawOutput": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"update\",\n      \"field\": \"preferences\",\n      \"previousValue\": null,\n      \"value\": [\n        {\n          \"factor\": \"price\",\n          \"rawWeight\": null,\n          \"importance\": \"equal\",\n          \"source\": \"explicit\",\n          \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n          \"reason\": \"用户明确表示价格和里程数同等重要\"\n        },\n        {\n          \"factor\": \"mileage\",\n          \"rawWeight\": null,\n          \"importance\": \"equal\",\n          \"source\": \"explicit\",\n          \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n          \"reason\": \"用户明确表示价格和里程数同等重要\"\n        }\n      ]\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"price and mileage are equally important\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n      \"reason\": \"用户明确表示价格和里程数同等重要\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"price\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n      \"reason\": \"用户明确表示价格和里程数同等重要\"\n    },\n    {\n      \"factor\": \"mileage\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n      \"reason\": \"用户明确表示价格和里程数同等重要\"\n    }\n  ],\n  \"importanceResolution\": \"ranked\",\n  \"importanceRelation\": {\n    \"type\": \"absolute_priority\",\n    \"emphasizedFactors\": [\"price\", \"mileage\"],\n    \"deemphasizedFactors\": [],\n    \"complete\": true,\n    \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n    \"reason\": \"用户明确表示价格和里程数同等重要\"\n  },\n  \"skippedQuestionKey\": null\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "direct_schema",
+      "passed": false,
+      "detail": "changes.0.source, changes.0.evidenceText, changes.0.reason, legacyCriteria"
+    },
+    {
+      "name": "production_compatibility",
+      "passed": true,
+      "detail": "sanitized/recovered output passes the production contract"
+    },
+    {
+      "name": "conversation_action",
+      "passed": true,
+      "detail": "actual=provide_info"
+    },
+    {
+      "name": "importance_resolution",
+      "passed": false,
+      "detail": "actual=ranked"
+    }
+  ],
+  "passed": false,
+  "error": null
+}

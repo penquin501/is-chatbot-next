@@ -1,0 +1,645 @@
+{
+  "schemaVersion": "wp5-phase-b-checkpoint-v2",
+  "runnerVersion": "wp5-phase-b-runner-v2",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "profileId": "SP-C-01",
+  "conditionId": "conditional-multi",
+  "runId": "wp5-b-sp-c-01-conditional-multi",
+  "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-01",
+  "status": "completed",
+  "calls": [
+    {
+      "callId": "wp5-b-sp-c-01-conditional-multi__01__advisor_selection",
+      "role": "advisor_selection",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "action": "analyze",
+        "specialists": [
+          "usage",
+          "mechanic",
+          "valuation"
+        ],
+        "reason": "มีข้อมูลเพียงพอสำหรับเปรียบเทียบความเหมาะสมกับครอบครัว การใช้งานประจำวัน/เดินทางไกล และประเมินราคาเบื้องต้นจากรุ่น ปี ไมล์ และงบประมาณ ขณะเดียวกันประวัติการตรวจและบำรุงรักษาที่ยังขาดควรให้ผู้เชี่ยวชาญตรวจสอบเพิ่มเติม",
+        "clarification": null
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:55:35.629Z",
+      "completedAt": "2026-07-29T13:55:39.147Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-01-conditional-multi__02__usage",
+      "role": "specialist",
+      "specialist": "usage",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "completed",
+        "thaiResponse": "จากข้อมูลที่มี รถทั้ง 3 คันอยู่ในงบประมาณ แต่เหมาะกับความต้องการของครอบครัวต่างกัน โดย Toyota Sienta V มีข้อมูลที่ตอบโจทย์การขึ้นลงสะดวกมากที่สุดจากประตูสไลด์และเบาะ 7 ที่นั่ง อย่างไรก็ตาม ยังขาดประวัติการตรวจสภาพและประวัติการบำรุงรักษา Honda BR-V SV มีเบาะ 7 ที่นั่งและปีรถใหม่กว่า แต่ยังไม่มีข้อมูลด้านความสะดวกในการเปิดประตูและการขึ้นลง ส่วน Toyota Corolla Cross มีราคาสูงสุดใกล้เพดานงบและมี 5 ที่นั่ง จึงควรตรวจว่าพื้นที่สัมภาระเพียงพอสำหรับการเดินทางของครอบครัวหรือไม่ ทั้ง 3 คันควรตรวจสภาพจริงและประวัติรถก่อนตัดสินใจ",
+        "concernsAddressed": [
+          "ความเหมาะสมสำหรับครอบครัวที่มีเด็กและผู้สูงอายุ",
+          "ความสะดวกในการขึ้นลง",
+          "จำนวนที่นั่ง",
+          "พื้นที่สัมภาระ",
+          "การใช้งานรับส่งทุกวันและเดินทางไกล",
+          "งบประมาณไม่เกิน 800,000 บาท",
+          "ข้อมูลและประวัติรถที่ควรตรวจเพิ่ม"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-family-1",
+            "field": "price",
+            "value": 598000
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "year",
+            "value": 2020
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "mileageKm",
+            "value": 58000
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "bodyType",
+            "value": "SUV/MPV"
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "knownFacts",
+            "value": [
+              "7 seats",
+              "sliding door"
+            ]
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "price",
+            "value": 749000
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "mileageKm",
+            "value": 42000
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "bodyType",
+            "value": "SUV/MPV"
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "knownFacts",
+            "value": [
+              "7 seats"
+            ]
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "price",
+            "value": 799000
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "mileageKm",
+            "value": 49000
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "bodyType",
+            "value": "SUV"
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "knownFacts",
+            "value": [
+              "5 seats"
+            ]
+          }
+        ],
+        "analysis": [
+          "Toyota Sienta V: ข้อดีคือมี 7 ที่นั่งและประตูสไลด์ ซึ่งเป็นข้อมูลที่สนับสนุนความสะดวกในการขึ้นลงสำหรับเด็กและผู้สูงอายุ อีกทั้งราคาต่ำกว่างบสูงสุดพอสมควร ข้อจำกัดคือเป็นรถปี 2020 และยังไม่มีข้อมูลประวัติการตรวจสภาพหรือประวัติการบำรุงรักษา จึงยังประเมินความพร้อมสำหรับใช้งานทุกวันและเดินทางไกลไม่ได้ครบถ้วน",
+          "Honda BR-V SV: ข้อดีคือมี 7 ที่นั่ง ราคายังอยู่ในงบ และเป็นรถปี 2022 ข้อจำกัดคือยังไม่มีข้อมูลความสะดวกในการเปิดประตูหรือการขึ้นลง จึงยังยืนยันไม่ได้ว่าเหมาะกับผู้สูงอายุเพียงใด รวมถึงยังขาดประวัติการตรวจสภาพ",
+          "Toyota Corolla Cross: ข้อดีคือมีราคายังไม่เกินงบและเป็นรถปี 2021 ข้อจำกัดคือมี 5 ที่นั่ง จึงมีความยืดหยุ่นด้านจำนวนผู้โดยสารน้อยกว่าสองคันที่มี 7 ที่นั่ง และยังไม่มีข้อมูลขนาดพื้นที่สัมภาระ ทำให้ยังสรุปไม่ได้ว่าเพียงพอสำหรับการเดินทางไกลของครอบครัวหรือไม่",
+          "จากข้อมูลที่ให้มา ยังไม่มีข้อมูลสำคัญ เช่น ผลตรวจสภาพ ประวัติการบำรุงรักษา และรายละเอียดพื้นที่สัมภาระหรือการขึ้นลงของบางคัน จึงควรใช้ข้อมูลนี้เป็นการเปรียบเทื้องต้น ไม่ใช่ข้อยืนยันสภาพรถหรือความเหมาะสมขั้นสุดท้าย"
+        ],
+        "missingData": [
+          "pb-family-1: inspection_history",
+          "pb-family-1: service_history",
+          "pb-family-2: door_accessibility",
+          "pb-family-2: inspection_history",
+          "pb-family-3: cargo_measurement",
+          "pb-family-3: inspection_history"
+        ],
+        "nextStep": "ทดลองขึ้นลงจริงพร้อมเด็กและผู้สูงอายุ ตรวจว่าการเปิดประตู ความสูงเบาะ และการเข้าแถวที่นั่งเหมาะสมหรือไม่ ตรวจพื้นที่สัมภาระเมื่อใช้จำนวนที่นั่งตามการใช้งานจริง และขอประวัติการตรวจสภาพ ประวัติการบำรุงรักษา รวมถึงตรวจรถโดยช่างอิสระก่อนตัดสินใจ",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:55:39.183Z",
+      "completedAt": "2026-07-29T13:55:48.203Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-01-conditional-multi__03__mechanic",
+      "role": "specialist",
+      "specialist": "mechanic",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "completed",
+        "thaiResponse": "จากข้อมูลที่มี รถทั้งสามคันอยู่ภายในงบไม่เกิน 800,000 บาท และเป็นเกียร์อัตโนมัติ เหมาะต่อการใช้งานรับส่งครอบครัวในระดับหนึ่ง แต่ยังไม่ควรสรุปสภาพรถหรือความคุ้มค่าโดยรวมจนกว่าจะตรวจประวัติและสภาพจริง โดยเฉพาะรายการที่ระบุว่ายังขาดข้อมูล",
+        "concernsAddressed": [
+          "ความเหมาะสมสำหรับครอบครัวที่มีเด็กและผู้สูงอายุ",
+          "ความสะดวกในการขึ้นลง",
+          "จำนวนที่นั่ง",
+          "พื้นที่สัมภาระ",
+          "งบประมาณ",
+          "ข้อมูลและประวัติที่ควรตรวจเพิ่ม"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-family-1",
+            "field": "price",
+            "value": 598000
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "year",
+            "value": 2020
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "mileageKm",
+            "value": 58000
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "bodyType",
+            "value": "SUV/MPV"
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "knownFacts",
+            "value": [
+              "7 seats",
+              "sliding door"
+            ]
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "price",
+            "value": 749000
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "mileageKm",
+            "value": 42000
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "bodyType",
+            "value": "SUV/MPV"
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "knownFacts",
+            "value": [
+              "7 seats"
+            ]
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "price",
+            "value": 799000
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "mileageKm",
+            "value": 49000
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "bodyType",
+            "value": "SUV"
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "knownFacts",
+            "value": [
+              "5 seats"
+            ]
+          }
+        ],
+        "analysis": [
+          "pb-family-1: จุดเด่นคือมี 7 ที่นั่งและประตูสไลด์ ซึ่งโดยหลักการช่วยลดพื้นที่ที่ต้องใช้ขณะเปิดประตูและอาจสะดวกต่อการพาเด็กหรือผู้สูงอายุขึ้นลง จุดที่ต้องระวังคือยังไม่มีประวัติการตรวจสภาพและประวัติการเข้ารับบริการ จึงยังประเมินความเสี่ยงด้านสภาพรถไม่ได้",
+          "pb-family-1: ราคาต่ำสุดในชุดข้อมูล ช่วยเหลืองบประมาณสำหรับค่าเตรียมรถหรือซ่อมบำรุงที่อาจพบภายหลังได้ แต่ไม่ควรตีความว่าคุ้มค่ากว่าคันอื่นจนกว่าจะตรวจสภาพจริง",
+          "pb-family-2: มี 7 ที่นั่งและเป็นรถปี 2022 เลขไมล์ 42,000 กิโลเมตรตามข้อมูลที่ให้ ซึ่งสอดคล้องกับการใช้งานครอบครัวที่ต้องการจำนวนที่นั่งมากกว่า 5 ที่นั่ง อย่างไรก็ตาม ยังไม่มีข้อมูลความสะดวกในการเข้าประตู จึงควรทดลองให้ผู้สูงอายุและเด็กขึ้นลงจริง",
+          "pb-family-2: ราคาอยู่ใกล้เพดานงบ 800,000 บาท จึงควรเผื่องบสำหรับค่าโอน ประกัน ยาง แบตเตอรี่ และการบำรุงรักษา โดยยังไม่ทราบว่ารวมรายการใดแล้วหรือไม่",
+          "pb-family-3: มี 5 ที่นั่งและราคาสูงสุดในชุดข้อมูล จึงอาจเหมาะเมื่อจำนวนผู้โดยสารประจำไม่เกิน 5 คน แต่ข้อมูลที่มีไม่ยืนยันว่าพื้นที่สัมภาระเพียงพอเมื่อใช้ครบทุกที่นั่ง และยังไม่มีผลตรวจสภาพ",
+          "pb-family-3: เนื่องจากเป็นรถ 5 ที่นั่ง หากครอบครัวต้องเดินทางพร้อมสมาชิกหลายคนและสัมภาระจำนวนมาก ควรตรวจจำนวนผู้โดยสารจริงและทดลองจัดสัมภาระก่อนพิจารณา",
+          "รถทุกคันเป็นเกียร์อัตโนมัติและราคาไม่เกินงบตามข้อมูลที่ให้ แต่ยังไม่มีข้อมูลสำคัญเกี่ยวกับประวัติอุบัติเหตุ น้ำท่วม การเปลี่ยนชิ้นส่วน โครงสร้างรถ ระบบความปลอดภัย และสภาพอุปกรณ์ที่ใช้ในการขึ้นลง"
+        ],
+        "missingData": [
+          "inspection_history",
+          "service_history",
+          "door_accessibility",
+          "cargo_measurement"
+        ],
+        "nextStep": "ขอเอกสารและตรวจรถจริงโดยตรวจประวัติการชนหรือน้ำท่วม เลขตัวถัง ประวัติการเข้าศูนย์หรือซ่อมบำรุง เครื่องยนต์ เกียร์ ช่วงล่าง เบรก ยาง ระบบปรับอากาศ และอุปกรณ์ความปลอดภัย จากนั้นให้ผู้สูงอายุและเด็กทดลองขึ้นลง พร้อมทดลองจัดสัมภาระตามการใช้งานจริง โดยเฉพาะพื้นที่ด้านหลังเมื่อใช้ที่นั่งครบ",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:55:48.242Z",
+      "completedAt": "2026-07-29T13:55:58.222Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-01-conditional-multi__04__valuation",
+      "role": "specialist",
+      "specialist": "valuation",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "completed",
+        "thaiResponse": "รถทั้งสามคันอยู่ภายในงบไม่เกิน 800,000 บาท แต่ความเหมาะสมต่างกันตามจำนวนผู้โดยสาร ความสะดวกในการขึ้นลง และพื้นที่สัมภาระ ข้อมูลปัจจุบันยังไม่เพียงพอที่จะยืนยันสภาพรถ ประวัติการดูแล หรือความสะดวกสำหรับผู้สูงอายุได้ จึงควรตรวจสอบข้อมูลที่ขาดก่อนตัดสินใจ",
+        "concernsAddressed": [
+          "ความเหมาะสมสำหรับครอบครัวที่มีเด็กและผู้สูงอายุ",
+          "ความสะดวกในการขึ้นลง",
+          "จำนวนที่นั่ง",
+          "พื้นที่สัมภาระ",
+          "ความคุ้มค่าเมื่อเทียบกับงบประมาณ",
+          "ประวัติการตรวจสภาพและการบำรุงรักษา"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-family-1",
+            "field": "price",
+            "value": 598000
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "year",
+            "value": 2020
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "mileageKm",
+            "value": 58000
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "bodyType",
+            "value": "SUV/MPV"
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "knownFacts",
+            "value": [
+              "7 seats",
+              "sliding door"
+            ]
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "price",
+            "value": 749000
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "mileageKm",
+            "value": 42000
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "bodyType",
+            "value": "SUV/MPV"
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "knownFacts",
+            "value": [
+              "7 seats"
+            ]
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "price",
+            "value": 799000
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "mileageKm",
+            "value": 49000
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "bodyType",
+            "value": "SUV"
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "knownFacts",
+            "value": [
+              "5 seats"
+            ]
+          }
+        ],
+        "analysis": [
+          "pb-family-1: ข้อดีคือมี 7 ที่นั่งและประตูสไลด์ ซึ่งจากข้อมูลที่ให้มาสอดคล้องกับการใช้งานที่ต้องรับส่งเด็กและผู้สูงอายุ รวมถึงช่วยให้มีทางเลือกในการจัดที่นั่งมากกว่าแบบ 5 ที่นั่ง ราคา 598,000 บาท ต่ำกว่างบประมาณ 202,000 บาท จึงเหลืองบสำหรับค่าโอน ประกัน การบำรุงรักษา หรืออุปกรณ์เพิ่มเติม ข้อจำกัดคือเป็นรถปี 2020 และมีระยะทาง 58,000 กิโลเมตร อีกทั้งยังไม่มีประวัติการตรวจสภาพและประวัติการเข้าศูนย์หรือบำรุงรักษา จึงยังประเมินสภาพจริงและความคุ้มค่าโดยรวมไม่ได้",
+          "pb-family-2: ข้อดีคือเป็นรถปี 2022 ระยะทาง 42,000 กิโลเมตร และมี 7 ที่นั่ง เหมาะกับความต้องการด้านจำนวนผู้โดยสารมากกว่ารถ 5 ที่นั่ง ราคา 749,000 บาท ต่ำกว่างบประมาณ 51,000 บาท ข้อจำกัดคือยังไม่มีข้อมูลว่าประตูและตำแหน่งเบาะนั่งอำนวยความสะดวกต่อการขึ้นลงของผู้สูงอายุหรือไม่ รวมถึงไม่มีประวัติการตรวจสภาพ จึงควรทดลองขึ้นลงจริงและตรวจรถก่อนประเมินความเหมาะสม",
+          "pb-family-3: ข้อดีคือเป็นรถปี 2021 และมีระบบเกียร์อัตโนมัติ ราคา 799,000 บาท ยังอยู่ในงบ แต่เหลือส่วนต่างเพียง 1,000 บาท ซึ่งอาจทำให้มีงบสำรองสำหรับค่าใช้จ่ายหลังซื้อจำกัด ข้อจำกัดสำคัญคือมี 5 ที่นั่ง จึงอาจไม่เพียงพอหากต้องเดินทางพร้อมสมาชิกหลายคน และยังไม่มีข้อมูลการวัดพื้นที่สัมภาระ จึงยังยืนยันไม่ได้ว่าเพียงพอสำหรับการเดินทางไกลหรือไม่",
+          "เมื่อพิจารณาเฉพาะข้อมูลที่มี รถ 7 ที่นั่งตอบโจทย์จำนวนผู้โดยสารมากกว่ารถ 5 ที่นั่ง แต่ความสะดวกในการขึ้นลงและพื้นที่สัมภาระยังควรตรวจจากรถจริง ไม่ควรสรุปจากประเภทรถเพียงอย่างเดียว",
+          "ยังไม่สามารถจัดอันดับความคุ้มค่าโดยรวมได้อย่างมั่นใจ เพราะไม่มีข้อมูลสภาพตัวถัง เครื่องยนต์ ระบบความปลอดภัย ยาง แบตเตอรี่ ค่าใช้จ่ายบำรุงรักษาที่ใกล้ถึงกำหนด และประวัติอุบัติเหตุหรือการใช้งานหนัก"
+        ],
+        "missingData": [
+          "inspection_history",
+          "service_history",
+          "door_accessibility",
+          "cargo_measurement"
+        ],
+        "nextStep": "ขอเอกสารประวัติการตรวจสภาพและการบำรุงรักษา ตรวจประวัติอุบัติเหตุและเลขตัวถัง ทดลองให้เด็กหรือผู้สูงอายุขึ้นลงจริง ตรวจพื้นที่เบาะแถวสอง แถวสาม และพื้นที่สัมภาระเมื่อใช้งานครบตามจำนวนคน รวมถึงตรวจสภาพรถโดยช่างอิสระก่อนซื้อ",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:55:58.259Z",
+      "completedAt": "2026-07-29T13:56:09.559Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-01-conditional-multi__05__synthesis",
+      "role": "synthesis",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "completed",
+        "thaiResponse": "รถทั้งสามคันอยู่ในงบไม่เกิน 800,000 บาทและเป็นเกียร์อัตโนมัติ แต่เหมาะกับการใช้งานของครอบครัวในด้านต่างกัน จากข้อมูลที่มี Toyota Sienta V มีข้อมูลที่สนับสนุนเรื่องการขึ้นลงสะดวกมากที่สุดจากประตูสไลด์และ 7 ที่นั่ง ขณะที่ Honda BR-V SV มี 7 ที่นั่งและเป็นรถปีใหม่กว่า แต่ยังไม่มีข้อมูลด้านการเข้าประตูและการขึ้นลง ส่วน Toyota Corolla Cross มี 5 ที่นั่งและราคาใกล้เพดานงบ จึงควรตรวจว่าจำนวนที่นั่งและพื้นที่สัมภาระเพียงพอต่อการใช้งานจริงหรือไม่ ทั้งนี้ยังไม่ควรสรุปสภาพรถหรือความคุ้มค่าโดยรวมจนกว่าจะตรวจประวัติและสภาพจริง",
+        "concernsAddressed": [
+          "ความเหมาะสมสำหรับครอบครัวที่มีเด็กและผู้สูงอายุ",
+          "ความสะดวกในการขึ้นลง",
+          "จำนวนที่นั่ง",
+          "พื้นที่สัมภาระ",
+          "การใช้งานรับส่งทุกวันและเดินทางไกล",
+          "งบประมาณไม่เกิน 800,000 บาท",
+          "ประวัติการตรวจสภาพและการบำรุงรักษาที่ควรตรวจเพิ่ม"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-family-1",
+            "field": "price",
+            "value": 598000
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "year",
+            "value": 2020
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "mileageKm",
+            "value": 58000
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "bodyType",
+            "value": "SUV/MPV"
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-family-1",
+            "field": "knownFacts",
+            "value": [
+              "7 seats",
+              "sliding door"
+            ]
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "price",
+            "value": 749000
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "mileageKm",
+            "value": 42000
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "bodyType",
+            "value": "SUV/MPV"
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-family-2",
+            "field": "knownFacts",
+            "value": [
+              "7 seats"
+            ]
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "price",
+            "value": 799000
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "mileageKm",
+            "value": 49000
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "bodyType",
+            "value": "SUV"
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-family-3",
+            "field": "knownFacts",
+            "value": [
+              "5 seats"
+            ]
+          }
+        ],
+        "analysis": [
+          "Toyota Sienta V: มี 7 ที่นั่งและประตูสไลด์ ซึ่งสนับสนุนความสะดวกในการพาเด็กหรือผู้สูงอายุขึ้นลง และมีราคาต่ำกว่างบประมาณพอสมควร ข้อจำกัดคือยังขาดประวัติการตรวจสภาพและประวัติการบำรุงรักษา จึงยังประเมินความพร้อมสำหรับการใช้งานทุกวันและเดินทางไกลไม่ได้ครบถ้วน",
+          "Honda BR-V SV: มี 7 ที่นั่ง เป็นรถปี 2022 และมีระยะทางตามข้อมูลน้อยกว่าอีกสองคันในชุดนี้ แต่ยังไม่มีข้อมูลความสะดวกในการเปิดประตูและตำแหน่งเบาะสำหรับผู้สูงอายุ รวมถึงยังขาดประวัติการตรวจสภาพ จึงควรทดลองขึ้นลงจริง",
+          "Toyota Corolla Cross: เป็นรถปี 2021 และราคาไม่เกินงบ แต่มี 5 ที่นั่ง จึงอาจมีความยืดหยุ่นด้านจำนวนผู้โดยสารน้อยกว่าสองคันที่มี 7 ที่นั่ง อีกทั้งยังไม่มีข้อมูลการวัดพื้นที่สัมภาระ ทำให้ยังยืนยันไม่ได้ว่าเพียงพอเมื่อเดินทางไกล",
+          "เมื่อพิจารณาเฉพาะข้อมูลที่มี รถ 7 ที่นั่งตอบโจทย์จำนวนผู้โดยสารมากกว่ารถ 5 ที่นั่ง แต่ความสะดวกในการขึ้นลง พื้นที่สัมภาระ และความพร้อมของรถต้องตรวจจากรถจริง ไม่ควรสรุปจากประเภทรถเพียงอย่างเดียว",
+          "รถทั้งสามคันยังไม่มีข้อมูลสำคัญเกี่ยวกับประวัติอุบัติเหตุ น้ำท่วม การเปลี่ยนชิ้นส่วน โครงสร้างรถ ระบบความปลอดภัย ยาง แบตเตอรี่ และค่าใช้จ่ายบำรุงรักษาที่ใกล้ถึงกำหนด จึงยังจัดอันดับความคุ้มค่าโดยรวมไม่ได้อย่างมั่นใจ"
+        ],
+        "missingData": [
+          "pb-family-1: inspection_history",
+          "pb-family-1: service_history",
+          "pb-family-2: door_accessibility",
+          "pb-family-2: inspection_history",
+          "pb-family-3: cargo_measurement",
+          "pb-family-3: inspection_history"
+        ],
+        "nextStep": "ขอประวัติการตรวจสภาพและการบำรุงรักษา ตรวจประวัติอุบัติเหตุหรือน้ำท่วมและเลขตัวถัง ให้ผู้สูงอายุและเด็กทดลองขึ้นลงจริง ตรวจความสูงเบาะและการเข้าถึงแถวที่นั่ง รวมถึงทดลองจัดสัมภาระตามจำนวนผู้โดยสารและการใช้งานจริง จากนั้นควรให้ช่างอิสระตรวจรถก่อนตัดสินใจ",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:56:09.598Z",
+      "completedAt": "2026-07-29T13:56:18.559Z"
+    }
+  ],
+  "createdAt": "2026-07-29T13:55:35.595Z",
+  "updatedAt": "2026-07-29T13:56:18.562Z"
+}

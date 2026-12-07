@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "aa0a5d85-98a5-4004-90b7-f4695e01fabe",
+  "profileId": "SP-C-03",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T12:40:39.154Z",
+  "completedAt": "2026-07-29T12:41:17.958Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic อยากได้รถขับไปทำงาน ดูแลง่ายกับอู่ทั่วไป งบไม่เกิน 650,000"
+    },
+    {
+      "role": "assistant",
+      "content": "โอเคครับ งบไม่เกิน 650,000 ชอบทรงซีดานอย่าง Civic ใช้งานประจำวัน เน้นซ่อมง่ายตามอู่ทั่วไป — เดี๋ยวช่วยดูให้ครับ แล้วพี่อยากได้รถปีหลังๆ ใช่ไหมครับ หรือมีรุ่นอื่นที่สนใจเพิ่มเติมไหมครับ?"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": null,\n      \"value\": [\"sedan\"],\n      \"source\": \"inferred\",\n      \"evidenceText\": \"ชอบทรง Civic\",\n      \"reason\": \"Civic มีดีไซน์แบบ sedan ดังนั้นผู้ใช้ชอบรถแบบ sedan\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"usageContext\",\n      \"previousValue\": null,\n      \"value\": \"commute_to_work\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ขับไปทำงาน\",\n      \"reason\": \"ผู้ใช้ระบุการใช้งานหลักคือขับไปทำงาน\"\n    },\n    {\n      \"operation\": \"update\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 650000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 650,000\",\n      \"reason\": \"ผู้ใช้ระบุงบสูงสุดไว้ที่ 650,000 บาท\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"concerns\",\n      \"previousValue\": null,\n      \"value\": \"ease_of_maintenance_at_local_garages\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ดูแลง่ายกับอู่ทั่วไป\",\n      \"reason\": \"ผู้ใช้ต้องการให้รถสามารถซ่อมบำรุงง่ายที่อู่ทั่วไป\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"commute_to_work\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ขับไปทำงาน\",\n      \"reason\": \"การใช้งานหลักที่ผู้ใช้ระบุ\"\n    }\n  ],\n  \"concerns\": [\n    {\n      \"value\": \"ease_of_maintenance_at_local_garages\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ดูแลง่ายกับอู่ทั่วไป\",\n      \"reason\": \"ความต้องการให้ซ่อมง่ายที่อู่ทั่วไป\"\n    }\n  ],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 650000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\"sedan\"],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-03",
+    "understoodAssertions": [
+      "Civic is a soft reference",
+      "budgetMax=650000",
+      "serviceability preference",
+      "bodyType=sedan"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-03",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 4,
+      "matched": 3,
+      "precision": 0.75,
+      "recall": 1,
+      "f1": 0.8571,
+      "missing": [],
+      "unsupported": [
+        "bodyType=sedan"
+      ]
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 1,
+      "assertions": [
+        "bodyType=sedan"
+      ],
+      "pass": false
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": false,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

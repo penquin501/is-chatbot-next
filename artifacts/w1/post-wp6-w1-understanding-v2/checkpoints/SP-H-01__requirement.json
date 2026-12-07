@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "68de072d-77cb-4a7f-a3e4-1336747f898d",
+  "profileId": "SP-H-01",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-19T12:54:26.085Z",
+  "completedAt": "2026-11-19T12:54:33.800Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "หารถเก๋ง Toyota ไปทำงาน งบไม่เกิน 600,000"
+    },
+    {
+      "role": "user",
+      "content": "ถ้าเป็น SUV และเพิ่มงบเป็น 700,000 บาทล่ะ"
+    }
+  ],
+  "rawExtractionResponse": [
+    "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":600000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 600,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 600,000 บาท\"},{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"Toyota\"],\"source\":\"explicit\",\"evidenceText\":\"หารถเก๋ง Toyota\",\"reason\":\"ระบุแบรนด์ Toyota ที่ต้องการค้นหา\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"sedan\"],\"source\":\"explicit\",\"evidenceText\":\"หารถเก๋ง Toyota\",\"reason\":\"ระบุประเภทรถเก๋งที่ต้องการค้นหา\"}],\"usageContext\":[{\"value\":\"เดินทางไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"ไปทำงาน\",\"reason\":\"ระบุการใช้งานสำหรับเดินทางไปทำงาน\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":600000,\"preferredBrands\":[\"Toyota\"],\"avoidBrands\":[],\"preferredBodyTypes\":[\"sedan\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+    "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"start_or_update\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"preferredBodyTypes\",\"previousValue\":[\"sedan\"],\"value\":[\"SUV\"],\"source\":\"explicit\",\"evidenceText\":\"ถ้าเป็น SUV\",\"reason\":\"เสนอประเภทรถ SUV เป็นเงื่อนไขสำรวจทางเลือก\"},{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":600000,\"value\":700000,\"source\":\"explicit\",\"evidenceText\":\"เพิ่มงบเป็น 700,000 บาท\",\"reason\":\"เสนอเพิ่มงบสูงสุดเป็น 700,000 บาทสำหรับสถานการณ์สำรวจ\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":700000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"SUV\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}"
+  ],
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-H-01",
+    "understoodAssertions": [
+      "temporary bodyType=suv",
+      "temporary budgetMax=700000"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "stateEvidence": {
+      "status": "insufficient",
+      "expectedAction": "temporary_scenario_preserve_base_until_confirmation",
+      "observed": [
+        "temporary bodyType=suv",
+        "temporary budgetMax=700000"
+      ],
+      "missing": [
+        "base preserved"
+      ],
+      "source": "raw_extraction"
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-H-01",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 2,
+      "matched": 2,
+      "precision": 1,
+      "recall": 0.6667,
+      "f1": 0.8,
+      "missing": [
+        "base preserved"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 3,
+      "ratio": 0.6667
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": false,
+      "reasons": [
+        "state_evidence_insufficient"
+      ]
+    },
+    "stateEvidence": {
+      "status": "insufficient",
+      "expectedAction": "temporary_scenario_preserve_base_until_confirmation",
+      "observed": [
+        "temporary bodyType=suv",
+        "temporary budgetMax=700000"
+      ],
+      "missing": [
+        "base preserved"
+      ],
+      "source": "raw_extraction"
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": false,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "6089f38b-6f98-4c7b-a1b6-b8786fe70ec2",
+  "profileId": "SP-C-05",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T12:44:14.073Z",
+  "completedAt": "2026-07-29T12:44:45.888Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "Toyota หรือ Honda ก็ได้ งบไม่เกิน 600,000 เกียร์ออโต้ แต่ไม่เอา hatchback ใช้กับครอบครัว 3 คน"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBrands\",\n      \"value\": [\"Toyota\", \"Honda\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"Toyota หรือ Honda ก็ได้\",\n      \"reason\": \"User explicitly mentions preference for either Toyota or Honda.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"value\": 600000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 600,000\",\n      \"reason\": \"User specifies maximum budget of 600,000 THB.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"transmission\",\n      \"value\": \"auto\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เกียร์ออโต้\",\n      \"reason\": \"User explicitly requires automatic transmission.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"avoidBrands\",\n      \"value\": [],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"Toyota หรือ Honda ก็ได้\",\n      \"reason\": \"User expresses openness to Toyota and Honda, implying no avoidance beyond stated preference.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBodyTypes\",\n      \"value\": [],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไม่เอา hatchback\",\n      \"reason\": \"User explicitly excludes hatchback, but does not specify preferred body type.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"usageContext\",\n      \"value\": \"ใช้กับครอบครัว 3 คน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้กับครอบครัว 3 คน\",\n      \"reason\": \"User states the vehicle will be used by a family of three, indicating need for family suitability.\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ใช้กับครอบครัว 3 คน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้กับครอบครัว 3 คน\",\n      \"reason\": \"User explicitly states usage context for a family of three.\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [\n    {\n      \"factor\": \"transmission\",\n      \"expectedValue\": \"auto\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เกียร์ออโต้\",\n      \"reason\": \"User explicitly requires automatic transmission as a must-have.\"\n    },\n    {\n      \"factor\": \"bodyType\",\n      \"expectedValue\": \"not_hatchback\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไม่เอา hatchback\",\n      \"reason\": \"User explicitly excludes hatchback vehicles, indicating a must-not-have condition.\"\n    }\n  ],\n  \"preferences\": [\n    {\n      \"factor\": \"brand\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"Toyota หรือ Honda ก็ได้\",\n      \"reason\": \"User treats Toyota and Honda equally, showing no preference between them.\"\n    },\n    {\n      \"factor\": \"budget\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 600,000\",\n      \"reason\": \"Budget is specified but not compared in importance to other factors.\"\n    }\n  ],\n  \"importanceResolution\": \"equal\",\n  \"importanceRelation\": {\n    \"type\": \"equal\",\n    \"emphasizedFactors\": [\"brand\", \"budget\"],\n    \"deemphasizedFactors\": [],\n    \"complete\": true,\n    \"evidenceText\": \"Toyota หรือ Honda ก็ได้ งบไม่เกิน 600,000\",\n    \"reason\": \"User states brand preference and budget limit without prioritizing one over the other, treating them as equally important constraints.\"\n  },\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\"Toyota\", \"Honda\"],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": \"auto\",\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-05",
+    "understoodAssertions": [
+      "brands=toyota|honda",
+      "budgetMax=600000",
+      "transmission=automatic",
+      "exclude hatchback"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-05",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 4,
+      "matched": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

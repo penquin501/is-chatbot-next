@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:google-flash:role-model-pilot-v1:ADV-006:turn-5",
+  "candidateId": "google-flash",
+  "provider": "google",
+  "model": "gemini-3.6-flash",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-5",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 5,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน document_risk",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "document_risk"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "47026731-f1ee-421f-addc-dfa27e2f5a55",
+    "callId": "role-model-pilot-v1:ADV-006:turn-5",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "google",
+    "model": "gemini-3.6-flash",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 5,
+    "startedAt": "2026-11-19T05:18:51.425Z",
+    "completedAt": "2026-11-19T05:19:06.592Z",
+    "latencyMs": 15206,
+    "inputTokens": 385,
+    "outputTokens": 735,
+    "costThb": 0.068355,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-150.txt",
+    "parsedOutput": "การวิเคราะห์ความเสี่ยงด้านเอกสารและข้อมูลของรถยนต์มือสองในรายการทั้ง 5 คัน มีรายละเอียดและข้อควรระวังตามข้อมูลจริงดังนี้\n\nToyota Corolla Altis A (อันดับ 1) ปี 2021 ไมล์ 41,000 กิโลเมตร ราคา 499,000 บาท ขาดประวัติการเข้าบริการ ซึ่งมีผลกระทบด้านการตรวจสอบย้อนหลังว่าผ่านการบำรุงรักษาตามระยะที่กำหนดหรือไม่\n\nHonda Civic B (อันดับ 2) ปี 2020 ราคา 520,000 บาท ไม่ระบุระยะทางใช้งานและขาดประวัติการเข้าบริการ ถือเป็นความเสี่ยงเรื่องการประเมินการสึกหรอ เนื่องจากไม่มีทั้งข้อมูลระยะทางและประวัติการดูแลรักษา\n\nMazda 3 C (อันดับ 3) ปี 2019 ไมล์ 58,000 กิโลเมตร ราคา 489,000 บาท ขาดเอกสารแสดงความเป็นเจ้าของ ซึ่งเป็นความเสี่ยงสำคัญทางกฎหมายที่กระทบต่อสิทธิ์ในการสืบครองและการโอนกรรมสิทธิ์โดยตรง\n\nNissan Sylphy D (อันดับ 4) ปี 2022 ไมล์ 35,000 กิโลเมตร ราคา 459,000 บาท ขาดผลการตรวจสภาพรถ ทำให้ยังไม่มีข้อมูลยืนยันความสมบูรณ์ของตัวรถและระบบกลไกในปัจจุบัน\n\nToyota Camry E (อันดับ 5) ปี 2018 ไมล์ 72,000 กิโลเมตร ราคา 530,000 บาท ขาดข้อมูลสถานะไฟแนนซ์ ซึ่งมีข้อควรระวังเกี่ยวกับภาระผูกพันทางการเงินที่อาจค้างชำระหรือความยุ่งยากในขั้นตอนการปลดจำนองและโอนชื่อ\n\nข้อสังเกตและข้อแลกเปลี่ยนในเชิงปฏิบัติต้องแยกตามประเภทเอกสารที่ขาดหาย คันที่ขาดเอกสารแสดงสิทธิ์อย่าง Mazda 3 C มีความเสี่ยงทางกฎหมายสูงสุดในการทำธุรกรรมซื้อขาย คันที่ขาดสถานะไฟแนนซ์อย่าง Toyota Camry E มีความเสี่ยงเรื่องขั้นตอนโอนกรรมสิทธิ์ ส่วนคันที่ขาดประวัติบริการหรือระยะทางอย่าง Toyota Corolla Altis A และ Honda Civic B จะมีความเสี่ยงด้านการประเมินสภาพการใช้งานจริง และคันที่ขาดผลตรวจสภาพอย่าง Nissan Sylphy D จะมีความเสี่ยงเรื่องความสมบูรณ์เชิงเทคนิค\n\nการตรวจสอบเพิ่มเติมที่ควรดำเนินการก่อนตัดสินใจ ได้แก่ การขอตรวจสอบเล่มทะเบียนฉบับจริงพร้อมชุดเอกสารโอนกรรมสิทธิ์ของ Mazda 3 C การเช็กสถานะหนี้ค้างชำระและหนังสือชำระหนี้กับสถาบันการเงินของ Toyota Camry E การนำเลขตัวถังเข้าเช็กประวัติบริการและย้อนดูเลขไมล์จริงจากศูนย์บริการสำหรับ Toyota Corolla Altis A และ Honda Civic B รวมถึงการนำ Nissan Sylphy D เข้ารับการตรวจสภาพอย่างเป็นรูปธรรมก่อนซื้อขาย\n\nทั้งนี้ ขอแจ้งให้ทราบว่าเป็นการวิเคราะห์จากข้อมูลข้อจำกัดที่ระบุไว้เท่านั้น ไม่สามารถการันตีสภาพรถจริง ประวัติที่ซ่อนอยู่ หรือความถูกต้องของเอกสารได้ และไม่ได้ชี้ขาดเพื่อเลือกรถคันใดคันหนึ่งเป็นผู้ชนะ ผู้ซื้อควรดำเนินการตรวจสอบเอกสารและตัวรถจริงด้วยตนเองก่อนทำธุรกรรมทุกครั้ง",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

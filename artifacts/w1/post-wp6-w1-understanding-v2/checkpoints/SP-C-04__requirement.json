@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "abbd1363-d3e5-49ff-a59f-3bbb93eee479",
+  "profileId": "SP-C-04",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-19T12:53:27.919Z",
+  "completedAt": "2026-11-19T12:53:36.787Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า อยากได้รถดูสุภาพ นั่งสบาย ประหยัด งบประมาณ 700,000"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":700000,\"source\":\"explicit\",\"evidenceText\":\"งบประมาณ 700,000\",\"reason\":\"ผู้ใช้ระบุงบประมาณรถไว้ที่ 700,000 บาท\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ทำงานขาย ต้องขับหลายจังหวัดและไปพบลูกค้า\",\"source\":\"explicit\",\"evidenceText\":\"ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า\",\"reason\":\"ระบุลักษณะการใช้งานเพื่อทำงานขาย เดินทางข้ามจังหวัด และพบลูกค้า\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":[{\"factor\":\"ภาพลักษณ์สุภาพ\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถดูสุภาพ\",\"reason\":\"ผู้ใช้ต้องการรถที่มีภาพลักษณ์สุภาพ\"},{\"factor\":\"ความสบายในการนั่ง\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"นั่งสบาย\",\"reason\":\"ผู้ใช้ระบุว่าต้องการรถที่นั่งสบาย\"},{\"factor\":\"ความประหยัด\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ประหยัด\",\"reason\":\"ผู้ใช้ต้องการรถที่ประหยัด\"}],\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถดูสุภาพ นั่งสบาย ประหยัด\",\"reason\":\"ผู้ใช้ระบุคุณลักษณะที่ต้องการหลายด้านโดยไม่ได้จัดลำดับความสำคัญ\"}],\"usageContext\":[{\"value\":\"ทำงานขาย ต้องขับหลายจังหวัดและไปพบลูกค้า\",\"source\":\"explicit\",\"evidenceText\":\"ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า\",\"reason\":\"ระบุการใช้งานรถเพื่อทำงานขาย เดินทางหลายจังหวัด และพบลูกค้า\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ภาพลักษณ์สุภาพ\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถดูสุภาพ\",\"reason\":\"ผู้ใช้ต้องการรถที่มีภาพลักษณ์สุภาพ\"},{\"factor\":\"ความสบายในการนั่ง\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"นั่งสบาย\",\"reason\":\"ผู้ใช้ต้องการรถที่นั่งสบาย\"},{\"factor\":\"ความประหยัด\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ประหยัด\",\"reason\":\"ผู้ใช้ต้องการรถที่ประหยัด\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":700000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-04",
+    "understoodAssertions": [
+      "budgetTarget=700000",
+      "usageContext=frequent long-distance",
+      "comfort/economy/image preferences"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-04",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "stateEvidence": {
+      "status": "not_applicable",
+      "expectedAction": "no_stateful_context",
+      "observed": [],
+      "missing": [],
+      "source": "not_applicable"
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

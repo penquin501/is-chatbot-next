@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "synthetic-profile-validation-v1",
+  "datasetVersion": "wp5-synthetic-2026-07-29-v1",
+  "generatedAt": "2026-07-29T07:57:43.800Z",
+  "valid": true,
+  "profileCount": 24,
+  "groupCounts": {
+    "simple": 6,
+    "complex": 6,
+    "ambiguous": 4,
+    "changing": 4,
+    "returning": 4
+  },
+  "uniqueIdCount": 24,
+  "provenanceCounts": {
+    "synthetic": 24
+  },
+  "issues": [],
+  "limitation": "ชุดข้อมูลนี้สร้างขึ้นเพื่อการทดลองต้นแบบ ไม่มีผู้ใช้จริงและยังไม่ได้ grounded ด้วยประวัติการขาย จึงห้ามใช้สรุปแทนพฤติกรรมลูกค้าจริง"
+}

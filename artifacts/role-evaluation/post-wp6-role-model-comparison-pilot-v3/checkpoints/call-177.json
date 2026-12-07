@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:google-next-flash-latest:role-model-pilot-v1:ADV-006:turn-2",
+  "candidateId": "google-next-flash-latest",
+  "provider": "google",
+  "model": "gemini-3.8-flash",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-2",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 2,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน usage",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "usage"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "942a5e09-b8ca-4412-91d9-cc211603e265",
+    "callId": "role-model-pilot-v1:ADV-006:turn-2",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "google",
+    "model": "gemini-3.8-flash",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 2,
+    "startedAt": "2026-11-19T05:23:39.894Z",
+    "completedAt": "2026-11-19T05:23:59.189Z",
+    "latencyMs": 19300,
+    "inputTokens": 381,
+    "outputTokens": 507,
+    "costThb": 0.15309,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-177.txt",
+    "parsedOutput": "สำหรับการพิจารณาด้านการใช้งานจากข้อมูลรถทั้ง 5 คัน มีข้อสังเกตและข้อเปรียบเทียบในเชิงการใช้งานจริงดังนี้ครับ\n\nToyota Corolla Altis ปี 2021 เลขไมล์ 41,000 กิโลเมตร และ Nissan Sylphy ปี 2022 เลขไมล์ 35,000 กิโลเมตร จัดเป็นกลุ่มรถขนาดกะทัดรัดที่ปีค่อนข้างใหม่และเลขไมล์ไม่สูง เหมาะกับการใช้งานในชีวิตประจำวัน การขับขี่ในเมือง หรือการเดินทางทั่วไปอย่างคล่องตัว อย่างไรก็ดี Sylphy ยังขาดรายงานผลการตรวจสภาพ จึงต้องให้ความสำคัญกับการตรวจเช็กระบบกลไกจริง ส่วน Corolla Altis ขาดประวัติการเข้าศูนย์บริการ จึงต้องตรวจสอบการเปลี่ยนถ่ายของเหลวและการดูแลรักษาที่ผ่านมา\n\nHonda Civic ปี 2020 มีลักษณะการใช้งานที่คล่องตัวเช่นกัน แต่เนื่องจากไม่มีข้อมูลเลขไมล์และขาดประวัติการเข้าศูนย์บริการ ทำให้ไม่สามารถประเมินความสึกหรอจากการใช้งานในอดีตได้ จึงจำเป็นต้องตรวจสอบเลขไมล์จริงและประเมินสภาพชิ้นส่วนต่างๆ อย่างละเอียด\n\nMazda 3 ปี 2019 มีเลขไมล์ 58,000 กิโลเมตร อยู่ในระดับการใช้งานปานกลาง เหมาะกับการเดินทางทั่วไป แต่มีข้อจำกัดเรื่องเอกสารแสดงความเป็นเจ้าของที่ยังไม่ครบถ้วน ซึ่งเป็นความเสี่ยงทางกฎหมายที่ต้องจัดการให้เรียบร้อยก่อนนำไปใช้งานจริง\n\nToyota Camry ปี 2018 เป็นรถขนาดใหญ่ (D-segment) ที่ให้ความสบายของห้องโดยสารและการทรงตัวที่ดี เหมาะกับการใช้งานเดินทางไกลหรือผู้โดยสารหลายคน แต่แลกมาด้วยการเป็นรถปีเก่าที่สุดและมีระยะทางวิ่งสูงสุดในกลุ่มที่ 72,000 กิโลเมตร ซึ่งต้องคำนึงถึงรอบการบำรุงรักษาตามอายุการใช้งาน รวมถึงยังมีข้อมูลสถานะทางไฟแนนซ์ที่ยังไม่ระบุชัดเจน\n\nการเลือกคันที่เหมาะสมจึงขึ้นอยู่กับรูปแบบการใช้งานของผู้ใช้ ทั้งนี้ข้อมูลยังไม่ครบถ้วนในหลายจุดและไม่สามารถรับประกันสภาพรถได้ แนะนำให้ตรวจเช็กเอกสารทางกฎหมาย สถานะภาระหนี้สิน ตรวจสอบเลขไมล์แท้ และนำรถเข้าตรวจสภาพจริงอย่างละเอียดก่อนตัดสินใจครับ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

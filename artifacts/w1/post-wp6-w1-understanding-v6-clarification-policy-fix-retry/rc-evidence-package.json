@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "w1-targeted-attribution-evidence-v2",
+  "generatedAt": "2026-11-19",
+  "experimentId": "post-wp6-w1-understanding-v6-clarification-policy-fix-retry",
+  "sourceArtifact": "artifacts/w1/post-wp6-w1-understanding-v5-clarification-policy-fix/report.json",
+  "report": "artifacts/w1/post-wp6-w1-understanding-v6-clarification-policy-fix-retry/report.json",
+  "providerCalled": true,
+  "provider": "openai / gpt-5.6-luna",
+  "scope": {
+    "caseType": "requirement_only",
+    "profiles": ["SP-C-01", "SP-A-03", "SP-A-04", "SP-H-03", "SP-R-02"],
+    "caseCount": 5
+  },
+  "retry": {
+    "priorDiagnosticArtifact": "artifacts/w1/post-wp6-w1-understanding-v5-clarification-policy-fix/report.json",
+    "reason": "SP-C-01 returned malformed profile-extraction JSON before its sales question was generated",
+    "sameApprovedProfileScope": true
+  },
+  "cost": {
+    "metricRows": 11,
+    "thb": 1.4749,
+    "hardLimitThb": 100,
+    "withinHardLimit": true
+  },
+  "result": {
+    "targetRequirementCasesPassed": 5,
+    "targetRequirementCases": 5,
+    "targetClarificationCasesPassed": 5,
+    "targetClarificationCases": 5,
+    "finalQuestionsMatchLockedTargets": 5,
+    "rawSalesQuestionsTargetSupported": 5,
+    "rawSalesQuestions": 5,
+    "fallbackApplied": 0,
+    "technicalOrQualityFailures": 0
+  },
+  "allowedClaim": "After the shared clarification policy fix and one retry within the same approved five-profile scope, all five raw provider sales questions matched their locked clarification targets without fallback, and all five final contract outputs passed. This is targeted synthetic provider evidence and not a general-user quality claim.",
+  "status": "supported_with_raw_attribution"
+}

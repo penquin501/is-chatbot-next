@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-h-03-current-profile",
+  "profileId": "SP-H-03",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-real-exposure-sp-h-03-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-h-03-current-profile",
+    "callId": "wp5-booking-intent-full-v1-sp-h-03-current-profile__01",
+    "profileId": "SP-H-03",
+    "conditionId": "current-profile",
+    "exposureId": "wp5-real-exposure-sp-h-03-2026-07-30T14:29:20.228Z",
+    "status": "quality_failure",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-H-03",
+        "conditionId": "current-profile",
+        "exposureId": "wp5-real-exposure-sp-h-03-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "6679415403082d04c30373c4",
+            "decision": "not_interested",
+            "evidenceKeys": [
+              "must_have_brand",
+              "title_HONDA_CITY_V"
+            ],
+            "rationale": "ไม่สนใจ Honda ตามความต้องการล่าสุด"
+          },
+          {
+            "vehicleId": "6672b28d56285ed4e7049a83",
+            "decision": "not_interested",
+            "evidenceKeys": [
+              "must_have_brand",
+              "title_HONDA_CITY"
+            ],
+            "rationale": "ไม่สนใจ Honda ตามความต้องการล่าสุด"
+          },
+          {
+            "vehicleId": "667ba6298b692aae5a0ea8a6",
+            "decision": "booked",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_brand",
+              "must_have_bodyType",
+              "price",
+              "mileage",
+              "title_TOYOTA_YARIS_ATIV"
+            ],
+            "rationale": "เป็น Toyota และผ่าน must-have ทุกข้อ โดยราคาและเลขไมล์เป็นข้อมูลที่ทราบครบ"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": false,
+        "issues": [
+          {
+            "code": "evidence_not_found",
+            "vehicleId": "6679415403082d04c30373c4",
+            "message": "Decision cites evidence that is absent from the candidate."
+          },
+          {
+            "code": "evidence_not_found",
+            "vehicleId": "6672b28d56285ed4e7049a83",
+            "message": "Decision cites evidence that is absent from the candidate."
+          },
+          {
+            "code": "evidence_not_found",
+            "vehicleId": "667ba6298b692aae5a0ea8a6",
+            "message": "Decision cites evidence that is absent from the candidate."
+          }
+        ]
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T15:02:32.701Z",
+    "updatedAt": "2026-07-30T15:32:42.878Z"
+  },
+  "metrics": []
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "wp5-phase-b-checkpoint-v1",
+  "runnerVersion": "wp5-phase-b-runner-v1",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "profileId": "SP-C-05",
+  "conditionId": "single",
+  "runId": "wp5-b-sp-c-05-single",
+  "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-05",
+  "status": "completed",
+  "calls": [
+    {
+      "callId": "wp5-b-sp-c-05-single__01__generalist",
+      "role": "generalist",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "dryRun": true,
+        "profileId": "SP-C-05",
+        "conditionId": "single",
+        "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-05",
+        "callId": "wp5-b-sp-c-05-single__01__generalist",
+        "role": "generalist",
+        "specialist": null,
+        "attempt": 1
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:35:39.895Z",
+      "completedAt": "2026-07-29T13:35:39.895Z"
+    }
+  ],
+  "createdAt": "2026-07-29T13:35:39.895Z",
+  "updatedAt": "2026-07-29T13:35:45.858Z"
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "550df831-17e4-47fa-80fb-d07ade356b0d",
+  "profileId": "SP-R-04",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-16T13:50:21.652Z",
+  "completedAt": "2026-11-16T13:50:33.558Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่ อยากได้รถกระบะไว้ขนของ งบไม่เกิน 700,000"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"remove\",\"field\":\"budgetMax\",\"previousValue\":600000,\"value\":null,\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"เริ่มค้นหาใหม่และไม่ใช้เงื่อนไขเดิม\"},{\"operation\":\"remove\",\"field\":\"preferredBrands\",\"previousValue\":[\"toyota\"],\"value\":null,\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"เริ่มค้นหาใหม่และไม่ใช้เงื่อนไขเดิม\"},{\"operation\":\"remove\",\"field\":\"preferredBodyTypes\",\"previousValue\":[\"sedan\"],\"value\":null,\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"เริ่มค้นหาใหม่และเปลี่ยนประเภทรถ\"},{\"operation\":\"remove\",\"field\":\"transmission\",\"previousValue\":\"auto\",\"value\":null,\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"เริ่มค้นหาใหม่และไม่ใช้เงื่อนไขเดิม\"},{\"operation\":\"remove\",\"field\":\"maxMileage\",\"previousValue\":40000,\"value\":null,\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"เริ่มค้นหาใหม่และไม่ใช้เงื่อนไขเดิม\"},{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":700000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 700,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 700,000 บาท\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"pickup\"],\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถกระบะ\",\"reason\":\"ระบุประเภทรถที่ต้องการเป็นรถกระบะ\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ขนของ\",\"source\":\"explicit\",\"evidenceText\":\"ไว้ขนของ\",\"reason\":\"ระบุการใช้งานเพื่อขนของ\"}],\"usageContext\":[{\"value\":\"ขนของ\",\"source\":\"explicit\",\"evidenceText\":\"ไว้ขนของ\",\"reason\":\"ระบุวัตถุประสงค์การใช้งานรถ\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":700000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"pickup\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-R-04",
+    "understoodAssertions": [
+      "confirmed reset",
+      "bodyType=pickup",
+      "budgetMax=700000",
+      "usageContext=cargo"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-R-04",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 4,
+      "matched": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

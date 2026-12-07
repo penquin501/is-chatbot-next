@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-c-06-no-personalization",
+  "profileId": "SP-C-06",
+  "conditionId": "no-personalization",
+  "exposureId": "wp5-real-exposure-sp-c-06-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-c-06-no-personalization",
+    "callId": "wp5-booking-intent-full-v1-sp-c-06-no-personalization__01",
+    "profileId": "SP-C-06",
+    "conditionId": "no-personalization",
+    "exposureId": "wp5-real-exposure-sp-c-06-2026-07-30T14:29:20.228Z",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-C-06",
+        "conditionId": "no-personalization",
+        "exposureId": "wp5-real-exposure-sp-c-06-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "667d1431de511c5a5805e562",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "price",
+              "mileage",
+              "rank_1",
+              "filter_status_eligible",
+              "title_SUZUKI SWIFT GL"
+            ],
+            "rationale": "ราคา 389,000 บาทและเลขไมล์ 1,500 กม. อยู่ในงบและน่าสนใจสำหรับใช้ระยะยาว แต่ยังไม่พบข้อมูลประวัติรถ ต้องตรวจเพิ่ม"
+          },
+          {
+            "vehicleId": "66bae8d005c0310a7605d5e5",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "price",
+              "mileage",
+              "rank_2",
+              "filter_status_eligible",
+              "title_ISUZU DMAX SPARK CAB"
+            ],
+            "rationale": "ราคา 479,000 บาทอยู่ในงบและมีเลขไมล์ 20,817 กม. เก็บไว้เปรียบเทียบได้ แต่ยังไม่พบข้อมูลประวัติรถ ต้องตรวจเพิ่ม"
+          },
+          {
+            "vehicleId": "667d12815590edc818094ea6",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "price",
+              "mileage",
+              "rank_3",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO SMART CAB Z EDITION E"
+            ],
+            "rationale": "ราคา 489,000 บาทอยู่ในงบและมีเลขไมล์ 8,200 กม. เก็บไว้เปรียบเทียบได้ แต่ยังไม่พบข้อมูลประวัติรถ ต้องตรวจเพิ่ม"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T15:01:37.700Z",
+    "updatedAt": "2026-07-30T15:01:43.577Z"
+  },
+  "metrics": []
+}

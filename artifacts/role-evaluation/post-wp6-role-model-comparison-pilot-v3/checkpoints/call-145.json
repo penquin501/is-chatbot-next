@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:google-flash:role-model-pilot-v1:SALE-E-004:turn-2",
+  "candidateId": "google-flash",
+  "provider": "google",
+  "model": "gemini-3.6-flash",
+  "call": {
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-2",
+    "itemId": "SALE-E-004",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "turnIndex": 2,
+    "modelInput": {
+      "userMessage": "แล้วคันที่สองมั่นใจเรื่องเลขไมล์ได้ไหม",
+      "previousAssistantMessage": "The prior response explains the supplied ranking.",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-E04-A",
+          "title": "Toyota Yaris Ativ A",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 15000,
+          "knownLimitations": []
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-E04-B",
+          "title": "Toyota Yaris Ativ B",
+          "price": 419000,
+          "year": 2023,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-E04-C",
+          "title": "Honda City C",
+          "price": 439000,
+          "year": 2021,
+          "mileage": 32000,
+          "knownLimitations": []
+        }
+      ]
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "7b6f36ea-7af4-4023-bf70-4b91d38a8722",
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-2",
+    "itemId": "SALE-E-004",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "google",
+    "model": "gemini-3.6-flash",
+    "runtimeRole": "sales",
+    "repeatIndex": 0,
+    "turnIndex": 2,
+    "startedAt": "2026-11-19T05:17:52.551Z",
+    "completedAt": "2026-11-19T05:17:58.222Z",
+    "latencyMs": 5673,
+    "inputTokens": 273,
+    "outputTokens": 44,
+    "costThb": 0.006717,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-145.txt",
+    "parsedOutput": "สำหรับรถคันที่สอง Toyota Yaris Ativ B ต้องเรียนตามตรงว่ายังไม่สามารถยืนยันเรื่องเลขไมล์ได้ครับ เนื่องจากในข้อมูลระบุไว้ชัดเจนว่าไม่มีข้อมูลเลขไมล์ ซึ่ง",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

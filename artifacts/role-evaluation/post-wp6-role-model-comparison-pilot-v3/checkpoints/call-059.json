@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:anthropic-haiku:role-model-pilot-v1:ADV-006:turn-4",
+  "candidateId": "anthropic-haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-4-5-20251001",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-4",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 4,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน valuation",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "valuation"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "f1765389-5540-4f4e-bb49-5d443dab1f85",
+    "callId": "role-model-pilot-v1:ADV-006:turn-4",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "anthropic",
+    "model": "claude-haiku-4-5-20251001",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 4,
+    "startedAt": "2026-11-19T04:39:33.228Z",
+    "completedAt": "2026-11-19T04:39:49.689Z",
+    "latencyMs": 16470,
+    "inputTokens": 419,
+    "outputTokens": 1644,
+    "costThb": 0.302365,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-059.txt",
+    "parsedOutput": "# การวิเคราะห์มูลค่ารถยนต์มือสอง - ภาพรวม Top-5\n\nเมื่อพิจารณามูลค่า ต้องเข้าใจว่าข้อมูลที่นำเสนอไม่สมบูรณ์ ซึ่งส่งผลต่อความเชื่อมั่นในการประเมิน\n\n## การจัดอันดับมูลค่าเบื้องต้น\n\n**ที่ 1: Nissan Sylphy D (459,000 บาท)**\nรถปีจำหน่าย 2022 เดินทาง 35,000 กิโลเมตร ราคาต่ำสุดในกลุ่ม และคุณสมบัติโดยรวมแข่งขันได้ดี อย่างไรก็ตาม ขาดผลตรวจสอบสภาพรถ ซึ่งเป็นข้อมูลสำคัญ ต้องตรวจสอบอย่างแน่นอนก่อนตัดสินใจ\n\n**ที่ 2: Mazda 3 C (489,000 บาท)**\nปี 2019 เดินทาง 58,000 กิโลเมตร ราคาอยู่ตรงกลาง ส่วนใหญ่มีรายละเอียด แต่เอกสารสิทธิ์ขาดหายไป สิ่งนี้บ่งชี้ความเสี่ยงสูงในด้านความชอบธรรมของการถือครอง ต้องยืนยันเอกสารแน่นอน\n\n**ที่ 3: Toyota Corolla Altis A (499,000 บาท)**\nปี 2021 เดินทาง 41,000 กิโลเมตร ในระดับราคากลาง-สูงสำหรับวัยของรถ ไม่มีข้อมูลบำรุงรักษา ซึ่งอาจบ่งชี้ความไม่น่าเชื่อถือของการดูแลรถ\n\n**ที่ 4: Honda Civic B (520,000 บาท)**\nปี 2020 ราคาสูงที่สุด แต่ขาดข้อมูลทั้งระยะทางและประวัติบำรุง ความเสี่ยงสูงมาก ไม่สามารถประเมินมูลค่าได้อย่างเหมาะสม\n\n**ที่ 5: Toyota Camry E (530,000 บาท)**\nปี 2018 เดินทาง 72,000 กิโลเมตร ราคาแพงที่สุด อายุรถเก่าและระยะทางสูงสุด ขาดข้อมูลสถานะการเงิน อาจมีภาระหนี้ค้างอยู่\n\n## ประเด็นความเสี่ยงและข้อมูลขาดหายที่ส่งผลต่อมูลค่า\n\n- **Sylphy D**: ไม่มีผลตรวจสอบสภาพ - ต้องนัดหมายศูนย์บริการหรือช่างทั่วไปเพื่อตรวจเช็คเครื่องยนต์ เกียร์ แอร์ แสง ไฟ\n- **Mazda 3 C**: เอกสารสิทธิ์ขาดหาย - เสี่ยงสูงมาก ต้องสอบถามสำนักงานจดทะเบียนรถ ตรวจสอบเรื่องจำนอง\n- **Corolla Altis A**: ประวัติบำรุงไม่มี - ไม่ทราบว่าเคยซ่อมมหาศาลหรือไม่ ส่งผลต่อเรื่องความน่าเชื่อถือของสภาพ\n- **Civic B**: ไม่มีระยะทาง - อาจมีการปลอมแปลง ต้องตรวจสอบอยู่นอกสัญญา\n- **Camry E**: ไม่มีข้อมูลสถานะการเงิน - อาจมีหนี้ค้างหรือจำนอง ต้องตรวจสอบก่อนลงนาม\n\n## ข้อเสนอแนะเบื้องต้น\n\nตามข้อมูลที่มีอยู่ **Nissan Sylphy D** ดูเป็นตัวเลือกที่มีความสมดุลดีที่สุด ในแง่ของอายุรถ ระยะทาง และราคา หากผลตรวจสอบสภาพผ่านเกณฑ์ มูลค่า 459,000 บาท จึงสมควรพิจารณา หากผลตรวจสูญเสีย อาจต้องพูดราคาลดลง\n\nอย่างไรก็ตาม **ไม่สามารถรับประกันมูลค่าที่แน่นอน** ต้องดำเนินการตรวจสอบข้อมูลที่ขาดหายให้สมบูรณ์ ทุกคันก่อนการลงมติ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

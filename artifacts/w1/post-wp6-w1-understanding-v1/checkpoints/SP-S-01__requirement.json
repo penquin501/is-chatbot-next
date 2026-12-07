@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "1e4567fa-e65d-414a-81f8-a83c9160d6a9",
+  "profileId": "SP-S-01",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-16T13:05:51.434Z",
+  "completedAt": "2026-11-16T13:05:59.944Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "หารถเก๋ง Toyota เกียร์ออโต้ ใช้ไปทำงาน งบไม่เกิน 500,000 บาท ช่วยหาให้เลย"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"search_now\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"sedan\"],\"source\":\"explicit\",\"evidenceText\":\"หารถเก๋ง\",\"reason\":\"ผู้ใช้ระบุประเภทรถเก๋ง\"},{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"Toyota\"],\"source\":\"explicit\",\"evidenceText\":\"Toyota\",\"reason\":\"ผู้ใช้ระบุยี่ห้อ Toyota\"},{\"operation\":\"add\",\"field\":\"transmission\",\"previousValue\":null,\"value\":\"auto\",\"source\":\"explicit\",\"evidenceText\":\"เกียร์ออโต้\",\"reason\":\"ผู้ใช้ระบุเกียร์อัตโนมัติ\"},{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":500000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 500,000 บาท\",\"reason\":\"ผู้ใช้กำหนดงบประมาณสูงสุด 500,000 บาท\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ใช้ไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้ไปทำงาน\",\"reason\":\"ผู้ใช้ระบุการใช้งานเพื่อเดินทางไปทำงาน\"}],\"usageContext\":[{\"value\":\"ใช้ไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้ไปทำงาน\",\"reason\":\"ระบุวัตถุประสงค์การใช้งานรถ\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":500000,\"preferredBrands\":[\"Toyota\"],\"avoidBrands\":[],\"preferredBodyTypes\":[\"sedan\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":\"auto\",\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-01",
+    "understoodAssertions": [
+      "budgetMax=500000",
+      "brand=toyota",
+      "bodyType=sedan",
+      "transmission=automatic",
+      "usageContext=commute"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-01",
+    "fieldUnderstanding": {
+      "expected": 5,
+      "understood": 5,
+      "matched": 5,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 5,
+      "expected": 5,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

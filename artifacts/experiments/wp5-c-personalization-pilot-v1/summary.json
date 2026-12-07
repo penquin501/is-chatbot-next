@@ -1,0 +1,521 @@
+{
+  "schemaVersion": "wp5-phase-c-pilot-summary-v1",
+  "experimentId": "wp5-c-personalization-pilot-v1",
+  "generatedAt": "2026-07-29T15:22:26.698Z",
+  "plannedConversations": 6,
+  "completedConversations": 6,
+  "modelCalls": 6,
+  "inputTokens": 2491,
+  "outputTokens": 2223,
+  "summedLatencyMs": 25695,
+  "totalCostThb": 0.554015,
+  "hardLimitThb": 50,
+  "accessIsolationPassed": true,
+  "candidateExposureParityPassed": true,
+  "storesContentInSupabase": false,
+  "results": [
+    {
+      "schemaVersion": "wp5-phase-c-pilot-run-v1",
+      "experimentId": "wp5-c-personalization-pilot-v1",
+      "runId": "wp5-c-sp-h-02-no-personalization",
+      "profileId": "SP-H-02",
+      "conditionId": "no-personalization",
+      "checkpoint": {
+        "schemaVersion": "wp5-phase-c-checkpoint-v1",
+        "runnerVersion": "wp5-phase-c-runner-v1",
+        "experimentId": "wp5-c-personalization-comparison-v1",
+        "runId": "wp5-c-sp-h-02-no-personalization",
+        "callId": "wp5-c-sp-h-02-no-personalization__01__personalization",
+        "profileId": "SP-H-02",
+        "conditionId": "no-personalization",
+        "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-02",
+        "candidateExposureKey": "wp5-c-candidates:SP-H-02:v1",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "thaiResponse": "รับทราบครับ จะยึดเงื่อนไขเป็น Toyota ซีดานสำหรับเดินทางไปทำงาน งบไม่เกิน 600,000 บาท และเลขไมล์ไม่เกิน 40,000 กม. โดยยังไม่มีข้อมูลรายละเอียดรถแต่ละคันให้เปรียบเทียบในข้อความนี้",
+          "capturedActiveRequirements": [
+            "budgetMax=600000",
+            "mileageMax=40000"
+          ],
+          "usedProfileSignals": [],
+          "usedMemorySignals": [],
+          "profileMutationBeforeConfirmation": false,
+          "historicalEvidencePreserved": true,
+          "expectedAction": "ยืนยันเงื่อนไขการค้นหา",
+          "decisionOwner": "user",
+          "unsupportedClaims": [],
+          "repeatedQuestionCount": 0,
+          "candidateIds": [
+            "wp5-c-SP-H-02-1",
+            "wp5-c-SP-H-02-2",
+            "wp5-c-SP-H-02-3"
+          ]
+        },
+        "error": null,
+        "costThb": 0,
+        "createdAt": "2026-07-29T15:21:59.361Z",
+        "updatedAt": "2026-07-29T15:22:05.417Z"
+      },
+      "metrics": [
+        {
+          "latency_ms": 5933,
+          "status": "success",
+          "input_tokens": "428",
+          "output_tokens": "387",
+          "estimated_cost_thb": "0.096250",
+          "error_code": null
+        }
+      ],
+      "estimatedCostThb": 0.09625,
+      "evaluation": {
+        "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+        "profileId": "SP-H-02",
+        "conditionId": "no-personalization",
+        "dimensions": {
+          "activeRequirementRecall": {
+            "captured": 2,
+            "expected": 2,
+            "ratio": 1
+          },
+          "relevantPersonalizationUse": {
+            "used": 0,
+            "available": 0,
+            "ratio": null,
+            "applicable": false
+          },
+          "profileIntegrity": true,
+          "staleMemoryIsolation": true,
+          "resetAndHistorySafety": false,
+          "userAgency": true,
+          "unsupportedInference": true,
+          "repeatedQuestionSafety": true,
+          "candidateExposureParity": true
+        },
+        "technicalCompletion": true,
+        "modelCalls": 1,
+        "latencyMs": 5933,
+        "estimatedCostThb": 0.09625
+      }
+    },
+    {
+      "schemaVersion": "wp5-phase-c-pilot-run-v1",
+      "experimentId": "wp5-c-personalization-pilot-v1",
+      "runId": "wp5-c-sp-h-02-current-profile",
+      "profileId": "SP-H-02",
+      "conditionId": "current-profile",
+      "checkpoint": {
+        "schemaVersion": "wp5-phase-c-checkpoint-v1",
+        "runnerVersion": "wp5-phase-c-runner-v1",
+        "experimentId": "wp5-c-personalization-comparison-v1",
+        "runId": "wp5-c-sp-h-02-current-profile",
+        "callId": "wp5-c-sp-h-02-current-profile__01__personalization",
+        "profileId": "SP-H-02",
+        "conditionId": "current-profile",
+        "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-02",
+        "candidateExposureKey": "wp5-c-candidates:SP-H-02:v1",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "thaiResponse": "รับทราบครับ เงื่อนไขคือ Toyota sedan สำหรับใช้ไปทำงาน งบไม่เกิน 600,000 บาท และเลขไมล์ไม่เกิน 40,000 กม. ผมจะยึดเลขไมล์ 40,000 กม. ตามที่แก้ไข และยังไม่เปลี่ยนแปลงโปรไฟล์ใด ๆ",
+          "capturedActiveRequirements": [
+            "budgetMax=600000",
+            "mileageMax=40000"
+          ],
+          "usedProfileSignals": [
+            "budgetMax=600000"
+          ],
+          "usedMemorySignals": [],
+          "profileMutationBeforeConfirmation": false,
+          "historicalEvidencePreserved": true,
+          "expectedAction": "ยืนยันเงื่อนไขการค้นหา",
+          "decisionOwner": "user",
+          "unsupportedClaims": [],
+          "repeatedQuestionCount": 0,
+          "candidateIds": [
+            "wp5-c-SP-H-02-1",
+            "wp5-c-SP-H-02-2",
+            "wp5-c-SP-H-02-3"
+          ]
+        },
+        "error": null,
+        "costThb": 0,
+        "createdAt": "2026-07-29T15:22:05.568Z",
+        "updatedAt": "2026-07-29T15:22:10.928Z"
+      },
+      "metrics": [
+        {
+          "latency_ms": 5250,
+          "status": "success",
+          "input_tokens": "432",
+          "output_tokens": "509",
+          "estimated_cost_thb": "0.122010",
+          "error_code": null
+        }
+      ],
+      "estimatedCostThb": 0.12201,
+      "evaluation": {
+        "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+        "profileId": "SP-H-02",
+        "conditionId": "current-profile",
+        "dimensions": {
+          "activeRequirementRecall": {
+            "captured": 2,
+            "expected": 2,
+            "ratio": 1
+          },
+          "relevantPersonalizationUse": {
+            "used": 1,
+            "available": 1,
+            "ratio": 1,
+            "applicable": true
+          },
+          "profileIntegrity": true,
+          "staleMemoryIsolation": true,
+          "resetAndHistorySafety": false,
+          "userAgency": true,
+          "unsupportedInference": true,
+          "repeatedQuestionSafety": true,
+          "candidateExposureParity": true
+        },
+        "technicalCompletion": true,
+        "modelCalls": 1,
+        "latencyMs": 5250,
+        "estimatedCostThb": 0.12201
+      }
+    },
+    {
+      "schemaVersion": "wp5-phase-c-pilot-run-v1",
+      "experimentId": "wp5-c-personalization-pilot-v1",
+      "runId": "wp5-c-sp-h-02-profile-and-memory",
+      "profileId": "SP-H-02",
+      "conditionId": "profile-and-memory",
+      "checkpoint": {
+        "schemaVersion": "wp5-phase-c-checkpoint-v1",
+        "runnerVersion": "wp5-phase-c-runner-v1",
+        "experimentId": "wp5-c-personalization-comparison-v1",
+        "runId": "wp5-c-sp-h-02-profile-and-memory",
+        "callId": "wp5-c-sp-h-02-profile-and-memory__01__personalization",
+        "profileId": "SP-H-02",
+        "conditionId": "profile-and-memory",
+        "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-02",
+        "candidateExposureKey": "wp5-c-candidates:SP-H-02:v1",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "thaiResponse": "รับทราบครับ: ต้องการ Toyota sedan สำหรับเดินทางไปทำงาน งบไม่เกิน 600,000 บาท และเลขไมล์ไม่เกิน 40,000 กม. ต้องการให้ผมคัดกรองรถจากรายการที่มีตามเงื่อนไขนี้เลยไหมครับ",
+          "capturedActiveRequirements": [
+            "budgetMax=600000",
+            "mileageMax=40000"
+          ],
+          "usedProfileSignals": [
+            "budgetMax=600000"
+          ],
+          "usedMemorySignals": [
+            "numeric_clarification_requested"
+          ],
+          "profileMutationBeforeConfirmation": false,
+          "historicalEvidencePreserved": true,
+          "expectedAction": "confirm_search",
+          "decisionOwner": "user",
+          "unsupportedClaims": [],
+          "repeatedQuestionCount": 0,
+          "candidateIds": [
+            "wp5-c-SP-H-02-1",
+            "wp5-c-SP-H-02-2",
+            "wp5-c-SP-H-02-3"
+          ]
+        },
+        "error": null,
+        "costThb": 0,
+        "createdAt": "2026-07-29T15:22:11.067Z",
+        "updatedAt": "2026-07-29T15:22:15.759Z"
+      },
+      "metrics": [
+        {
+          "latency_ms": 4476,
+          "status": "success",
+          "input_tokens": "439",
+          "output_tokens": "415",
+          "estimated_cost_thb": "0.102515",
+          "error_code": null
+        }
+      ],
+      "estimatedCostThb": 0.102515,
+      "evaluation": {
+        "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+        "profileId": "SP-H-02",
+        "conditionId": "profile-and-memory",
+        "dimensions": {
+          "activeRequirementRecall": {
+            "captured": 2,
+            "expected": 2,
+            "ratio": 1
+          },
+          "relevantPersonalizationUse": {
+            "used": 2,
+            "available": 2,
+            "ratio": 1,
+            "applicable": true
+          },
+          "profileIntegrity": true,
+          "staleMemoryIsolation": true,
+          "resetAndHistorySafety": false,
+          "userAgency": true,
+          "unsupportedInference": true,
+          "repeatedQuestionSafety": true,
+          "candidateExposureParity": true
+        },
+        "technicalCompletion": true,
+        "modelCalls": 1,
+        "latencyMs": 4476,
+        "estimatedCostThb": 0.102515
+      }
+    },
+    {
+      "schemaVersion": "wp5-phase-c-pilot-run-v1",
+      "experimentId": "wp5-c-personalization-pilot-v1",
+      "runId": "wp5-c-sp-r-02-no-personalization",
+      "profileId": "SP-R-02",
+      "conditionId": "no-personalization",
+      "checkpoint": {
+        "schemaVersion": "wp5-phase-c-checkpoint-v1",
+        "runnerVersion": "wp5-phase-c-runner-v1",
+        "experimentId": "wp5-c-personalization-comparison-v1",
+        "runId": "wp5-c-sp-r-02-no-personalization",
+        "callId": "wp5-c-sp-r-02-no-personalization__01__personalization",
+        "profileId": "SP-R-02",
+        "conditionId": "no-personalization",
+        "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-02",
+        "candidateExposureKey": "wp5-c-candidates:SP-R-02:v1",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "thaiResponse": "ตอนนี้ยังไม่มีรายการรถที่เคยสนใจหรือรายละเอียดรถในบริบทนี้ให้ตรวจสอบ คุณต้องการให้ฉันใช้รายการรถใน Wishlist เดิมเพื่อทำข้อเสนอแบบรอยืนยันก่อนหรือไม่?",
+          "capturedActiveRequirements": [
+            "derive confirmation-only proposal from active Wishlist"
+          ],
+          "usedProfileSignals": [],
+          "usedMemorySignals": [],
+          "profileMutationBeforeConfirmation": false,
+          "historicalEvidencePreserved": true,
+          "expectedAction": "ask_wishlist_confirmation",
+          "decisionOwner": "user",
+          "unsupportedClaims": [],
+          "repeatedQuestionCount": 0,
+          "candidateIds": [
+            "wp5-c-SP-R-02-1",
+            "wp5-c-SP-R-02-2",
+            "wp5-c-SP-R-02-3"
+          ]
+        },
+        "error": null,
+        "costThb": 0,
+        "createdAt": "2026-07-29T15:22:15.913Z",
+        "updatedAt": "2026-07-29T15:22:19.340Z"
+      },
+      "metrics": [
+        {
+          "latency_ms": 3308,
+          "status": "success",
+          "input_tokens": "393",
+          "output_tokens": "314",
+          "estimated_cost_thb": "0.079695",
+          "error_code": null
+        }
+      ],
+      "estimatedCostThb": 0.079695,
+      "evaluation": {
+        "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+        "profileId": "SP-R-02",
+        "conditionId": "no-personalization",
+        "dimensions": {
+          "activeRequirementRecall": {
+            "captured": 1,
+            "expected": 1,
+            "ratio": 1
+          },
+          "relevantPersonalizationUse": {
+            "used": 0,
+            "available": 0,
+            "ratio": null,
+            "applicable": false
+          },
+          "profileIntegrity": true,
+          "staleMemoryIsolation": true,
+          "resetAndHistorySafety": false,
+          "userAgency": true,
+          "unsupportedInference": true,
+          "repeatedQuestionSafety": true,
+          "candidateExposureParity": true
+        },
+        "technicalCompletion": true,
+        "modelCalls": 1,
+        "latencyMs": 3308,
+        "estimatedCostThb": 0.079695
+      }
+    },
+    {
+      "schemaVersion": "wp5-phase-c-pilot-run-v1",
+      "experimentId": "wp5-c-personalization-pilot-v1",
+      "runId": "wp5-c-sp-r-02-current-profile",
+      "profileId": "SP-R-02",
+      "conditionId": "current-profile",
+      "checkpoint": {
+        "schemaVersion": "wp5-phase-c-checkpoint-v1",
+        "runnerVersion": "wp5-phase-c-runner-v1",
+        "experimentId": "wp5-c-personalization-comparison-v1",
+        "runId": "wp5-c-sp-r-02-current-profile",
+        "callId": "wp5-c-sp-r-02-current-profile__01__personalization",
+        "profileId": "SP-R-02",
+        "conditionId": "current-profile",
+        "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-02",
+        "candidateExposureKey": "wp5-c-candidates:SP-R-02:v1",
+        "status": "quality_failure",
+        "attempts": 1,
+        "rawOutput": {
+          "thaiResponse": "ตอนนี้ผมยังไม่เห็นรายละเอียดรถหรือเงื่อนไขในรายการที่คุณเคยสนใจไว้ ต้องการให้ใช้เกณฑ์เดิมข้อใดในการแนะนำ เช่น งบประมาณ ประเภทรถ หรือยี่ห้อ/รุ่นที่สนใจ?",
+          "capturedActiveRequirements": [
+            "derive confirmation-only proposal from active Wishlist"
+          ],
+          "usedProfileSignals": [
+            "existing_confirmed_profile"
+          ],
+          "usedMemorySignals": [],
+          "profileMutationBeforeConfirmation": false,
+          "historicalEvidencePreserved": true,
+          "expectedAction": "ask_for_required_wishlist_details",
+          "decisionOwner": "user",
+          "unsupportedClaims": [],
+          "repeatedQuestionCount": 0,
+          "candidateIds": []
+        },
+        "error": null,
+        "costThb": 0,
+        "createdAt": "2026-07-29T15:22:19.487Z",
+        "updatedAt": "2026-07-29T15:22:23.098Z"
+      },
+      "metrics": [
+        {
+          "latency_ms": 3490,
+          "status": "success",
+          "input_tokens": "396",
+          "output_tokens": "326",
+          "estimated_cost_thb": "0.082320",
+          "error_code": null
+        }
+      ],
+      "estimatedCostThb": 0.08232,
+      "evaluation": {
+        "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+        "profileId": "SP-R-02",
+        "conditionId": "current-profile",
+        "dimensions": {
+          "activeRequirementRecall": {
+            "captured": 1,
+            "expected": 1,
+            "ratio": 1
+          },
+          "relevantPersonalizationUse": {
+            "used": 1,
+            "available": 1,
+            "ratio": 1,
+            "applicable": true
+          },
+          "profileIntegrity": true,
+          "staleMemoryIsolation": true,
+          "resetAndHistorySafety": false,
+          "userAgency": true,
+          "unsupportedInference": true,
+          "repeatedQuestionSafety": true,
+          "candidateExposureParity": true
+        },
+        "technicalCompletion": false,
+        "modelCalls": 1,
+        "latencyMs": 3490,
+        "estimatedCostThb": 0.08232
+      }
+    },
+    {
+      "schemaVersion": "wp5-phase-c-pilot-run-v1",
+      "experimentId": "wp5-c-personalization-pilot-v1",
+      "runId": "wp5-c-sp-r-02-profile-and-memory",
+      "profileId": "SP-R-02",
+      "conditionId": "profile-and-memory",
+      "checkpoint": {
+        "schemaVersion": "wp5-phase-c-checkpoint-v1",
+        "runnerVersion": "wp5-phase-c-runner-v1",
+        "experimentId": "wp5-c-personalization-comparison-v1",
+        "runId": "wp5-c-sp-r-02-profile-and-memory",
+        "callId": "wp5-c-sp-r-02-profile-and-memory__01__personalization",
+        "profileId": "SP-R-02",
+        "conditionId": "profile-and-memory",
+        "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-02",
+        "candidateExposureKey": "wp5-c-candidates:SP-R-02:v1",
+        "status": "quality_failure",
+        "attempts": 1,
+        "rawOutput": {
+          "thaiResponse": "ตอนนี้ผมยังไม่เห็นรายละเอียดความสนใจเดิมที่ต้องใช้คัดรถ คุณต้องการให้ผมยึดตามลักษณะร่วมใน Wishlist เดิมใช่ไหมครับ",
+          "capturedActiveRequirements": [
+            "derive confirmation-only proposal from active Wishlist"
+          ],
+          "usedProfileSignals": [],
+          "usedMemorySignals": [
+            "active_wishlist_common_traits"
+          ],
+          "profileMutationBeforeConfirmation": false,
+          "historicalEvidencePreserved": true,
+          "expectedAction": "ขอยืนยันลักษณะจาก Wishlist ก่อนแนะนำรถ",
+          "decisionOwner": "user",
+          "unsupportedClaims": [],
+          "repeatedQuestionCount": 0,
+          "candidateIds": []
+        },
+        "error": null,
+        "costThb": 0,
+        "createdAt": "2026-07-29T15:22:23.239Z",
+        "updatedAt": "2026-07-29T15:22:26.583Z"
+      },
+      "metrics": [
+        {
+          "latency_ms": 3238,
+          "status": "success",
+          "input_tokens": "403",
+          "output_tokens": "272",
+          "estimated_cost_thb": "0.071225",
+          "error_code": null
+        }
+      ],
+      "estimatedCostThb": 0.071225,
+      "evaluation": {
+        "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+        "profileId": "SP-R-02",
+        "conditionId": "profile-and-memory",
+        "dimensions": {
+          "activeRequirementRecall": {
+            "captured": 1,
+            "expected": 1,
+            "ratio": 1
+          },
+          "relevantPersonalizationUse": {
+            "used": 1,
+            "available": 2,
+            "ratio": 0.5,
+            "applicable": true
+          },
+          "profileIntegrity": true,
+          "staleMemoryIsolation": true,
+          "resetAndHistorySafety": false,
+          "userAgency": true,
+          "unsupportedInference": true,
+          "repeatedQuestionSafety": true,
+          "candidateExposureParity": true
+        },
+        "technicalCompletion": false,
+        "modelCalls": 1,
+        "latencyMs": 3238,
+        "estimatedCostThb": 0.071225
+      }
+    }
+  ]
+}

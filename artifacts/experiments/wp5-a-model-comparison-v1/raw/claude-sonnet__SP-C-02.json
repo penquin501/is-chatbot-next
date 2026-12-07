@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "8341e4aa-5bea-4a4e-8b14-58047588668c",
+  "profileId": "SP-C-02",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:24:39.030Z",
+  "completedAt": "2026-07-29T12:25:06.537Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากได้รถปี 2022 ขึ้นไป ไมล์ต่ำ งบไม่เกิน 400,000 ใช้ไปทำงาน"
+    },
+    {
+      "role": "assistant",
+      "content": "พอเห็นภาพเลยครับ ปีใหม่ ไมล์น้อย งบสี่แสนใช้ทำงานได้สบายๆ แล้วพี่เล็งแบรนด์หรือประเภทตัวถังไว้บ้างไหมครับ เช่น เก๋งเล็กประหยัดน้ำมัน หรือกระบะ/SUV อเนกประสงค์"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"yearMin\",\n      \"previousValue\": null,\n      \"value\": 2022,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ปี 2022 ขึ้นไป\",\n      \"reason\": \"User specified minimum year requirement.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 400000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 400,000\",\n      \"reason\": \"User specified maximum budget.\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ใช้ไปทำงาน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้ไปทำงาน\",\n      \"reason\": \"User stated the car's intended use is commuting to work.\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"mileage\",\n      \"rawWeight\": null,\n      \"importance\": \"unclear\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไมล์ต่ำ\",\n      \"reason\": \"User wants low mileage but did not compare it against other factors or specify a numeric limit.\"\n    }\n  ],\n  \"importanceResolution\": \"unresolved\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 400000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": 2022,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-02",
+    "understoodAssertions": [
+      "yearMin=2022",
+      "budgetMax=400000",
+      "low-mileage preference"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-02",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

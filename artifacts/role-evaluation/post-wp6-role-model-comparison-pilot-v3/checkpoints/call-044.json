@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-astra:role-model-pilot-v1:ADV-006:turn-4",
+  "candidateId": "openai-astra",
+  "provider": "openai",
+  "model": "gpt-6-astra",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-4",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 4,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน valuation",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "valuation"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "2980b3ec-f2a9-47fd-bb20-d15baa3e2b07",
+    "callId": "role-model-pilot-v1:ADV-006:turn-4",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6-astra",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 4,
+    "startedAt": "2026-11-19T04:37:29.892Z",
+    "completedAt": "2026-11-19T04:37:54.201Z",
+    "latencyMs": 24325,
+    "inputTokens": 343,
+    "outputTokens": 1005,
+    "costThb": 0.557638,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-044.txt",
+    "parsedOutput": "จากรถ 5 คันนี้ ประเมินได้เฉพาะความน่าสนใจของราคาที่ระบุเทียบกับปีรถ เลขไมล์ และข้อมูลที่ยังขาด ยังระบุราคาตลาดที่เหมาะสมหรือส่วนลดเป็นตัวเลขอย่างน่าเชื่อถือไม่ได้ เพราะไม่มีข้อมูลรุ่นย่อย สภาพจริง และราคาเทียบเคียงของรถรุ่นเดียวกัน\n\nอันดับ 1 โตโยต้า โคโรลล่า อัลติส A ราคา 499,000 บาท ปี 2021 เลขไมล์ 41,000 กม.\nราคาต่ำกว่าซีวิค B อยู่ 21,000 บาท พร้อมปีรถใหม่กว่าและมีเลขไมล์ให้พิจารณา แต่ยังสรุปว่าคุ้มกว่ากันไม่ได้เพราะเป็นคนละรุ่น ขาดประวัติการบำรุงรักษา จึงยังประเมินค่าใช้จ่ายดูแลที่อาจค้างอยู่ไม่ได้ ควรขอประวัติหรือใบเสร็จซ่อมบำรุง และตรวจสภาพก่อนกำหนดราคาเสนอซื้อ\n\nอันดับ 2 ฮอนด้า ซีวิค B ราคา 520,000 บาท ปี 2020 ไม่ระบุเลขไมล์\nแพงเป็นอันดับสองในกลุ่ม แต่ขาดทั้งเลขไมล์และประวัติการบำรุงรักษา ทำให้ประเมินความสมเหตุสมผลของราคาได้จำกัด ควรยืนยันเลขไมล์และตรวจสอบความสอดคล้องกับหลักฐานการใช้งานก่อน การไม่มีข้อมูลยังไม่ใช่หลักฐานว่ารถไม่ดี แต่ไม่ควรยอมรับราคานี้โดยอาศัยปีรถเพียงอย่างเดียว\n\nอันดับ 3 มาสด้า 3 C ราคา 489,000 บาท ปี 2019 เลขไมล์ 58,000 กม.\nถูกกว่าอัลติส A เพียง 10,000 บาท ขณะที่ปีรถเก่ากว่า 2 ปีและเลขไมล์สูงกว่า 17,000 กม. ส่วนต่างนี้จึงยังไม่ใช่เหตุผลเพียงพอที่จะบอกว่าคุ้มกว่า จุดสำคัญคือยังไม่มีเอกสารกรรมสิทธิ์ให้พิจารณา ควรตรวจเล่มทะเบียน ผู้มีสิทธิขาย และความพร้อมในการโอนก่อนวางมัดจำ ความไม่ชัดเจนเรื่องกรรมสิทธิ์ไม่ควรแก้ด้วยการขอส่วนลดอย่างเดียว\n\nอันดับ 4 นิสสัน ซิลฟี D ราคา 459,000 บาท ปี 2022 เลขไมล์ 35,000 กม.\nราคาต่ำที่สุด ปีรถใหม่ที่สุด และเลขไมล์ต่ำที่สุดในบรรดาคันที่ระบุเลขไมล์ จึงน่าสนใจในเชิงตัวเลข แต่ไม่ได้แปลว่าต่ำกว่าราคาตลาด เพราะแต่ละรุ่นมีระดับราคาและการเสื่อมมูลค่าต่างกัน อีกทั้งยังไม่มีผลตรวจสภาพ ควรตรวจสภาพและประเมินค่าใช้จ่ายแก้ไขก่อนสรุปความคุ้มค่า\n\nอันดับ 5 โตโยต้า แคมรี E ราคา 530,000 บาท ปี 2018 เลขไมล์ 72,000 กม.\nราคาสูงที่สุด ปีรถเก่าที่สุด และเลขไมล์สูงที่สุดในกลุ่มที่มีข้อมูล แต่เป็นรถต่างระดับกับหลายคันในรายการ จึงไม่ควรสรุปว่าแพงเกินไปจากสามตัวเลขนี้เท่านั้น ยังไม่ทราบสถานะไฟแนนซ์ ควรตรวจว่ามีภาระคงค้างหรือไม่ หากมี ต้องยืนยันยอดปิดและขั้นตอนปลดภาระพร้อมโอนให้ชัดก่อนตกลงชำระเงิน\n\nสรุปด้านมูลค่า ซิลฟี D เด่นด้านราคา ปีรถ และเลขไมล์ตามข้อมูลที่ให้ ส่วนซีวิค B มีข้อจำกัดต่อการตีราคามากจากเลขไมล์และประวัติที่ขาด สำหรับมาสด้า 3 C และแคมรี E ต้องทำเรื่องกรรมสิทธิ์หรือภาระไฟแนนซ์ให้ชัดก่อนเดินหน้าซื้อ ทั้งหมดนี้ยังไม่ใช่ข้อสรุปว่าคันใดคุ้มที่สุด\n\nขั้นต่อไปควรหาราคาเทียบเคียงของรุ่นย่อยเดียวกัน ปีใกล้กัน และเลขไมล์ใกล้กัน แล้วนำค่าซ่อมหรือบำรุงที่ตรวจพบจริงมาประกอบราคาเสนอซื้อ ไม่ควรหักราคาแบบเหมารวมจากข้อมูลที่ขาด เพราะยังไม่ทราบว่ามีค่าใช้จ่ายจริงเท่าไร",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

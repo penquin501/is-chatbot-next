@@ -1,0 +1,31 @@
+```json
+{
+  "conversationAction": "provide_info",
+  "scenarioIntent": "none",
+  "clarification": {
+    "topic": "budget",
+    "evidenceText": "40000",
+    "reason": "The message contains only a number. It is unclear whether this is a minimum budget, maximum budget, monthly payment, down payment, or unrelated value. Without context, the intended field cannot be determined."
+  },
+  "changes": [],
+  "usageContext": [],
+  "concerns": [],
+  "mustHave": [],
+  "preferences": [],
+  "importanceResolution": "not_applicable",
+  "importanceRelation": null,
+  "skippedQuestionKey": null,
+  "longTermPreferenceAction": null,
+  "legacyCriteria": {
+    "budgetMin": null,
+    "budgetMax": 600000,
+    "preferredBrands": ["toyota"],
+    "avoidBrands": [],
+    "preferredBodyTypes": [],
+    "yearMin": 2018,
+    "yearMax": null,
+    "transmission": null,
+    "maxMileage": null
+  }
+}
+```

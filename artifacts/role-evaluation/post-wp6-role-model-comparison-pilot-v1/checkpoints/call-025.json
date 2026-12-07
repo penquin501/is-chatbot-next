@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-sol:role-model-pilot-v1:SALE-E-004:turn-2",
+  "candidateId": "openai-sol",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "call": {
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-2",
+    "itemId": "SALE-E-004",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "turnIndex": 2,
+    "modelInput": {
+      "userMessage": "แล้วคันที่สองมั่นใจเรื่องเลขไมล์ได้ไหม",
+      "previousAssistantMessage": "The prior response explains the supplied ranking.",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-E04-A",
+          "title": "Toyota Yaris Ativ A",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 15000,
+          "knownLimitations": []
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-E04-B",
+          "title": "Toyota Yaris Ativ B",
+          "price": 419000,
+          "year": 2023,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-E04-C",
+          "title": "Honda City C",
+          "price": 439000,
+          "year": 2021,
+          "mileage": 32000,
+          "knownLimitations": []
+        }
+      ]
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "provider_failure",
+      "errorCode": "unsupported_value",
+      "errorStatus": 400
+    },
+    {
+      "attempt": 2,
+      "status": "provider_failure",
+      "errorCode": "unsupported_value",
+      "errorStatus": 400
+    }
+  ],
+  "result": {
+    "runId": "faaed912-da5f-45a9-8d19-f466510788f5",
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-2",
+    "itemId": "SALE-E-004",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "runtimeRole": "sales",
+    "repeatIndex": 0,
+    "turnIndex": 2,
+    "startedAt": "2026-11-18T14:32:34.697Z",
+    "completedAt": "2026-11-18T14:32:35.604Z",
+    "latencyMs": 483,
+    "inputTokens": null,
+    "outputTokens": null,
+    "costThb": null,
+    "technicalStatus": "transport_failure",
+    "rawOutputRef": null,
+    "parsedOutput": null,
+    "deterministicChecks": [],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "technical_failure",
+    "decisionReasons": [
+      "transport_failure: unsupported_value"
+    ]
+  }
+}

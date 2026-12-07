@@ -1,0 +1,670 @@
+{
+  "schemaVersion": "wp5-phase-a-manifest-v1",
+  "experimentId": "wp5-a-model-comparison-v1",
+  "protocolVersion": "wp5-protocol-v3",
+  "datasetVersion": "wp5-synthetic-2026-07-29-v1",
+  "evaluatorVersion": "requirement-understanding-v1",
+  "scenarioFixtureVersion": "wp5-phase-a-scenario-fixtures-v1",
+  "createdAt": "2026-07-29T13:01:09.022Z",
+  "plannedConversations": 72,
+  "batchSizeProfiles": 8,
+  "batches": 3,
+  "parameters": {
+    "samplingMode": "provider_default",
+    "temperature": null,
+    "maxOutputTokens": 4000,
+    "technicalRetryLimit": 1,
+    "qualityRetryLimit": 0,
+    "hardLimitThb": 800
+  },
+  "schedule": [
+    {
+      "batch": 1,
+      "order": 1,
+      "profileId": "SP-S-01",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-S-01.json"
+    },
+    {
+      "batch": 1,
+      "order": 2,
+      "profileId": "SP-S-01",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-S-01.json"
+    },
+    {
+      "batch": 1,
+      "order": 3,
+      "profileId": "SP-S-01",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-S-01.json"
+    },
+    {
+      "batch": 1,
+      "order": 4,
+      "profileId": "SP-S-02",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-S-02.json"
+    },
+    {
+      "batch": 1,
+      "order": 5,
+      "profileId": "SP-S-02",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-S-02.json"
+    },
+    {
+      "batch": 1,
+      "order": 6,
+      "profileId": "SP-S-02",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-S-02.json"
+    },
+    {
+      "batch": 1,
+      "order": 7,
+      "profileId": "SP-S-03",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-S-03.json"
+    },
+    {
+      "batch": 1,
+      "order": 8,
+      "profileId": "SP-S-03",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-S-03.json"
+    },
+    {
+      "batch": 1,
+      "order": 9,
+      "profileId": "SP-S-03",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-S-03.json"
+    },
+    {
+      "batch": 1,
+      "order": 10,
+      "profileId": "SP-S-04",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-S-04.json"
+    },
+    {
+      "batch": 1,
+      "order": 11,
+      "profileId": "SP-S-04",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-S-04.json"
+    },
+    {
+      "batch": 1,
+      "order": 12,
+      "profileId": "SP-S-04",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-S-04.json"
+    },
+    {
+      "batch": 1,
+      "order": 13,
+      "profileId": "SP-S-05",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-S-05.json"
+    },
+    {
+      "batch": 1,
+      "order": 14,
+      "profileId": "SP-S-05",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-S-05.json"
+    },
+    {
+      "batch": 1,
+      "order": 15,
+      "profileId": "SP-S-05",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-S-05.json"
+    },
+    {
+      "batch": 1,
+      "order": 16,
+      "profileId": "SP-S-06",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-S-06.json"
+    },
+    {
+      "batch": 1,
+      "order": 17,
+      "profileId": "SP-S-06",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-S-06.json"
+    },
+    {
+      "batch": 1,
+      "order": 18,
+      "profileId": "SP-S-06",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-S-06.json"
+    },
+    {
+      "batch": 1,
+      "order": 19,
+      "profileId": "SP-C-01",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-C-01.json"
+    },
+    {
+      "batch": 1,
+      "order": 20,
+      "profileId": "SP-C-01",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-C-01.json"
+    },
+    {
+      "batch": 1,
+      "order": 21,
+      "profileId": "SP-C-01",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-C-01.json"
+    },
+    {
+      "batch": 1,
+      "order": 22,
+      "profileId": "SP-C-02",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-C-02.json"
+    },
+    {
+      "batch": 1,
+      "order": 23,
+      "profileId": "SP-C-02",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-C-02.json"
+    },
+    {
+      "batch": 1,
+      "order": 24,
+      "profileId": "SP-C-02",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-C-02.json"
+    },
+    {
+      "batch": 2,
+      "order": 25,
+      "profileId": "SP-C-03",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-C-03.json"
+    },
+    {
+      "batch": 2,
+      "order": 26,
+      "profileId": "SP-C-03",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-C-03.json"
+    },
+    {
+      "batch": 2,
+      "order": 27,
+      "profileId": "SP-C-03",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-C-03.json"
+    },
+    {
+      "batch": 2,
+      "order": 28,
+      "profileId": "SP-C-04",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-C-04.json"
+    },
+    {
+      "batch": 2,
+      "order": 29,
+      "profileId": "SP-C-04",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-C-04.json"
+    },
+    {
+      "batch": 2,
+      "order": 30,
+      "profileId": "SP-C-04",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-C-04.json"
+    },
+    {
+      "batch": 2,
+      "order": 31,
+      "profileId": "SP-C-05",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-C-05.json"
+    },
+    {
+      "batch": 2,
+      "order": 32,
+      "profileId": "SP-C-05",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-C-05.json"
+    },
+    {
+      "batch": 2,
+      "order": 33,
+      "profileId": "SP-C-05",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-C-05.json"
+    },
+    {
+      "batch": 2,
+      "order": 34,
+      "profileId": "SP-C-06",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-C-06.json"
+    },
+    {
+      "batch": 2,
+      "order": 35,
+      "profileId": "SP-C-06",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-C-06.json"
+    },
+    {
+      "batch": 2,
+      "order": 36,
+      "profileId": "SP-C-06",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-C-06.json"
+    },
+    {
+      "batch": 2,
+      "order": 37,
+      "profileId": "SP-A-01",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-A-01.json"
+    },
+    {
+      "batch": 2,
+      "order": 38,
+      "profileId": "SP-A-01",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-A-01.json"
+    },
+    {
+      "batch": 2,
+      "order": 39,
+      "profileId": "SP-A-01",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-A-01.json"
+    },
+    {
+      "batch": 2,
+      "order": 40,
+      "profileId": "SP-A-02",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-A-02.json"
+    },
+    {
+      "batch": 2,
+      "order": 41,
+      "profileId": "SP-A-02",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-A-02.json"
+    },
+    {
+      "batch": 2,
+      "order": 42,
+      "profileId": "SP-A-02",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-A-02.json"
+    },
+    {
+      "batch": 2,
+      "order": 43,
+      "profileId": "SP-A-03",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-A-03.json"
+    },
+    {
+      "batch": 2,
+      "order": 44,
+      "profileId": "SP-A-03",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-A-03.json"
+    },
+    {
+      "batch": 2,
+      "order": 45,
+      "profileId": "SP-A-03",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-A-03.json"
+    },
+    {
+      "batch": 2,
+      "order": 46,
+      "profileId": "SP-A-04",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-A-04.json"
+    },
+    {
+      "batch": 2,
+      "order": 47,
+      "profileId": "SP-A-04",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-A-04.json"
+    },
+    {
+      "batch": 2,
+      "order": 48,
+      "profileId": "SP-A-04",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-A-04.json"
+    },
+    {
+      "batch": 3,
+      "order": 49,
+      "profileId": "SP-H-01",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-H-01.json"
+    },
+    {
+      "batch": 3,
+      "order": 50,
+      "profileId": "SP-H-01",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-H-01.json"
+    },
+    {
+      "batch": 3,
+      "order": 51,
+      "profileId": "SP-H-01",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-H-01.json"
+    },
+    {
+      "batch": 3,
+      "order": 52,
+      "profileId": "SP-H-02",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-H-02.json"
+    },
+    {
+      "batch": 3,
+      "order": 53,
+      "profileId": "SP-H-02",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-H-02.json"
+    },
+    {
+      "batch": 3,
+      "order": 54,
+      "profileId": "SP-H-02",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-H-02.json"
+    },
+    {
+      "batch": 3,
+      "order": 55,
+      "profileId": "SP-H-03",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-H-03.json"
+    },
+    {
+      "batch": 3,
+      "order": 56,
+      "profileId": "SP-H-03",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-H-03.json"
+    },
+    {
+      "batch": 3,
+      "order": 57,
+      "profileId": "SP-H-03",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-H-03.json"
+    },
+    {
+      "batch": 3,
+      "order": 58,
+      "profileId": "SP-H-04",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-H-04.json"
+    },
+    {
+      "batch": 3,
+      "order": 59,
+      "profileId": "SP-H-04",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-H-04.json"
+    },
+    {
+      "batch": 3,
+      "order": 60,
+      "profileId": "SP-H-04",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-H-04.json"
+    },
+    {
+      "batch": 3,
+      "order": 61,
+      "profileId": "SP-R-01",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-R-01.json"
+    },
+    {
+      "batch": 3,
+      "order": 62,
+      "profileId": "SP-R-01",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-R-01.json"
+    },
+    {
+      "batch": 3,
+      "order": 63,
+      "profileId": "SP-R-01",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-R-01.json"
+    },
+    {
+      "batch": 3,
+      "order": 64,
+      "profileId": "SP-R-02",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-R-02.json"
+    },
+    {
+      "batch": 3,
+      "order": 65,
+      "profileId": "SP-R-02",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-R-02.json"
+    },
+    {
+      "batch": 3,
+      "order": 66,
+      "profileId": "SP-R-02",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-R-02.json"
+    },
+    {
+      "batch": 3,
+      "order": 67,
+      "profileId": "SP-R-03",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-R-03.json"
+    },
+    {
+      "batch": 3,
+      "order": 68,
+      "profileId": "SP-R-03",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-R-03.json"
+    },
+    {
+      "batch": 3,
+      "order": 69,
+      "profileId": "SP-R-03",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-R-03.json"
+    },
+    {
+      "batch": 3,
+      "order": 70,
+      "profileId": "SP-R-04",
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "checkpointFile": "openrouter-qwen__SP-R-04.json"
+    },
+    {
+      "batch": 3,
+      "order": 71,
+      "profileId": "SP-R-04",
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "checkpointFile": "openai-luna__SP-R-04.json"
+    },
+    {
+      "batch": 3,
+      "order": 72,
+      "profileId": "SP-R-04",
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "checkpointFile": "claude-sonnet__SP-R-04.json"
+    }
+  ]
+}

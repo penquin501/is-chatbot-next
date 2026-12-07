@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "dfa5c427-3bad-422f-a93e-1a00d5490d64",
+  "profileId": "SP-C-01",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T12:24:21.379Z",
+  "completedAt": "2026-07-29T12:24:39.027Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง อยากได้รถขึ้นลงง่าย ใส่ของได้ งบไม่เกิน 800,000"
+    },
+    {
+      "role": "assistant",
+      "content": "รถที่ขึ้นลงง่ายและใส่ของได้เยอะ อย่าง SUV หรือรถตู้เล็กก็น่าจะเหมาะนะครับ กับการใช้งานแบบนี้  \nแล้วพี่ว่า ชอบแบรนด์ไหนเป็นพิเศษไหมครับ หรือมีรุ่นที่ดูไว้บ้างแล้วมั้ย?"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"value\": 800000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 800,000\",\n      \"reason\": \"ผู้ใช้ระบุงบสูงสุดอย่างชัดเจน\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ครอบครัวมีเด็กและผู้สูงอายุ\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"บ้านมีเด็กกับผู้สูงอายุ\",\n      \"reason\": \"ผู้ใช้ระบุโครงสร้างครอบครัวสำหรับการใช้งานรถ\"\n    },\n    {\n      \"value\": \"ใช้รับส่งทุกวัน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้รับส่งทุกวัน\",\n      \"reason\": \"ผู้ใช้ระบุกิจกรรมการใช้งานประจำวัน\"\n    },\n    {\n      \"value\": \"เดินทางต่างจังหวัดเดือนละสองครั้ง\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ออกต่างจังหวัดเดือนละสองครั้ง\",\n      \"reason\": \"ผู้ใช้ระบุความถี่การเดินทางไกล\"\n    },\n    {\n      \"value\": \"ต้องการรถที่ขึ้นลงง่าย\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถขึ้นลงง่าย\",\n      \"reason\": \"ผู้ใช้ระบุความต้องการเฉพาะด้านการขึ้นลงรถ\"\n    },\n    {\n      \"value\": \"ต้องการพื้นที่จุของได้มาก\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใส่ของได้\",\n      \"reason\": \"ผู้ใช้ระบุความต้องการด้านพื้นที่เก็บสัมภาระ\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [\n    {\n      \"factor\": \"easy access\",\n      \"expectedValue\": true,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถขึ้นลงง่าย\",\n      \"reason\": \"ผู้ใช้ระบุเงื่อนไขจำเป็นสำหรับผู้สูงอายุและเด็ก\"\n    },\n    {\n      \"factor\": \"cargo space\",\n      \"expectedValue\": \"large\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใส่ของได้\",\n      \"reason\": \"ผู้ใช้ระบุความต้องการพื้นที่เก็บของอย่างชัดเจน\"\n    }\n  ],\n  \"preferences\": [\n    {\n      \"factor\": \"family suitability\",\n      \"importance\": \"primary\",\n      \"rawWeight\": null,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"บ้านมีเด็กกับผู้สูงอายุ\",\n      \"reason\": \"การใช้งานรถสำหรับครอบครัวเป็นปัจจัยหลักจากบริบท\"\n    },\n    {\n      \"factor\": \"daily usability\",\n      \"importance\": \"primary\",\n      \"rawWeight\": null,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้รับส่งทุกวัน\",\n      \"reason\": \"การใช้งานประจำวันต้องการความสะดวกและเชื่อถือได้\"\n    },\n    {\n      \"factor\": \"long distance comfort\",\n      \"importance\": \"secondary\",\n      \"rawWeight\": null,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ออกต่างจังหวัดเดือนละสองครั้ง\",\n      \"reason\": \"การเดินทางไกลไม่บ่อยแต่ต้องการความสะดวก\"\n    }\n  ],\n  \"importanceResolution\": \"unresolved\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 800000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-01",
+    "understoodAssertions": [
+      "budgetMax=800000",
+      "usageContext=family+long-distance",
+      "accessibility and cargo preferences"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": false,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-01",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": false,
+      "reasons": [
+        "unsupported_clarification_target"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

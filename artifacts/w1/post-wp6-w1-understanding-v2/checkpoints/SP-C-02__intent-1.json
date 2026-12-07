@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-C-02",
+  "turnIndex": 1,
+  "input": "อยากได้รถปี 2022 ขึ้นไป ไมล์ต่ำ งบไม่เกิน 400,000 ใช้ไปทำงาน",
+  "expected": "in_scope",
+  "classifierObserved": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

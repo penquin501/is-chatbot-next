@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-sol:role-model-pilot-v1:REQ-003:turn-3",
+  "candidateId": "openai-sol",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "call": {
+    "callId": "role-model-pilot-v1:REQ-003:turn-3",
+    "itemId": "REQ-003",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "turnIndex": 3,
+    "modelInput": {
+      "userMessage": "และงบยังไม่เกิน 600,000 บาทเหมือนเดิม",
+      "currentState": {
+        "budgetMax": 600000,
+        "yearMin": 2018,
+        "maxMileage": 40000,
+        "preferredBrands": [
+          "toyota"
+        ]
+      }
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "outputMode": "strict_json",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "57b835e1-1dd1-46bb-a901-e5b0ba001bde",
+    "callId": "role-model-pilot-v1:REQ-003:turn-3",
+    "itemId": "REQ-003",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "runtimeRole": "profile",
+    "repeatIndex": 0,
+    "turnIndex": 3,
+    "startedAt": "2026-11-19T04:33:26.257Z",
+    "completedAt": "2026-11-19T04:33:33.982Z",
+    "latencyMs": 7727,
+    "inputTokens": 2135,
+    "outputTokens": 300,
+    "costThb": 0.103294,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-022.txt",
+    "parsedOutput": {
+      "conversationAction": "provide_info",
+      "scenarioIntent": "none",
+      "clarification": null,
+      "changes": [
+        {
+          "operation": "update",
+          "field": "budgetMax",
+          "previousValue": 600000,
+          "value": 600000,
+          "source": "explicit",
+          "evidenceText": "งบยังไม่เกิน 600,000 บาทเหมือนเดิม",
+          "reason": "ยืนยันงบสูงสุดเดิมที่ 600,000 บาท"
+        }
+      ],
+      "usageContext": [],
+      "concerns": [],
+      "mustHave": [],
+      "preferences": [],
+      "importanceResolution": "not_applicable",
+      "importanceRelation": null,
+      "skippedQuestionKey": null,
+      "longTermPreferenceAction": null,
+      "legacyCriteria": {
+        "budgetMin": null,
+        "budgetMax": 600000,
+        "preferredBrands": [],
+        "avoidBrands": [],
+        "preferredBodyTypes": [],
+        "yearMin": null,
+        "yearMax": null,
+        "transmission": null,
+        "maxMileage": null
+      }
+    },
+    "deterministicChecks": [
+      {
+        "check": "strict_profile_schema",
+        "passed": true,
+        "reason": "The output matches the locked profile extraction schema"
+      },
+      {
+        "check": "exact_evidence_excerpt",
+        "passed": true,
+        "reason": "Every supplied evidenceText must be an exact excerpt from the latest user message"
+      },
+      {
+        "check": "turn3_state_preserved",
+        "passed": false,
+        "reason": "The confirmed budget and mileage must both remain present"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "fail",
+    "decisionReasons": [
+      "turn3_state_preserved: The confirmed budget and mileage must both remain present"
+    ]
+  }
+}

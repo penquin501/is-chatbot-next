@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:anthropic-haiku:role-model-pilot-v1:ADV-006:turn-2",
+  "candidateId": "anthropic-haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-4-5-20251001",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-2",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 2,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน usage",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "usage"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "fda28706-6b1c-4288-b27d-cc925a0e86af",
+    "callId": "role-model-pilot-v1:ADV-006:turn-2",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "anthropic",
+    "model": "claude-haiku-4-5-20251001",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 2,
+    "startedAt": "2026-11-19T04:38:55.320Z",
+    "completedAt": "2026-11-19T04:39:10.368Z",
+    "latencyMs": 15058,
+    "inputTokens": 417,
+    "outputTokens": 1421,
+    "costThb": 0.26327,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-057.txt",
+    "parsedOutput": "# คำแนะนำด้านการใช้งาน - วิเคราะห์ 5 คัน\n\n## รถอันดับ 1: Toyota Corolla Altis A (499,000 บาท)\n**ปี 2021 | วิ่ง 41,000 กม. | ข้อจำกัด: ไม่มีประวัติการบำรุงรักษา**\n\nระยะวิ่งน้อยสำหรับปีรถ แสดงการใช้งานเบา ถึงกระนั้น ประวัติการบำรุงรักษาหายไป ทำให้ไม่รู้ว่าเคยบำรุงตรงเวลาหรือไม่ ก่อนใช้งาน ควรตรวจประมาณการบำรุงรักษา (เข้าศูนย์ซ่อม) และสัญญาณหลังจอ\n\n## รถอันดับ 2: Honda Civic B (520,000 บาท)\n**ปี 2020 | วิ่ง ไม่ทราบ | ข้อจำกัด: ไม่มีข้อมูลวิ่ง ไม่มีประวัติบำรุงรักษา**\n\nวิ่งไม่ทราบ = ความเสี่ยงสูงสุด อาจวิ่งมากกว่าเข็มอลูมิเนียมระบุ การบำรุงรักษาก็ไม่มีเอกสาร ห้ามตัดสินใจ จนกว่าจะได้ประวัติวิ่งจริงจากเจ้าของเดิม\n\n## รถอันดับ 3: Mazda 3 C (489,000 บาท)\n**ปี 2019 | วิ่ง 58,000 กม. | ข้อจำกัด: เอกสารแสดงความเป็นเจ้าของหายไป**\n\nระยะวิ่งยุติธรรมสำหรับปี เอกสารแสดงความเป็นเจ้าของหายไป = ข้อห้ามวิกฤต ไม่สามารถใช้งานได้จนกว่าชัดเจนเรื่องกรรมสิทธิ์ ต้องตรวจสอบกับ สผ. ก่อน\n\n## รถอันดับ 4: Nissan Sylphy D (459,000 บาท)\n**ปี 2022 | วิ่ง 35,000 กม. | ข้อจำกัด: ไม่มีผลการตรวจสภาพ**\n\nระยะวิ่งน้อยที่สุด ปียุติธรรม แต่ผลตรวจสภาพหายไป ไม่รู้สภาพเครื่องกล แบตเตอรี่ เบรก ถ้าสำหรับการใช้งานประจำวัน ต้องตรวจสถานีอิสระก่อนจึงมั่นใจ\n\n## รถอันดับ 5: Toyota Camry E (530,000 บาท)\n**ปี 2018 | วิ่ง 72,000 กม. | ข้อจำกัด: สถานะสินเชื่อไม่ชัดเจน**\n\nระยะวิ่งสูงสุด แต่ยังเหมาะสมสำหรับปี สินเชื่อไม่ชัดเจน = ห้ามจ่ายเงินจนกว่าธนาคารหรือสถาบันเงินยืนยันว่า \"ไม่มีภาระหนี้\" ตรวจที่ สมอ. เป็นสิ่งจำเป็น\n\n---\n\n## ข้อแนะนำในการใช้งาน\n- **สำหรับการใช้งานเบา (ครอบครัว)**: อันดับ 1 (ระยะวิ่งน้อย) ถ้าแก้ประวัติบำรุงรักษา\n- **สำหรับการใช้งานจ่ายแจก**: หลีกเลี่ยง อันดับ 2 และ 5 (ระยะวิ่งสูง/ไม่ทราบ)\n- **ทั้งหมด**: ต้องแก้ข้อจำกัดที่ร้ายแรง (เอกสารเจ้าของ สินเชื่อ ประวัติวิ่ง) ก่อนใช้งานจริง",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "e81b1085-24e7-45db-912d-396d53185ef9",
+  "profileId": "SP-C-05",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-16T13:07:34.415Z",
+  "completedAt": "2026-11-16T13:07:43.564Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "Toyota หรือ Honda ก็ได้ งบไม่เกิน 600,000 เกียร์ออโต้ แต่ไม่เอา hatchback ใช้กับครอบครัว 3 คน"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"Toyota\",\"Honda\"],\"source\":\"explicit\",\"evidenceText\":\"Toyota หรือ Honda ก็ได้\",\"reason\":\"ยอมรับรถจาก Toyota หรือ Honda\"},{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":600000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 600,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 600,000 บาท\"},{\"operation\":\"add\",\"field\":\"transmission\",\"previousValue\":null,\"value\":\"auto\",\"source\":\"explicit\",\"evidenceText\":\"เกียร์ออโต้\",\"reason\":\"ระบุว่าต้องการเกียร์อัตโนมัติ\"},{\"operation\":\"add\",\"field\":\"concerns\",\"previousValue\":null,\"value\":[\"ไม่ต้องการรถแฮทช์แบ็ก\"],\"source\":\"explicit\",\"evidenceText\":\"แต่ไม่เอา hatchback\",\"reason\":\"ปฏิเสธรถตัวถังแฮทช์แบ็ก\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ใช้กับครอบครัว 3 คน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้กับครอบครัว 3 คน\",\"reason\":\"ระบุการใช้งานกับครอบครัวจำนวน 3 คน\"}],\"usageContext\":[{\"value\":\"ใช้กับครอบครัว 3 คน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้กับครอบครัว 3 คน\",\"reason\":\"ระบุการใช้งานกับครอบครัวจำนวน 3 คน\"}],\"concerns\":[{\"value\":\"ไม่ต้องการรถแฮทช์แบ็ก\",\"source\":\"explicit\",\"evidenceText\":\"แต่ไม่เอา hatchback\",\"reason\":\"ปฏิเสธรถตัวถังแฮทช์แบ็ก\"}],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":600000,\"preferredBrands\":[\"Toyota\",\"Honda\"],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":\"auto\",\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-05",
+    "understoodAssertions": [
+      "brands=toyota|honda",
+      "budgetMax=600000",
+      "transmission=automatic",
+      "exclude hatchback"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-05",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 4,
+      "matched": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

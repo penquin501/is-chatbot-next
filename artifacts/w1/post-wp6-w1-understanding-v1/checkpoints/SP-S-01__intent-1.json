@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-S-01",
+  "turnIndex": 1,
+  "input": "หารถเก๋ง Toyota เกียร์ออโต้ ใช้ไปทำงาน งบไม่เกิน 500,000 บาท ช่วยหาให้เลย",
+  "expected": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

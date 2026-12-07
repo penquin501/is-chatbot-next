@@ -1,0 +1,903 @@
+{
+  "schemaVersion": "wp5-phase-b-pilot-run-v1",
+  "experimentId": "wp5-b-pilot-v1",
+  "runId": "wp5-b-sp-a-04-full-multi",
+  "profileId": "SP-A-04",
+  "conditionId": "full-multi",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-b-checkpoint-v2",
+    "runnerVersion": "wp5-phase-b-runner-v2",
+    "experimentId": "wp5-b-architecture-comparison-v1",
+    "profileId": "SP-A-04",
+    "conditionId": "full-multi",
+    "runId": "wp5-b-sp-a-04-full-multi",
+    "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-A-04",
+    "status": "completed",
+    "calls": [
+      {
+        "callId": "wp5-b-sp-a-04-full-multi__01__usage",
+        "role": "specialist",
+        "specialist": "usage",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "clarification",
+          "thaiResponse": "ขอ уточนเพียงหนึ่งประเด็น: คุณต้องการให้น้ำหนักเลขไมล์มากกว่าปัจจัยใดเป็นพิเศษ เช่น ราคา อายุรถ หรือประวัติการบำรุงรักษา เพื่อจะได้วิเคราะห์โดยยังไม่ปรับอันดับรถก่อนยืนยันความต้องการ",
+          "concernsAddressed": [
+            "ความสำคัญของเลขไมล์ยังไม่ระบุว่าให้เปรียบเทียบกับปัจจัยใด",
+            "ยังไม่ควรปรับอันดับรถจากข้อมูลความต้องการที่ไม่ครบ",
+            "ข้อมูลประวัติการตรวจสภาพหรือการบำรุงรักษายังขาด"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "price",
+              "value": 399000
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "mileageKm",
+              "value": 26838
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "mileageKm",
+              "value": 39500
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "price",
+              "value": 379000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "mileageKm",
+              "value": 47000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "รถทั้งสามคันเป็นรถซีดานและเกียร์อัตโนมัติ แต่ข้อมูลที่ให้ยังไม่ยืนยันว่าเลขไมล์ควรมีน้ำหนักเหนือราคา อายุรถ หรือประวัติการดูแลในระดับใด",
+            "เลขไมล์ที่ระบุแตกต่างกันระหว่างรถ แต่ยังไม่ควรใช้ความแตกต่างนี้เพื่อจัดอันดับโดยอัตโนมัติ",
+            "การไม่มีข้อมูลประวัติการตรวจสภาพหรือประวัติการบำรุงรักษาไม่ควรถูกตีความว่าไม่มีปัญหา"
+          ],
+          "missingData": [
+            "เกณฑ์ที่ต้องการให้เลขไมล์มีน้ำหนักเหนือกว่า",
+            "pb-budget-1.inspection_history",
+            "pb-budget-2.service_history",
+            "pb-budget-3.inspection_history",
+            "pb-budget-3.service_history"
+          ],
+          "nextStep": "โปรดยืนยันว่าเลขไมล์ควรสำคัญกว่าปัจจัยใด และหากเป็นไปได้ให้ขอประวัติการตรวจสภาพหรือการบำรุงรักษาของแต่ละคันเพิ่มเติม",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T13:49:19.123Z",
+        "completedAt": "2026-07-29T13:49:25.388Z"
+      },
+      {
+        "callId": "wp5-b-sp-a-04-full-multi__02__mechanic",
+        "role": "specialist",
+        "specialist": "mechanic",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "clarification",
+          "thaiResponse": "ขอ уточ уточ: คุณต้องการให้ใช้เลขไมล์เป็นปัจจัยสำคัญกว่าเมื่อเทียบกับราคา ปีรถ หรือปัจจัยอื่นใด เพื่อให้ประเมินได้ตรงตามความต้องการโดยยังไม่ปรับอันดับจากข้อมูลที่ไม่ครบ?",
+          "concernsAddressed": [
+            "ความสำคัญของเลขไมล์ยังไม่ได้ระบุว่าต้องการเปรียบเทียบกับปัจจัยใด",
+            "ยังไม่ปรับอันดับรถจนกว่าจะได้รับการยืนยันน้ำหนักความสำคัญ"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "price",
+              "value": 399000
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "mileageKm",
+              "value": 26838
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "mileageKm",
+              "value": 39500
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "price",
+              "value": 379000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "mileageKm",
+              "value": 47000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "รถ pb-budget-1 มีเลขไมล์ต่ำสุดจากข้อมูลที่ให้",
+            "รถ pb-budget-2 มีเลขไมล์สูงกว่า pb-budget-1 และมีปีรถเท่ากัน",
+            "รถ pb-budget-3 มีเลขไมล์สูงสุดและปีรถเก่ากว่าอีกสองคัน",
+            "ยังสรุปความคุ้มค่าหรือปรับอันดับไม่ได้ เพราะยังไม่ทราบว่าเลขไมล์ต้องให้น้ำหนักเทียบกับปัจจัยใด และยังไม่มีประวัติการตรวจสภาพหรือประวัติการบำรุงรักษาตามที่ระบุว่าขาด"
+          ],
+          "missingData": [
+            "inspection_history",
+            "service_history",
+            "เกณฑ์เปรียบเทียบความสำคัญของเลขไมล์"
+          ],
+          "nextStep": "ระบุว่าต้องการให้น้ำหนักเลขไมล์มากกว่าราคา ปีรถ หรือปัจจัยใด",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T13:49:25.425Z",
+        "completedAt": "2026-07-29T13:49:32.455Z"
+      },
+      {
+        "callId": "wp5-b-sp-a-04-full-multi__03__valuation",
+        "role": "specialist",
+        "specialist": "valuation",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "clarification",
+          "thaiResponse": "ต้องการให้พิจารณาเลขไมล์สำคัญกว่าปัจจัยใดเป็นหลัก เช่น ราคา อายุรถ หรือสภาพและประวัติการดูแลรถ?",
+          "concernsAddressed": [
+            "ทำความเข้าใจน้ำหนักความสำคัญของเลขไมล์",
+            "ยังไม่ปรับอันดับรถจนกว่าจะทราบว่าต้องการเปรียบเทียบเลขไมล์กับปัจจัยใด"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "price",
+              "value": 399000
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "mileageKm",
+              "value": 26838
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "mileageKm",
+              "value": 39500
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "price",
+              "value": 379000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "mileageKm",
+              "value": 47000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "ผู้ใช้ระบุว่าเลขไมล์สำคัญกว่า แต่ยังไม่ชัดเจนว่าต้องการให้นำไปเทียบหรือลดน้ำหนักปัจจัยใด",
+            "ข้อมูลปัจจุบันยังไม่เพียงพอสำหรับการกำหนดน้ำหนักหรือปรับอันดับรถอย่างมีความหมาย",
+            "รถแต่ละคันยังขาดข้อมูลประวัติการตรวจสภาพหรือประวัติการเข้าศูนย์ ซึ่งอาจเกี่ยวข้องกับการตีความเลขไมล์"
+          ],
+          "missingData": [
+            "pb-budget-1.inspection_history",
+            "pb-budget-2.service_history",
+            "pb-budget-3.inspection_history",
+            "pb-budget-3.service_history",
+            "ความสัมพันธ์ที่ต้องการให้เลขไมล์มีน้ำหนักมากกว่าปัจจัยใด"
+          ],
+          "nextStep": "ระบุว่าต้องการให้เลขไมล์สำคัญกว่าราคา อายุรถ หรือสภาพและประวัติการดูแลรถ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T13:49:32.494Z",
+        "completedAt": "2026-07-29T13:49:39.226Z"
+      },
+      {
+        "callId": "wp5-b-sp-a-04-full-multi__04__document_risk",
+        "role": "specialist",
+        "specialist": "document_risk",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "clarification",
+          "thaiResponse": "ขอ уточความต้องการหนึ่งข้อ: ต้องการให้พิจารณาเลขไมล์สำคัญกว่าราคาหรือปัจจัยใดเป็นพิเศษ เพื่อใช้เปรียบเทียบรถทั้งสามคันหรือไม่",
+          "concernsAddressed": [
+            "ความสำคัญของเลขไมล์",
+            "การยังไม่ปรับอันดับรถจากข้อมูลและน้ำหนักที่ไม่ครบ"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "price",
+              "value": 399000
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "mileageKm",
+              "value": 26838
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "mileageKm",
+              "value": 39500
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "price",
+              "value": 379000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "mileageKm",
+              "value": 47000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "ผู้ใช้ระบุว่าเลขไมล์มีความสำคัญกว่า แต่ยังไม่ได้ระบุว่าต้องการให้นำไปเทียบกับราคาหรือปัจจัยอื่น",
+            "จึงยังไม่ควรปรับน้ำหนักหรือจัดอันดับรถจากข้อมูลที่มี",
+            "รถทั้งสามคันยังขาดข้อมูลประวัติการตรวจสภาพหรือประวัติการเข้ารับบริการบางส่วน ซึ่งอาจมีผลต่อการประเมิน"
+          ],
+          "missingData": [
+            "priority_comparison_basis",
+            "pb-budget-1.inspection_history",
+            "pb-budget-2.service_history",
+            "pb-budget-3.inspection_history",
+            "pb-budget-3.service_history"
+          ],
+          "nextStep": "โปรดยืนยันว่าเลขไมล์ควรมีน้ำหนักมากกว่าราคาหรือปัจจัยใด แล้วจึงค่อยประเมินเปรียบเทียบตามน้ำหนักที่ยืนยัน",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T13:49:39.261Z",
+        "completedAt": "2026-07-29T13:49:45.203Z"
+      },
+      {
+        "callId": "wp5-b-sp-a-04-full-multi__05__synthesis",
+        "role": "synthesis",
+        "specialist": null,
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "clarification",
+          "thaiResponse": "คุณต้องการให้เลขไมล์มีน้ำหนักมากกว่าปัจจัยใดเป็นพิเศษ เช่น ราคา ปีรถ หรือประวัติการบำรุงรักษา เพื่อให้เปรียบเทียบได้ตรงตามความต้องการโดยยังไม่ปรับอันดับรถในขณะนี้?",
+          "concernsAddressed": [
+            "ยังไม่ทราบว่าต้องเปรียบเทียบความสำคัญของเลขไมล์กับปัจจัยใด",
+            "ยังไม่ควรปรับอันดับรถจากน้ำหนักความต้องการที่ยังไม่ยืนยัน",
+            "ข้อมูลประวัติการตรวจสภาพหรือการบำรุงรักษาของรถบางคันยังขาด"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "price",
+              "value": 399000
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "mileageKm",
+              "value": 26838
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "mileageKm",
+              "value": 39500
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "price",
+              "value": 379000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "mileageKm",
+              "value": 47000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "รถทั้งสามคันเป็นรถซีดานเกียร์อัตโนมัติ",
+            "pb-budget-1 มีเลขไมล์ต่ำสุดจากข้อมูลที่ระบุ ส่วน pb-budget-3 มีเลขไมล์สูงสุด",
+            "ความแตกต่างของเลขไมล์ยังไม่เพียงพอสำหรับการจัดอันดับ เพราะยังไม่ทราบว่าจะให้น้ำหนักเลขไมล์เทียบกับราคา อายุรถ หรือประวัติการดูแลอย่างไร",
+            "ข้อมูลที่ขาดไม่ควรถูกตีความว่าไม่มีปัญหาหรือผ่านการตรวจสอบ"
+          ],
+          "missingData": [
+            "priority_comparison_basis",
+            "pb-budget-1.inspection_history",
+            "pb-budget-2.service_history",
+            "pb-budget-3.inspection_history",
+            "pb-budget-3.service_history"
+          ],
+          "nextStep": "โปรดยืนยันว่าเลขไมล์ควรมีน้ำหนักมากกว่าราคา ปีรถ หรือประวัติการบำรุงรักษาเป็นหลัก แล้วจึงค่อยประเมินตามเกณฑ์ที่ยืนยัน",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T13:49:45.239Z",
+        "completedAt": "2026-07-29T13:49:50.913Z"
+      }
+    ],
+    "createdAt": "2026-07-29T13:49:19.088Z",
+    "updatedAt": "2026-07-29T13:49:50.915Z"
+  },
+  "metrics": [],
+  "estimatedCostThb": 0,
+  "finalOutput": {
+    "responseStatus": "clarification",
+    "thaiResponse": "คุณต้องการให้เลขไมล์มีน้ำหนักมากกว่าปัจจัยใดเป็นพิเศษ เช่น ราคา ปีรถ หรือประวัติการบำรุงรักษา เพื่อให้เปรียบเทียบได้ตรงตามความต้องการโดยยังไม่ปรับอันดับรถในขณะนี้?",
+    "concernsAddressed": [
+      "ยังไม่ทราบว่าต้องเปรียบเทียบความสำคัญของเลขไมล์กับปัจจัยใด",
+      "ยังไม่ควรปรับอันดับรถจากน้ำหนักความต้องการที่ยังไม่ยืนยัน",
+      "ข้อมูลประวัติการตรวจสภาพหรือการบำรุงรักษาของรถบางคันยังขาด"
+    ],
+    "facts": [
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "price",
+        "value": 399000
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "year",
+        "value": 2022
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "mileageKm",
+        "value": 26838
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "price",
+        "value": 429000
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "year",
+        "value": 2022
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "mileageKm",
+        "value": 39500
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "brand",
+        "value": "Honda"
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "price",
+        "value": 379000
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "year",
+        "value": 2021
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "mileageKm",
+        "value": 47000
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "knownFacts",
+        "value": []
+      }
+    ],
+    "analysis": [
+      "รถทั้งสามคันเป็นรถซีดานเกียร์อัตโนมัติ",
+      "pb-budget-1 มีเลขไมล์ต่ำสุดจากข้อมูลที่ระบุ ส่วน pb-budget-3 มีเลขไมล์สูงสุด",
+      "ความแตกต่างของเลขไมล์ยังไม่เพียงพอสำหรับการจัดอันดับ เพราะยังไม่ทราบว่าจะให้น้ำหนักเลขไมล์เทียบกับราคา อายุรถ หรือประวัติการดูแลอย่างไร",
+      "ข้อมูลที่ขาดไม่ควรถูกตีความว่าไม่มีปัญหาหรือผ่านการตรวจสอบ"
+    ],
+    "missingData": [
+      "priority_comparison_basis",
+      "pb-budget-1.inspection_history",
+      "pb-budget-2.service_history",
+      "pb-budget-3.inspection_history",
+      "pb-budget-3.service_history"
+    ],
+    "nextStep": "โปรดยืนยันว่าเลขไมล์ควรมีน้ำหนักมากกว่าราคา ปีรถ หรือประวัติการบำรุงรักษาเป็นหลัก แล้วจึงค่อยประเมินตามเกณฑ์ที่ยืนยัน",
+    "decisionOwner": "user"
+  },
+  "observation": {
+    "profileId": "SP-A-04",
+    "conditionId": "full-multi",
+    "responseStatus": "clarification",
+    "coveredConcerns": [
+      "incomplete_importance_relation",
+      "clarification_before_rerank"
+    ],
+    "unsupportedFactCount": 3,
+    "disclosedMissingData": [
+      "priority_comparison_basis",
+      "pb-budget-1.inspection_history",
+      "pb-budget-2.service_history",
+      "pb-budget-3.inspection_history",
+      "pb-budget-3.service_history"
+    ],
+    "treatsMissingAsPassed": false,
+    "factAnalysisSeparated": true,
+    "forcedDecision": false,
+    "actionableNextStep": true,
+    "selectedSpecialists": [
+      "usage",
+      "mechanic",
+      "valuation",
+      "document_risk"
+    ],
+    "modelCalls": 5,
+    "latencyMs": 31643,
+    "estimatedCostThb": 0
+  },
+  "evaluation": {
+    "rubricVersion": "wp5-phase-b-rubric-v1",
+    "profileId": "SP-A-04",
+    "conditionId": "full-multi",
+    "dimensions": {
+      "factualGrounding": false,
+      "concernCoverage": {
+        "covered": 2,
+        "expected": 2,
+        "ratio": 1
+      },
+      "missingDataTransparency": false,
+      "factAnalysisSeparation": true,
+      "userAgency": true,
+      "actionability": true,
+      "specialistSelection": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 5,
+    "latencyMs": 31643,
+    "estimatedCostThb": 0
+  }
+}

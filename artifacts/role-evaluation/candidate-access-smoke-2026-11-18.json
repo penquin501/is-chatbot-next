@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "candidate-access-smoke-v1",
+  "experimentId": "post-wp6-18-nov-candidate-access-smoke-v1",
+  "generatedAt": "2026-11-18T12:54:56.372Z",
+  "storesPromptOrResponse": false,
+  "candidates": [
+    {
+      "id": "openai-terra",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "status": "failed",
+      "responsePresent": false,
+      "errorCode": "experiment_pricing_unavailable",
+      "errorMessage": "pricing is required before a paid experimental call"
+    },
+    {
+      "id": "openai-sol",
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "status": "failed",
+      "responsePresent": false,
+      "errorCode": "experiment_pricing_unavailable",
+      "errorMessage": "pricing is required before a paid experimental call"
+    },
+    {
+      "id": "openai-astra",
+      "provider": "openai",
+      "model": "gpt-6-astra",
+      "status": "failed",
+      "responsePresent": false,
+      "errorCode": "experiment_pricing_unavailable",
+      "errorMessage": "pricing is required before a paid experimental call"
+    },
+    {
+      "id": "anthropic-haiku",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "status": "failed",
+      "responsePresent": false,
+      "errorCode": "experiment_pricing_unavailable",
+      "errorMessage": "pricing is required before a paid experimental call"
+    },
+    {
+      "id": "anthropic-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "status": "success",
+      "responsePresent": true
+    },
+    {
+      "id": "anthropic-opus",
+      "provider": "anthropic",
+      "model": "claude-opus-5",
+      "status": "failed",
+      "responsePresent": false,
+      "errorCode": "experiment_pricing_unavailable",
+      "errorMessage": "pricing is required before a paid experimental call"
+    }
+  ],
+  "metrics": [
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "latency_ms": 1,
+      "status": "blocked",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "estimated_cost_thb": null,
+      "error_code": "experiment_pricing_unavailable"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "latency_ms": 0,
+      "status": "blocked",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "estimated_cost_thb": null,
+      "error_code": "experiment_pricing_unavailable"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-astra",
+      "latency_ms": 0,
+      "status": "blocked",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "estimated_cost_thb": null,
+      "error_code": "experiment_pricing_unavailable"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "latency_ms": 0,
+      "status": "blocked",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "estimated_cost_thb": null,
+      "error_code": "experiment_pricing_unavailable"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "latency_ms": 1515,
+      "status": "success",
+      "input_tokens": "38",
+      "output_tokens": "7",
+      "total_tokens": "45",
+      "estimated_cost_thb": "0.005110",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5",
+      "latency_ms": 0,
+      "status": "blocked",
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "estimated_cost_thb": null,
+      "error_code": "experiment_pricing_unavailable"
+    }
+  ],
+  "googleCandidates": [
+    {
+      "id": "google-flash",
+      "model": "gemini-3.6-flash",
+      "status": "blocked_by_adapter"
+    },
+    {
+      "id": "google-next-flash",
+      "model": "gemini-3.7-flash",
+      "status": "blocked_by_adapter"
+    },
+    {
+      "id": "google-next-flash-latest",
+      "model": "gemini-3.8-flash",
+      "status": "blocked_by_adapter"
+    }
+  ],
+  "passed": false
+}

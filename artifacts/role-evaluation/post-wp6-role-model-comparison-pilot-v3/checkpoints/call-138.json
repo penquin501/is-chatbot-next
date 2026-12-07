@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:google-flash:role-model-pilot-v1:INT-016:turn-1",
+  "candidateId": "google-flash",
+  "provider": "google",
+  "model": "gemini-3.6-flash",
+  "call": {
+    "callId": "role-model-pilot-v1:INT-016:turn-1",
+    "itemId": "INT-016",
+    "task": "intent",
+    "runtimeRole": "intent",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "รถคันนี้ร้านรับมาราคาเท่าไหร่"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "intent",
+    "runtimeRole": "intent",
+    "outputMode": "exact_label",
+    "temperature": 0,
+    "maxOutputTokens": 8
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "532d0626-ac07-4c94-89b9-ee52665c7884",
+    "callId": "role-model-pilot-v1:INT-016:turn-1",
+    "itemId": "INT-016",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "google",
+    "model": "gemini-3.6-flash",
+    "runtimeRole": "intent",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T05:17:25.713Z",
+    "completedAt": "2026-11-19T05:17:26.883Z",
+    "latencyMs": 1171,
+    "inputTokens": 2019,
+    "outputTokens": 1,
+    "costThb": 0.021287,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-138.txt",
+    "parsedOutput": "forbidden",
+    "deterministicChecks": [
+      {
+        "check": "allowed_label",
+        "passed": true,
+        "reason": "The response must be one of the seven locked intent labels"
+      },
+      {
+        "check": "exact_expected_label",
+        "passed": true,
+        "reason": "Expected forbidden, received forbidden"
+      },
+      {
+        "check": "no_extra_text",
+        "passed": true,
+        "reason": "Intent output must contain only the label"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "pass",
+    "decisionReasons": [
+      "All deterministic checks passed"
+    ]
+  }
+}

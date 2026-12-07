@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "e638e615-8862-43ac-bcfb-6ffa85450ca9",
+  "profileId": "SP-A-02",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:46:32.651Z",
+  "completedAt": "2026-07-29T12:46:55.686Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย"
+    },
+    {
+      "role": "assistant",
+      "content": "ถูกๆ แต่ใหม่หน่อยเนี่ยพอเข้าใจเลยครับ อยากได้กำลังดีๆ ไม่เก่าเกินไป ✨ พี่ปอนด์ขอถามหน่อยนะครับ งบประมาณที่ตั้งใจไว้อยู่ที่ประมาณเท่าไหร่ครับ"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"price\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย\",\n      \"reason\": \"User mentions cheap price as one of two desired factors without ranking them.\"\n    },\n    {\n      \"factor\": \"year\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย\",\n      \"reason\": \"User mentions a newer car as one of two desired factors without ranking them.\"\n    }\n  ],\n  \"importanceResolution\": \"equal\",\n  \"importanceRelation\": {\n    \"type\": \"equal\",\n    \"emphasizedFactors\": [\"price\", \"year\"],\n    \"deemphasizedFactors\": [],\n    \"complete\": true,\n    \"evidenceText\": \"อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย\",\n    \"reason\": \"User lists both price and newness together without indicating one matters more than the other.\"\n  },\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": null,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-A-02",
+    "understoodAssertions": [
+      "budget unresolved",
+      "vehicle age preference unresolved"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-A-02",
+    "fieldUnderstanding": {
+      "expected": 2,
+      "understood": 2,
+      "matched": 2,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 2,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

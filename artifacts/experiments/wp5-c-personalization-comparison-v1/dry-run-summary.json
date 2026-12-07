@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "wp5-phase-c-dry-run-summary-v1",
+  "checkpointVersion": "wp5-phase-c-checkpoint-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "mode": "dry-run",
+  "generatedAt": "2026-07-29T15:03:44.333Z",
+  "providerCalled": false,
+  "budgetSpentThb": 0,
+  "plannedConversations": 24,
+  "completedConversations": 24,
+  "executedCalls": 0,
+  "resumedCalls": 24,
+  "accessIsolationPassed": true,
+  "candidateExposureParityPassed": true,
+  "status": "complete"
+}

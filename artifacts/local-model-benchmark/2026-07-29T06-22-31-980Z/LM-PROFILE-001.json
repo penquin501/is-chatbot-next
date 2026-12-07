@@ -1,0 +1,62 @@
+{
+  "caseId": "LM-PROFILE-001",
+  "task": "profile_extraction",
+  "title": "เก็บเงื่อนไขหลักจากข้อความภาษาไทยหนึ่งข้อความ",
+  "status": "completed",
+  "latencyMs": 63180,
+  "rawOutput": "{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 600000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 600,000 บาท\",\n      \"reason\": \"User explicitly stated maximum budget\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBrands\",\n      \"previousValue\": null,\n      \"value\": [\"Toyota\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ชอบ Toyota\",\n      \"reason\": \"User explicitly preferred brand\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": null,\n      \"value\": [\"เกียร์ออโต้\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เกียร์ออโต้\",\n      \"reason\": \"User specified transmission type\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"yearMin\",\n      \"previousValue\": null,\n      \"value\": 2018,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ปี 2018 ขึ้นไป\",\n      \"reason\": \"User specified minimum production year\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"maxMileage\",\n      \"previousValue\": null,\n      \"value\": 40000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เลขไมล์ไม่เกิน 40,000 กม.\",\n      \"reason\": \"User specified maximum mileage\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ทำงาน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"กำลังหารถใช้ไปทำงาน\",\n      \"reason\": \"User specified primary usage context\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [\n    {\n      \"factor\": \"budget\",\n      \"expectedValue\": 600000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 600,000 บาท\",\n      \"reason\": \"Budget constraint explicitly stated\"\n    }\n  ],\n  \"preferences\": [\n    {\n      \"factor\": \"brand\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ชอบ Toyota\",\n      \"reason\": \"Single preference with no ranking\"\n    },\n    {\n      \"factor\": \"bodyType\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เกียร์ออโต้\",\n      \"reason\": \"Single preference with no ranking\"\n    },\n    {\n      \"factor\": \"year\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ปี 2018 ขึ้นไป\",\n      \"reason\": \"Single preference with no ranking\"\n    },\n    {\n      \"factor\": \"mileage\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เลขไมล์ไม่เกิน 40,000 กม.\",\n      \"reason\": \"Single preference with no ranking\"\n    }\n  ],\n  \"importanceResolution\": \"equal\",\n  \"importanceRelation\": {\n    \"type\": \"equal\",\n    \"emphasizedFactors\": [\"budget\", \"brand\", \"bodyType\", \"year\", \"mileage\"],\n    \"deemphasizedFactors\": [],\n    \"complete\": true,\n    \"evidenceText\": \"งบไม่เกิน 600,000 บาท ชอบ Toyota รถเก๋ง เกียร์ออโต้ ปี 2018 ขึ้นไป และเลขไมล์ไม่เกิน 40,000 กม.\",\n    \"reason\": \"All factors are explicitly stated with no ranking\"\n  },\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\"Toyota\"],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\"เกียร์ออโต้\"],\n    \"yearMin\": 2018,\n    \"yearMax\": null,\n    \"transmission\": \"auto\",\n    \"maxMileage\": 40000\n  }\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "direct_schema",
+      "passed": true,
+      "detail": "raw model output passes the strict schema"
+    },
+    {
+      "name": "production_compatibility",
+      "passed": true,
+      "detail": "sanitized/recovered output passes the production contract"
+    },
+    {
+      "name": "conversation_action",
+      "passed": false,
+      "detail": "actual=search_now"
+    },
+    {
+      "name": "criterion_budgetMax",
+      "passed": true,
+      "detail": "actual=600000"
+    },
+    {
+      "name": "criterion_preferredBrands",
+      "passed": true,
+      "detail": "actual=[\"Toyota\"]"
+    },
+    {
+      "name": "criterion_preferredBodyTypes",
+      "passed": false,
+      "detail": "actual=[\"เกียร์ออโต้\"]"
+    },
+    {
+      "name": "criterion_transmission",
+      "passed": true,
+      "detail": "actual=\"auto\""
+    },
+    {
+      "name": "criterion_yearMin",
+      "passed": true,
+      "detail": "actual=2018"
+    },
+    {
+      "name": "criterion_maxMileage",
+      "passed": true,
+      "detail": "actual=40000"
+    }
+  ],
+  "passed": false,
+  "error": null
+}

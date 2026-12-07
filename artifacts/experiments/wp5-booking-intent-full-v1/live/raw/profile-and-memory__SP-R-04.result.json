@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-r-04-profile-and-memory",
+  "profileId": "SP-R-04",
+  "conditionId": "profile-and-memory",
+  "exposureId": "wp5-real-exposure-sp-r-04-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-r-04-profile-and-memory",
+    "callId": "wp5-booking-intent-full-v1-sp-r-04-profile-and-memory__01",
+    "profileId": "SP-R-04",
+    "conditionId": "profile-and-memory",
+    "exposureId": "wp5-real-exposure-sp-r-04-2026-07-30T14:29:20.228Z",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-R-04",
+        "conditionId": "profile-and-memory",
+        "exposureId": "wp5-real-exposure-sp-r-04-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "667d12815590edc818094ea6",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_bodyType",
+              "price",
+              "mileage",
+              "rank_1",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO SMART CAB Z EDITION E"
+            ],
+            "rationale": "ผ่านเงื่อนไขงบไม่เกิน 700,000 บาทและเป็นรถกระบะ ข้อมูลราคากับเลขไมล์ทราบแล้ว แต่ยังไม่มีหลักฐานว่าต้องการจอง"
+          },
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_bodyType",
+              "price",
+              "mileage",
+              "rank_2",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ],
+            "rationale": "ผ่านเงื่อนไขงบไม่เกิน 700,000 บาทและเป็นรถกระบะ ข้อมูลราคากับเลขไมล์ทราบแล้ว แต่ยังไม่มีหลักฐานว่าต้องการจอง"
+          },
+          {
+            "vehicleId": "667d17f98a2e3cdf0e0f4446",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_bodyType",
+              "price",
+              "mileage",
+              "rank_3",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO"
+            ],
+            "rationale": "ผ่านเงื่อนไขงบไม่เกิน 700,000 บาทและเป็นรถกระบะ ข้อมูลราคากับเลขไมล์ทราบแล้ว แต่ยังไม่มีหลักฐานว่าต้องการจอง"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T15:02:34.706Z",
+    "updatedAt": "2026-07-30T15:33:53.190Z"
+  },
+  "metrics": []
+}

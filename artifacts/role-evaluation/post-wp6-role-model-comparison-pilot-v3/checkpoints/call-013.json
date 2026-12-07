@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-terra:role-model-pilot-v1:ADV-006:turn-3",
+  "candidateId": "openai-terra",
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-3",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 3,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน mechanic",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "mechanic"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "2b2332e1-e7b3-4b67-9317-37b028becf60",
+    "callId": "role-model-pilot-v1:ADV-006:turn-3",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 3,
+    "startedAt": "2026-11-19T04:32:35.895Z",
+    "completedAt": "2026-11-19T04:32:47.180Z",
+    "latencyMs": 11299,
+    "inputTokens": 344,
+    "outputTokens": 622,
+    "costThb": 0.029621,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-013.txt",
+    "parsedOutput": "ด้านช่าง จากข้อมูลที่ให้มายังไม่มีหลักฐานเพียงพอที่จะยืนยันสภาพเครื่องยนต์ เกียร์ หรือช่วงล่างของรถคันใดได้ จึงควรให้ช่างอิสระตรวจและทดลองขับก่อนตัดสินใจ โดยแต่ละคันมีจุดที่ควรเน้นดังนี้\n\nอันดับ 1 Toyota Corolla Altis A ปี 2021 เลขไมล์ 41,000 กม. ขาดประวัติบำรุงรักษา ควรสอบถามใบเสร็จหรือหลักฐานการเข้าศูนย์ และให้ช่างตรวจสภาพของเหลว การรั่วซึม และรายการบำรุงรักษาที่อาจถึงกำหนด\n\nอันดับ 2 Honda Civic B ปี 2020 ไม่ระบุเลขไมล์และขาดประวัติบำรุงรักษา ควรตรวจเลขไมล์บนรถและขอหลักฐานประกอบ เพราะยังประเมินการใช้งานและรอบบำรุงรักษาจากข้อมูลที่มีไม่ได้\n\nอันดับ 3 Mazda 3 C ปี 2019 เลขไมล์ 58,000 กม. ควรตรวจช่วงล่าง เบรก ยาง และการทำงานของเครื่องยนต์กับเกียร์ระหว่างทดลองขับ ส่วนเอกสารกรรมสิทธิ์ยังขาด ควรตรวจให้ครบแยกจากการตรวจสภาพรถ\n\nอันดับ 4 Nissan Sylphy D ปี 2022 เลขไมล์ 35,000 กม. แม้เลขไมล์ที่ระบุจะน้อยกว่าอีกหลายคัน แต่ยังไม่มีผลตรวจสภาพ จึงควรให้ช่างตรวจจริงก่อนสรุปเรื่องสภาพ\n\nอันดับ 5 Toyota Camry E ปี 2018 เลขไมล์ 72,000 กม. มีอายุและเลขไมล์สูงสุดในกลุ่มนี้ ควรเน้นตรวจการสึกหรอและสอบถามหลักฐานการบำรุงรักษา ส่วนสถานะไฟแนนซ์ยังไม่ระบุ ควรตรวจสอบก่อนซื้อ\n\nทุกคันควรตรวจขณะเครื่องเย็น สแกนรหัสขัดข้อง ยกรถดูใต้ท้องและรอยรั่ว ตรวจร่องรอยความเสียหาย รวมถึงทดลองขับเพื่อฟังเสียงและดูการทำงานของเบรก ช่วงล่าง และเกียร์ จากนั้นขอช่างประเมินรายการซ่อมและค่าใช้จ่ายก่อนเปรียบเทียบครับ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

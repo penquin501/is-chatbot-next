@@ -1,0 +1,22 @@
+{
+  "caseId": "LM-ADVISOR-001",
+  "task": "advisor",
+  "title": "เลือกช่างสำหรับคำถามด้านสภาพรถ",
+  "status": "completed",
+  "latencyMs": 4046,
+  "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"conditional_multi\",\n  \"specialists\": [\"mechanic\"],\n  \"source\": \"explicit_user\",\n  \"offerResponse\": \"none\",\n  \"reason\": \"用户明确要求机械师检查特定项目\"\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "specialist_selection",
+      "passed": true,
+      "detail": "actual=[\"mechanic\"]"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

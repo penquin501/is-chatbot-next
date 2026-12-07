@@ -1,0 +1,31 @@
+```json
+{
+  "conversationAction": "provide_info",
+  "scenarioIntent": "none",
+  "clarification": {
+    "topic": "budget",
+    "evidenceText": "40000",
+    "reason": "Unclear whether this is a minimum budget (40,000 THB), maximum budget adjustment, or a specific cost/payment amount. No context in questionState indicates which budget field should be updated."
+  },
+  "changes": [],
+  "usageContext": [],
+  "concerns": [],
+  "mustHave": [],
+  "preferences": [],
+  "importanceResolution": "not_applicable",
+  "importanceRelation": null,
+  "skippedQuestionKey": null,
+  "longTermPreferenceAction": null,
+  "legacyCriteria": {
+    "budgetMin": null,
+    "budgetMax": null,
+    "preferredBrands": [],
+    "avoidBrands": [],
+    "preferredBodyTypes": [],
+    "yearMin": null,
+    "yearMax": null,
+    "transmission": null,
+    "maxMileage": null
+  }
+}
+```

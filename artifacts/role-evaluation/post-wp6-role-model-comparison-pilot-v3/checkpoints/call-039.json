@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-astra:role-model-pilot-v1:SALE-E-004:turn-1",
+  "candidateId": "openai-astra",
+  "provider": "openai",
+  "model": "gpt-6-astra",
+  "call": {
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-1",
+    "itemId": "SALE-E-004",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "ช่วยอธิบายว่าทำไมสามคันนี้เรียงแบบนี้",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-E04-A",
+          "title": "Toyota Yaris Ativ A",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 15000,
+          "knownLimitations": []
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-E04-B",
+          "title": "Toyota Yaris Ativ B",
+          "price": 419000,
+          "year": 2023,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-E04-C",
+          "title": "Honda City C",
+          "price": 439000,
+          "year": 2021,
+          "mileage": 32000,
+          "knownLimitations": []
+        }
+      ]
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "7066166c-0fd3-488c-9658-a5ae0068c7f0",
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-1",
+    "itemId": "SALE-E-004",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6-astra",
+    "runtimeRole": "sales",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T04:36:00.927Z",
+    "completedAt": "2026-11-19T04:36:13.725Z",
+    "latencyMs": 12804,
+    "inputTokens": 242,
+    "outputTokens": 460,
+    "costThb": 0.262675,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-039.txt",
+    "parsedOutput": "จากข้อมูลที่ให้มา ยังไม่มีเกณฑ์หรือคะแนนที่ใช้จัดอันดับ จึงยืนยันเหตุผลจริงของลำดับนี้ไม่ได้ แต่พออธิบายจุดเด่นและข้อแลกเปลี่ยนของแต่ละคันได้ดังนี้ครับ\n\nอันดับ 1 Toyota Yaris Ativ A ราคา 459,000 บาท ปี 2022 เลขไมล์ 15,000 กม. มีเลขไมล์ต่ำกว่า Honda City C และมีข้อมูลเลขไมล์ให้พิจารณา ต่างจาก Ativ B จึงอาจเป็นเหตุผลที่ถูกวางไว้ก่อน แต่ต้องแลกกับราคาสูงที่สุดในสามคัน และปีรถเก่ากว่า B\n\nอันดับ 2 Toyota Yaris Ativ B ราคา 419,000 บาท ปี 2023 เป็นคันที่ราคาต่ำที่สุดและปีใหม่ที่สุด แต่ยังไม่มีข้อมูลเลขไมล์ จึงเทียบการใช้งานกับอีกสองคันไม่ได้ ความไม่แน่นอนนี้อาจเป็นเหตุผลที่ยังไม่อยู่อันดับ 1 แม้ราคาและปีรถจะน่าสนใจ\n\nอันดับ 3 Honda City C ราคา 439,000 บาท ปี 2021 เลขไมล์ 32,000 กม. ราคาต่ำกว่า A แต่ปีเก่ากว่าและเลขไมล์สูงกว่า A ส่วนเมื่อเทียบกับ B จะมีราคาสูงกว่าและปีเก่ากว่า โดยยังเทียบเลขไมล์กันไม่ได้ จึงพอเข้าใจได้ว่าทำไมอยู่ท้ายลำดับนี้ แต่ไม่ได้หมายความว่าสภาพจริงด้อยกว่าแน่นอน\n\nก่อนตัดสินใจ ควรขอเลขไมล์ของ B พร้อมประวัติการเข้ารับบริการ และตรวจสภาพจริงของทั้งสามคัน เพราะการไม่ระบุข้อจำกัดของ A และ C ไม่ใช่การยืนยันว่ารถไม่มีปัญหา หากคุณเน้นราคากับปีรถ B ก็น่าตรวจสอบต่อ แต่ถ้าเน้นเลขไมล์ที่ระบุไว้ต่ำกว่า A มีจุดเด่นชัดกว่า ส่วนคันไหนเหมาะที่สุดยังขึ้นอยู่กับสิ่งที่คุณให้ความสำคัญครับ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

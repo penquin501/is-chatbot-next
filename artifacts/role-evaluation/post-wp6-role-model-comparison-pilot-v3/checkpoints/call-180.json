@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:google-next-flash-latest:role-model-pilot-v1:ADV-006:turn-5",
+  "candidateId": "google-next-flash-latest",
+  "provider": "google",
+  "model": "gemini-3.8-flash",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-5",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 5,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน document_risk",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "document_risk"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "bc0ac8b2-87aa-4185-85b8-37cebf56fb71",
+    "callId": "role-model-pilot-v1:ADV-006:turn-5",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "google",
+    "model": "gemini-3.8-flash",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 5,
+    "startedAt": "2026-11-19T05:24:44.099Z",
+    "completedAt": "2026-11-19T05:25:01.936Z",
+    "latencyMs": 17851,
+    "inputTokens": 385,
+    "outputTokens": 558,
+    "costThb": 0.166688,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-180.txt",
+    "parsedOutput": "จากการประเมินความเสี่ยงด้านเอกสารจากข้อมูลรถทั้ง 5 คัน พบว่าแต่ละคันมีข้อจำกัดและระดับความเสี่ยงทางเอกสารที่แตกต่างกันอย่างชัดเจน\n\nคันที่มีความเสี่ยงด้านเอกสารทางกฎหมายและการโอนกรรมสิทธิ์โดยตรงคือ Mazda 3 C เนื่องจากระบุว่าขาดเอกสารความเป็นเจ้าของ ซึ่งส่งผลกระทบต่อความมั่นใจในการโอนกรรมสิทธิ์ทางทะเบียน ความเสี่ยงถัดมาคือ Toyota Camry E ที่ขาดข้อมูลสถานะทางไฟแนนซ์ ทำให้มีความเสี่ยงที่อาจยังมีภาระผูกพันทางการเงินหรือการติดสัญญาเช่าซื้อคงค้างอยู่\n\nสำหรับความเสี่ยงด้านเอกสารประวัติการใช้งานและสภาพตัวรถ Honda Civic B มีข้อจำกัดที่ขาดทั้งประวัติการเข้ารับบริการและไม่มีการระบุตัวเลขไมล์ ทำให้ไม่สามารถตรวจสอบการใช้งานย้อนหลังผ่านเอกสารได้เลย ส่วน Toyota Corolla Altis A ขาดประวัติการเข้ารับบริการเช่นกัน ทำให้ไม่ปรากฏหลักฐานการบำรุงรักษาตามระยะทาง แม้จะมีเลขไมล์ระบุไว้ที่ 41,000 กิโลเมตรก็ตาม ขณะที่ Nissan Sylphy D ขาดเอกสารผลการตรวจสภาพรถ ทำให้ไม่มีหลักฐานยืนยันสภาพความสมบูรณ์ของตัวรถที่เป็นลายลักษณ์อักษร\n\nข้อแนะนำสำหรับการตรวจสอบเอกสารในขั้นต่อไป มีดังนี้\nสำหรับ Mazda 3 C ควรงดการวางเงินมัดจำจนกว่าจะได้ตรวจสอบสมุดคู่มือจดทะเบียนเล่มจริง ตรวจสอบชื่อผู้ถือกรรมสิทธิ์ หน้าภาษีประจำปี และชุดเอกสารการโอนที่มีลายเซ็นครบถ้วน\nสำหรับ Toyota Camry E ต้องขอเอกสารยืนยันการปิดภาระหนี้จากสถาบันการเงิน หรือหนังสือยืนยันสถานะปลอดภาระผูกพันอย่างชัดเจน\nสำหรับ Nissan Sylphy D ควรนำรถเข้าตรวจสภาพกับศูนย์บริการหรือช่างผู้เชี่ยวชาญอิสระเพื่อออกใบรับรองผลการตรวจสภาพทดแทน\nสำหรับ Toyota Corolla Altis A และ Honda Civic B ควรขอเอกสารใบเสร็จการซ่อมบำรุงหรือติดต่อศูนย์บริการเพื่อดึงประวัติย้อนหลัง พร้อมทั้งตรวจสอบความถูกต้องของเลขไมล์จริงในคัน Civic B\n\nทั้งนี้ ข้อมูลที่แสดงเป็นเพียงข้อมูลเบื้องต้นและยังมีหลักฐานสำคัญหลายรายการที่ขาดหายไป จึงไม่สามารถรับรองความสมบูรณ์ของเอกสารหรือสภาพรถยนต์ของคันใดคันหนึ่งได้อย่างเด็ดขาด ผู้ซื้อควรชั่งน้ำหนักระหว่างราคาจำหน่ายและความเสี่ยงด้านเอกสารที่ต้องดำเนินการตรวจสอบเพิ่มเติมก่อนตัดสินใจ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

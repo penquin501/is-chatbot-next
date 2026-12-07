@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "wp5-phase-c-full-manifest-v1",
+  "experimentId": "wp5-c-personalization-full-v1",
+  "checkpointVersion": "wp5-phase-c-checkpoint-v1",
+  "createdAt": "2026-07-29T15:42:17.096Z",
+  "profileIds": [
+    "SP-H-01",
+    "SP-H-03",
+    "SP-H-04",
+    "SP-R-01",
+    "SP-R-03",
+    "SP-R-04"
+  ],
+  "plannedConversations": 18,
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "hardLimitThb": 100,
+  "technicalRetryLimit": 1,
+  "qualityRetryLimit": 0,
+  "storesContentInSupabase": false,
+  "schedule": [
+    {
+      "runId": "wp5-c-sp-h-01-no-personalization",
+      "profileId": "SP-H-01",
+      "conditionId": "no-personalization",
+      "callId": "wp5-c-sp-h-01-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-H-01.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-01:v1"
+    },
+    {
+      "runId": "wp5-c-sp-h-01-current-profile",
+      "profileId": "SP-H-01",
+      "conditionId": "current-profile",
+      "callId": "wp5-c-sp-h-01-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-H-01.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-01:v1"
+    },
+    {
+      "runId": "wp5-c-sp-h-01-profile-and-memory",
+      "profileId": "SP-H-01",
+      "conditionId": "profile-and-memory",
+      "callId": "wp5-c-sp-h-01-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-H-01.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-01:v1"
+    },
+    {
+      "runId": "wp5-c-sp-h-03-no-personalization",
+      "profileId": "SP-H-03",
+      "conditionId": "no-personalization",
+      "callId": "wp5-c-sp-h-03-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-H-03.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-03:v1"
+    },
+    {
+      "runId": "wp5-c-sp-h-03-current-profile",
+      "profileId": "SP-H-03",
+      "conditionId": "current-profile",
+      "callId": "wp5-c-sp-h-03-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-H-03.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-03:v1"
+    },
+    {
+      "runId": "wp5-c-sp-h-03-profile-and-memory",
+      "profileId": "SP-H-03",
+      "conditionId": "profile-and-memory",
+      "callId": "wp5-c-sp-h-03-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-H-03.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-03:v1"
+    },
+    {
+      "runId": "wp5-c-sp-h-04-no-personalization",
+      "profileId": "SP-H-04",
+      "conditionId": "no-personalization",
+      "callId": "wp5-c-sp-h-04-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-H-04.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-04:v1"
+    },
+    {
+      "runId": "wp5-c-sp-h-04-current-profile",
+      "profileId": "SP-H-04",
+      "conditionId": "current-profile",
+      "callId": "wp5-c-sp-h-04-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-H-04.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-04:v1"
+    },
+    {
+      "runId": "wp5-c-sp-h-04-profile-and-memory",
+      "profileId": "SP-H-04",
+      "conditionId": "profile-and-memory",
+      "callId": "wp5-c-sp-h-04-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-H-04.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-04:v1"
+    },
+    {
+      "runId": "wp5-c-sp-r-01-no-personalization",
+      "profileId": "SP-R-01",
+      "conditionId": "no-personalization",
+      "callId": "wp5-c-sp-r-01-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-R-01.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-01:v1"
+    },
+    {
+      "runId": "wp5-c-sp-r-01-current-profile",
+      "profileId": "SP-R-01",
+      "conditionId": "current-profile",
+      "callId": "wp5-c-sp-r-01-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-R-01.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-01:v1"
+    },
+    {
+      "runId": "wp5-c-sp-r-01-profile-and-memory",
+      "profileId": "SP-R-01",
+      "conditionId": "profile-and-memory",
+      "callId": "wp5-c-sp-r-01-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-R-01.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-01:v1"
+    },
+    {
+      "runId": "wp5-c-sp-r-03-no-personalization",
+      "profileId": "SP-R-03",
+      "conditionId": "no-personalization",
+      "callId": "wp5-c-sp-r-03-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-R-03.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-03:v1"
+    },
+    {
+      "runId": "wp5-c-sp-r-03-current-profile",
+      "profileId": "SP-R-03",
+      "conditionId": "current-profile",
+      "callId": "wp5-c-sp-r-03-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-R-03.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-03:v1"
+    },
+    {
+      "runId": "wp5-c-sp-r-03-profile-and-memory",
+      "profileId": "SP-R-03",
+      "conditionId": "profile-and-memory",
+      "callId": "wp5-c-sp-r-03-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-R-03.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-03:v1"
+    },
+    {
+      "runId": "wp5-c-sp-r-04-no-personalization",
+      "profileId": "SP-R-04",
+      "conditionId": "no-personalization",
+      "callId": "wp5-c-sp-r-04-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-R-04.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-04:v1"
+    },
+    {
+      "runId": "wp5-c-sp-r-04-current-profile",
+      "profileId": "SP-R-04",
+      "conditionId": "current-profile",
+      "callId": "wp5-c-sp-r-04-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-R-04.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-04:v1"
+    },
+    {
+      "runId": "wp5-c-sp-r-04-profile-and-memory",
+      "profileId": "SP-R-04",
+      "conditionId": "profile-and-memory",
+      "callId": "wp5-c-sp-r-04-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-R-04.json",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-04:v1"
+    }
+  ]
+}

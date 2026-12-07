@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-sol:role-model-pilot-v1:REQ-003:turn-2",
+  "candidateId": "openai-sol",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "call": {
+    "callId": "role-model-pilot-v1:REQ-003:turn-2",
+    "itemId": "REQ-003",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "turnIndex": 2,
+    "modelInput": {
+      "userMessage": "หมายถึงเลขไมล์ไม่เกิน 40,000 กม.",
+      "previousAssistantMessage": "40,000 หมายถึงงบประมาณหรือเลขไมล์ที่ต้องการ",
+      "currentState": {
+        "budgetMax": 600000,
+        "yearMin": 2018,
+        "maxMileage": null,
+        "preferredBrands": [
+          "toyota"
+        ]
+      }
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "outputMode": "strict_json",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "provider_failure",
+      "errorCode": "unsupported_value",
+      "errorStatus": 400
+    },
+    {
+      "attempt": 2,
+      "status": "provider_failure",
+      "errorCode": "unsupported_value",
+      "errorStatus": 400
+    }
+  ],
+  "result": {
+    "runId": "bf191d71-0b0e-4f84-94a2-8fc4e1c0b009",
+    "callId": "role-model-pilot-v1:REQ-003:turn-2",
+    "itemId": "REQ-003",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "runtimeRole": "profile",
+    "repeatIndex": 0,
+    "turnIndex": 2,
+    "startedAt": "2026-11-18T14:32:31.761Z",
+    "completedAt": "2026-11-18T14:32:32.486Z",
+    "latencyMs": 343,
+    "inputTokens": null,
+    "outputTokens": null,
+    "costThb": null,
+    "technicalStatus": "transport_failure",
+    "rawOutputRef": null,
+    "parsedOutput": null,
+    "deterministicChecks": [],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "technical_failure",
+    "decisionReasons": [
+      "transport_failure: unsupported_value"
+    ]
+  }
+}

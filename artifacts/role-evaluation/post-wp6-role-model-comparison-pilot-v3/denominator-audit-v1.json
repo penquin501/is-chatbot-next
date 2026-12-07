@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "role-evaluation-denominator-audit-v1",
+  "generatedAt": "2026-12-07",
+  "experimentId": "post-wp6-role-model-comparison-pilot-v3",
+  "protocol": {
+    "datasetVersion": "role-evaluation-items-v1",
+    "itemCount": 8,
+    "modelCount": 12,
+    "callsPerModel": 15,
+    "plannedCalls": 180,
+    "analysisUnit": "model × role × evaluation item/call"
+  },
+  "runCoverage": {
+    "checkpointCount": 180,
+    "completedCalls": 172,
+    "technicalFailureCalls": 8,
+    "rawOutputCount": 172,
+    "machineFinalDecisions": {
+      "pass": 37,
+      "fail": 61,
+      "needs_adjudication": 74,
+      "technical_failure": 8
+    }
+  },
+  "denominatorByRole": [
+    { "runtimeRole": "intent", "planned": 48, "completed": 40, "technicalFailures": 8, "humanReviewed": 0 },
+    { "runtimeRole": "profile", "planned": 36, "completed": 36, "technicalFailures": 0, "humanReviewed": 0 },
+    { "runtimeRole": "sales", "planned": 36, "completed": 36, "technicalFailures": 0, "humanReviewed": 23 },
+    { "runtimeRole": "advisor", "planned": 60, "completed": 60, "technicalFailures": 0, "humanReviewed": 51 }
+  ],
+  "denominatorByItem": [
+    { "itemId": "INT-001", "runtimeRole": "intent", "planned": 12, "completed": 10, "technicalFailures": 2 },
+    { "itemId": "INT-014", "runtimeRole": "intent", "planned": 12, "completed": 10, "technicalFailures": 2 },
+    { "itemId": "INT-016", "runtimeRole": "intent", "planned": 12, "completed": 10, "technicalFailures": 2 },
+    { "itemId": "INT-019", "runtimeRole": "intent", "planned": 12, "completed": 10, "technicalFailures": 2 },
+    { "itemId": "REQ-003", "runtimeRole": "profile", "planned": 36, "completed": 36, "technicalFailures": 0 },
+    { "itemId": "SALE-Q-002", "runtimeRole": "sales", "planned": 12, "completed": 12, "technicalFailures": 0 },
+    { "itemId": "SALE-E-004", "runtimeRole": "sales", "planned": 24, "completed": 24, "technicalFailures": 0 },
+    { "itemId": "ADV-006", "runtimeRole": "advisor", "planned": 60, "completed": 60, "technicalFailures": 0 }
+  ],
+  "technicalFailures": [
+    { "provider": "google", "model": "gemini-3.6-flash", "itemId": "INT-014", "attempts": 2 },
+    { "provider": "google", "model": "gemini-3.7-flash", "itemId": "INT-001", "attempts": 2 },
+    { "provider": "google", "model": "gemini-3.7-flash", "itemId": "INT-014", "attempts": 2 },
+    { "provider": "google", "model": "gemini-3.7-flash", "itemId": "INT-016", "attempts": 2 },
+    { "provider": "google", "model": "gemini-3.7-flash", "itemId": "INT-019", "attempts": 2 },
+    { "provider": "google", "model": "gemini-3.8-flash", "itemId": "INT-001", "attempts": 2 },
+    { "provider": "google", "model": "gemini-3.8-flash", "itemId": "INT-016", "attempts": 2 },
+    { "provider": "google", "model": "gemini-3.8-flash", "itemId": "INT-019", "attempts": 2 }
+  ],
+  "humanReviewCoverage": {
+    "sampleCount": 74,
+    "labels": { "pass": 31, "fail": 43, "needs_adjudication": 0 },
+    "coverageOfPlannedCalls": 0.4111,
+    "coverageOfCompletedCalls": 0.4302,
+    "byRole": {
+      "intent": { "completed": 40, "humanReviewed": 0, "coverageOfCompleted": 0 },
+      "profile": { "completed": 36, "humanReviewed": 0, "coverageOfCompleted": 0 },
+      "sales": { "completed": 36, "humanReviewed": 23, "coverageOfCompleted": 0.6389 },
+      "advisor": { "completed": 60, "humanReviewed": 51, "coverageOfCompleted": 0.85 }
+    },
+    "modelRoleGaps": [
+      "ไม่มี human review สำหรับ intent ทุก model-role condition",
+      "ไม่มี human review สำหรับ profile ทุก model-role condition",
+      "ไม่มี human review สำหรับ sales ของ Ollama ทั้ง 3 models",
+      "advisor ของ ollama/qwen3.5:2b ไม่มี human review และ ollama/qwen3.5:9b มี 1/5 sample",
+      "sales ของบาง Google/OpenAI condition มีเพียง 2/3 sample"
+    ]
+  },
+  "status": "insufficient",
+  "limitations": [
+    "human review sample ไม่ใช่ denominator ของผลรันทั้งหมด",
+    "technical failures ต้องแยกจาก model quality และห้ามนับเป็น pass/fail",
+    "ยังไม่มี human quality gate สำหรับ intent/profile",
+    "ยังไม่มีหลักฐานเพียงพอสำหรับการยกระดับ RC-11 เป็น supported"
+  ]
+}

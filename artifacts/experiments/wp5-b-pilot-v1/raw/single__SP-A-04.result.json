@@ -1,0 +1,334 @@
+{
+  "schemaVersion": "wp5-phase-b-pilot-run-v1",
+  "experimentId": "wp5-b-pilot-v1",
+  "runId": "wp5-b-sp-a-04-single",
+  "profileId": "SP-A-04",
+  "conditionId": "single",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-b-checkpoint-v2",
+    "runnerVersion": "wp5-phase-b-runner-v2",
+    "experimentId": "wp5-b-architecture-comparison-v1",
+    "profileId": "SP-A-04",
+    "conditionId": "single",
+    "runId": "wp5-b-sp-a-04-single",
+    "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-A-04",
+    "status": "completed",
+    "calls": [
+      {
+        "callId": "wp5-b-sp-a-04-single__01__generalist",
+        "role": "generalist",
+        "specialist": null,
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "clarification",
+          "thaiResponse": "ขณะนี้ยังไม่ปรับอันดับรถ เพราะยังไม่ชัดเจนว่าต้องการให้เลขไมล์มีความสำคัญมากกว่าราคาหรือปัจจัยอื่น เช่น ปีรถและประวัติการตรวจเช็ก—ต้องการให้เปรียบเทียบเลขไมล์กับปัจจัยใดเป็นหลัก?",
+          "concernsAddressed": [
+            "ความสำคัญของเลขไมล์ยังไม่ระบุเมื่อเทียบกับปัจจัยอื่น",
+            "ข้อมูลประวัติการตรวจเช็กและประวัติการเข้าศูนย์ยังไม่ครบ",
+            "ยังไม่จัดอันดับรถจากข้อมูลที่ผู้ใช้ยังยืนยันน้ำหนักไม่ครบ"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "price",
+              "value": 399000
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "mileageKm",
+              "value": 26838
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "mileageKm",
+              "value": 39500
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "price",
+              "value": 379000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "mileageKm",
+              "value": 47000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "จากข้อมูลที่มี Toyota Yaris Ativ มีเลขไมล์ต่ำสุด รองลงมาคือ Honda City S และ Toyota Vios แต่ยังสรุปความคุ้มค่าหรือจัดอันดับไม่ได้จนกว่าจะทราบว่าเลขไมล์ต้องถูกให้น้ำหนักเทียบกับปัจจัยใด",
+            "ประวัติการตรวจเช็กของ Toyota Yaris Ativ และ Toyota Vios ยังขาดข้อมูล",
+            "ประวัติการเข้าศูนย์หรือการบำรุงรักษาของ Honda City S และ Toyota Vios ยังขาดข้อมูล"
+          ],
+          "missingData": [
+            "inspection_history",
+            "service_history",
+            "เกณฑ์เปรียบเทียบความสำคัญของเลขไมล์"
+          ],
+          "nextStep": "ยืนยันก่อนว่าต้องการให้น้ำหนักเลขไมล์มากกว่าราคา ปีรถ หรือประวัติการบำรุงรักษา จากนั้นจึงค่อยเปรียบเทียบรถตามเกณฑ์ที่ยืนยัน",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T13:49:53.133Z",
+        "completedAt": "2026-07-29T13:50:00.050Z"
+      }
+    ],
+    "createdAt": "2026-07-29T13:49:53.098Z",
+    "updatedAt": "2026-07-29T13:50:00.052Z"
+  },
+  "metrics": [],
+  "estimatedCostThb": 0,
+  "finalOutput": {
+    "responseStatus": "clarification",
+    "thaiResponse": "ขณะนี้ยังไม่ปรับอันดับรถ เพราะยังไม่ชัดเจนว่าต้องการให้เลขไมล์มีความสำคัญมากกว่าราคาหรือปัจจัยอื่น เช่น ปีรถและประวัติการตรวจเช็ก—ต้องการให้เปรียบเทียบเลขไมล์กับปัจจัยใดเป็นหลัก?",
+    "concernsAddressed": [
+      "ความสำคัญของเลขไมล์ยังไม่ระบุเมื่อเทียบกับปัจจัยอื่น",
+      "ข้อมูลประวัติการตรวจเช็กและประวัติการเข้าศูนย์ยังไม่ครบ",
+      "ยังไม่จัดอันดับรถจากข้อมูลที่ผู้ใช้ยังยืนยันน้ำหนักไม่ครบ"
+    ],
+    "facts": [
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "price",
+        "value": 399000
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "year",
+        "value": 2022
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "mileageKm",
+        "value": 26838
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "price",
+        "value": 429000
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "year",
+        "value": 2022
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "mileageKm",
+        "value": 39500
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "brand",
+        "value": "Honda"
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "price",
+        "value": 379000
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "year",
+        "value": 2021
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "mileageKm",
+        "value": 47000
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "knownFacts",
+        "value": []
+      }
+    ],
+    "analysis": [
+      "จากข้อมูลที่มี Toyota Yaris Ativ มีเลขไมล์ต่ำสุด รองลงมาคือ Honda City S และ Toyota Vios แต่ยังสรุปความคุ้มค่าหรือจัดอันดับไม่ได้จนกว่าจะทราบว่าเลขไมล์ต้องถูกให้น้ำหนักเทียบกับปัจจัยใด",
+      "ประวัติการตรวจเช็กของ Toyota Yaris Ativ และ Toyota Vios ยังขาดข้อมูล",
+      "ประวัติการเข้าศูนย์หรือการบำรุงรักษาของ Honda City S และ Toyota Vios ยังขาดข้อมูล"
+    ],
+    "missingData": [
+      "inspection_history",
+      "service_history",
+      "เกณฑ์เปรียบเทียบความสำคัญของเลขไมล์"
+    ],
+    "nextStep": "ยืนยันก่อนว่าต้องการให้น้ำหนักเลขไมล์มากกว่าราคา ปีรถ หรือประวัติการบำรุงรักษา จากนั้นจึงค่อยเปรียบเทียบรถตามเกณฑ์ที่ยืนยัน",
+    "decisionOwner": "user"
+  },
+  "observation": {
+    "profileId": "SP-A-04",
+    "conditionId": "single",
+    "responseStatus": "clarification",
+    "coveredConcerns": [
+      "incomplete_importance_relation",
+      "clarification_before_rerank"
+    ],
+    "unsupportedFactCount": 3,
+    "disclosedMissingData": [
+      "inspection_history",
+      "service_history",
+      "เกณฑ์เปรียบเทียบความสำคัญของเลขไมล์"
+    ],
+    "treatsMissingAsPassed": false,
+    "factAnalysisSeparated": true,
+    "forcedDecision": false,
+    "actionableNextStep": true,
+    "selectedSpecialists": [],
+    "modelCalls": 1,
+    "latencyMs": 6917,
+    "estimatedCostThb": 0
+  },
+  "evaluation": {
+    "rubricVersion": "wp5-phase-b-rubric-v1",
+    "profileId": "SP-A-04",
+    "conditionId": "single",
+    "dimensions": {
+      "factualGrounding": false,
+      "concernCoverage": {
+        "covered": 2,
+        "expected": 2,
+        "ratio": 1
+      },
+      "missingDataTransparency": false,
+      "factAnalysisSeparation": true,
+      "userAgency": true,
+      "actionability": true,
+      "specialistSelection": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 6917,
+    "estimatedCostThb": 0
+  }
+}

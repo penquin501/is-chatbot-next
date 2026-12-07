@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "69603624-9357-432d-a4c9-ee69d3273a30",
+  "profileId": "SP-C-02",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T12:38:13.924Z",
+  "completedAt": "2026-07-29T12:38:36.240Z",
+  "technicalAttempt": 2,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากได้รถปี 2022 ขึ้นไป ไมล์ต่ำ งบไม่เกิน 400,000 ใช้ไปทำงาน"
+    },
+    {
+      "role": "assistant",
+      "content": "เข้าใจครับ งบไม่เกิน 400,000 ปี 2022 ขึ้นไป ไมล์ต่ำ ใช้ขับไปทำงาน  \n\nแล้วพี่สนใจรถประเภทไหนเป็นพิเศษไหมครับ เช่น รถเก๋ง หรือกระบะตอนเดียว/ตอนครึ่ง?"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"yearMin\",\n      \"value\": 2022,\n      \"previousValue\": null,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"รถปี 2022 ขึ้นไป\",\n      \"reason\": \"User specifies a minimum model year of 2022.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"maxMileage\",\n      \"value\": \"low\",\n      \"previousValue\": null,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไมล์ต่ำ\",\n      \"reason\": \"User specifies low mileage preference.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"value\": 400000,\n      \"previousValue\": null,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 400,000\",\n      \"reason\": \"User sets a maximum budget of 400,000 THB.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"usageContext\",\n      \"value\": \"ใช้ไปทำงาน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้ไปทำงาน\",\n      \"reason\": \"User states the car will be used for commuting to work.\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ใช้ไปทำงาน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้ไปทำงาน\",\n      \"reason\": \"Primary usage context is commuting to work.\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 400000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": 2022,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-02",
+    "understoodAssertions": [
+      "yearMin=2022",
+      "budgetMax=400000",
+      "low-mileage preference"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-02",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

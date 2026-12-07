@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "wp5-booking-intent-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-runner-v1",
+  "experimentId": "wp5-booking-intent-pilot-v1",
+  "runId": "wp5-booking-intent-sp-h-03-current-profile",
+  "callId": "wp5-booking-intent-sp-h-03-current-profile__01__booking-intent",
+  "profileId": "SP-H-03",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-booking-intent-exposure-sp-h-03-v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "dryRun": true,
+    "runId": "wp5-booking-intent-sp-h-03-current-profile",
+    "callId": "wp5-booking-intent-sp-h-03-current-profile__01__booking-intent",
+    "profileSignals": [
+      "brand=toyota",
+      "budgetMax=600000"
+    ],
+    "memorySignals": [],
+    "exposureId": "wp5-booking-intent-exposure-sp-h-03-v1",
+    "candidateIds": [
+      "sp-h-03-car-1",
+      "sp-h-03-car-2",
+      "sp-h-03-car-3"
+    ],
+    "attempt": 1
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T04:42:06.917Z",
+  "updatedAt": "2026-07-30T04:42:06.917Z"
+}

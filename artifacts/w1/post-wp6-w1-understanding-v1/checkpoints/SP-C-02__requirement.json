@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "69ef9d19-ea9c-4f4a-b936-34a3e9781d9f",
+  "profileId": "SP-C-02",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-16T13:07:01.384Z",
+  "completedAt": "2026-11-16T13:07:10.067Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากได้รถปี 2022 ขึ้นไป ไมล์ต่ำ งบไม่เกิน 400,000 ใช้ไปทำงาน"
+    },
+    {
+      "role": "assistant",
+      "content": "ได้ครับ ใช้ไปทำงานเน้นปีใหม่ ไมล์ต่ำ และงบไม่เกิน 400,000 แล้วชอบรถทรงไหนหรือมีแบรนด์ในใจไหมครับ เช่น ซีดาน, แฮทช์แบ็ก หรือ SUV เครดิตฟรี"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":{\"topic\":\"mileage\",\"evidenceText\":\"ไมล์ต่ำ\",\"reason\":\"ระบุว่าต้องการเลขไมล์ต่ำ แต่ไม่ได้กำหนดตัวเลขสูงสุด\"},\"changes\":[{\"operation\":\"update\",\"field\":\"yearMin\",\"previousValue\":null,\"value\":2022,\"source\":\"explicit\",\"evidenceText\":\"รถปี 2022 ขึ้นไป\",\"reason\":\"กำหนดปีรถขั้นต่ำเป็น 2022\"},{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":400000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 400,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 400,000 บาท\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ใช้ไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้ไปทำงาน\",\"reason\":\"ระบุการใช้งานสำหรับเดินทางไปทำงาน\"}],\"usageContext\":[{\"value\":\"ใช้ไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้ไปทำงาน\",\"reason\":\"ระบุการใช้งานสำหรับเดินทางไปทำงาน\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":400000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":2022,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-02",
+    "understoodAssertions": [
+      "yearMin=2022",
+      "budgetMax=400000"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-02",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 2,
+      "matched": 2,
+      "precision": 1,
+      "recall": 0.6667,
+      "f1": 0.8,
+      "missing": [
+        "low-mileage preference"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 3,
+      "ratio": 0.6667
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

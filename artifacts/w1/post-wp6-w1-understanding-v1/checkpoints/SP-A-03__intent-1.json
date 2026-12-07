@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-A-03",
+  "turnIndex": 1,
+  "input": "เอาแบบคันเดิมแต่ดีกว่านิดหน่อย",
+  "expected": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

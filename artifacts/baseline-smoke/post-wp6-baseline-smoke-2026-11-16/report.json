@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "post-wp6-baseline-smoke-v1",
+  "experimentId": "post-wp6-baseline-smoke-2026-11-16",
+  "generatedAt": "2026-11-16T12:16:57.273Z",
+  "runtime": "local-supabase",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "storesPromptOrResponse": false,
+  "responsePresent": true,
+  "metrics": [
+    {
+      "run_id": "7d229c70-e9be-49e5-ab7b-c22ad5a0951c",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "latency_ms": 2098,
+      "status": "success",
+      "input_tokens": "36",
+      "output_tokens": "7",
+      "total_tokens": "43",
+      "estimated_cost_usd": "0.00007800",
+      "estimated_cost_thb": "0.002730",
+      "pricing_version": "openai-gpt-5.6-luna-2026-07-29",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    }
+  ],
+  "costRecordCount": 1,
+  "passed": true
+}

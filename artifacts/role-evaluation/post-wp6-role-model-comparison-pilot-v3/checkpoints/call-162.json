@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:google-next-flash:role-model-pilot-v1:ADV-006:turn-2",
+  "candidateId": "google-next-flash",
+  "provider": "google",
+  "model": "gemini-3.7-flash",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-2",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 2,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน usage",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "usage"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "70e576cf-ff44-4861-9b34-26f5b4c2e1c9",
+    "callId": "role-model-pilot-v1:ADV-006:turn-2",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "google",
+    "model": "gemini-3.7-flash",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 2,
+    "startedAt": "2026-11-19T05:20:46.431Z",
+    "completedAt": "2026-11-19T05:21:06.669Z",
+    "latencyMs": 20803,
+    "inputTokens": 381,
+    "outputTokens": 712,
+    "costThb": 0.244282,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-162.txt",
+    "parsedOutput": "สำหรับการพิจารณาด้านการใช้งาน (Usage) ของรถยนต์ทั้ง 5 คันในรายการ มีรายละเอียดและข้อสังเกตเชิงเปรียบเทียบดังนี้\n\nToyota Corolla Altis รหัส P-A06-A ปี 2021 ระยะทาง 41,000 กิโลเมตร ราคา 499,000 บาท เหมาะสำหรับการใช้งานทั่วไปทั้งในเมืองและเดินทางไกลด้วยขนาดรถระดับซีเซกเมนต์ แต่เนื่องจากขาดประวัติการเข้าศูนย์บริการ ผู้ซื้อจึงต้องตรวจสอบประวัติการเปลี่ยนถ่ายของเหลวและชิ้นส่วนสิ้นเปลืองเพิ่มเติมเพื่อความมั่นใจในการใช้งานระยะยาว\n\nHonda Civic รหัส P-A06-B ปี 2020 ราคา 520,000 บาท เป็นรถที่ตอบโจทย์การใช้งานทั่วไปในชีวิตประจำวัน แต่มีข้อจำกัดสำคัญคือไม่ระบุเลขไมล์และไม่มีประวัติการเช็กระยะ ทำให้ไม่สามารถประเมินรอบการบำรุงรักษาและความสึกหรอที่แท้จริงจากการใช้งานที่ผ่านมาได้\n\nMazda 3 รหัส P-A06-C ปี 2019 ระยะทาง 58,000 กิโลเมตร ราคา 489,000 บาท ตัวรถรองรับการใช้งานขับขี่ทั่วไปได้อย่างคล่องตัว แต่มีข้อจำกัดเรื่องเอกสารแสดงความเป็นเจ้าของที่ยังขาดหาย ซึ่งส่งผลต่อความพร้อมทางกฎหมายในการนำรถมาใช้งานและการโอนกรรมสิทธิ์\n\nNissan Sylphy รหัส P-A06-D ปี 2022 ระยะทาง 35,000 กิโลเมตร ราคา 459,000 บาท มีระยะทางใช้งานน้อยที่สุดและปีค่อนข้างใหม่ เหมาะกับการใช้งานในครอบครัวหรือเดินทางประจำวัน ทว่ารถคันนี้ขาดผลการตรวจสภาพ จึงไม่สามารถยืนยันสภาพทางกายภาพและโครงสร้างก่อนนำไปใช้งานได้\n\nToyota Camry รหัส P-A06-E ปี 2018 ระยะทาง 72,000 กิโลเมตร ราคา 530,000 บาท เป็นรถขนาดดีเซกเมนต์ที่มีความกว้างขวาง เหมาะกับการเดินทางไกลหรือเน้นความสบายของผู้โดยสาร แต่มีระยะทางใช้งานและปีรถสูงกว่าตัวเลือกอื่น รวมถึงยังขาดข้อมูลสถานะทางไฟแนนซ์ที่ต้องตรวจสอบภาระหนี้ก่อนทำธุรกรรม\n\nข้อแนะนำและขั้นตอนถัดไปสำหรับการใช้งาน\n1. ขอตรวจสอบประวัติการซ่อมบำรุงและเลขไมล์จริงสำหรับคันที่ข้อมูลไม่ครบถ้วน เช่น P-A06-A และ P-A06-B\n2. ดำเนินการตรวจสอบความถูกต้องของสมุดคู่มือจดทะเบียนและเอกสารสิทธิ์ของ P-A06-C ให้ชัดเจน\n3. จัดให้มีการตรวจสภาพตัวถัง ช่วงล่าง และระบบขับเคลื่อนจริงสำหรับ P-A06-D ที่ยังไม่มีผลตรวจ\n4. ตรวจสอบสถานะภาระผูกพันทางการเงินของ P-A06-E ให้ครบถ้วนก่อนการตัดสินใจ\n\nทั้งนี้ ข้อมูลทั้งหมดขึ้นอยู่กับชุดเอกสารที่ได้รับในปัจจุบัน และไม่สามารถรับประกันสภาพรถหรือฟันธงคันที่เหมาะสมที่สุดได้เพียงฝ่ายเดียว ควรเลือกตามลักษณะการขับขี่และงบประมาณร่วมด้วย",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

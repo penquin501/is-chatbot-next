@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "d1a94fde-ff89-4280-b8c7-fe4b881bb304",
+  "profileId": "SP-H-04",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-07-29T12:55:00.657Z",
+  "completedAt": "2026-07-29T12:55:10.158Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ราคาและเลขไมล์สำคัญเท่ากัน ช่วยหาเลย"
+    },
+    {
+      "role": "user",
+      "content": "พอเห็นตัวเลือกแล้ว ราคาให้สำคัญกว่าเลขไมล์"
+    }
+  ],
+  "rawExtractionResponse": [
+    "{\"conversationAction\":\"search_now\",\"changes\":[{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"equal\"},\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุให้ราคาและเลขไมล์มีความสำคัญเท่ากัน\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"equal\"},\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุให้ราคาและเลขไมล์มีความสำคัญเท่ากัน\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุว่าราคาสำคัญเท่ากับเลขไมล์\"},{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์สำคัญเท่ากับราคา\"}],\"importanceResolution\":\"equal\",\"importanceRelation\":{\"type\":\"equal\",\"emphasizedFactors\":[\"ราคา\",\"เลขไมล์\"],\"deemphasizedFactors\":[],\"complete\":true,\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุว่าปัจจัยทั้งสองมีความสำคัญเท่ากัน\"},\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+    "{\"conversationAction\":\"provide_info\",\"changes\":[{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ราคา\",\"rawWeight\":1.0,\"importance\":\"primary\"},\"source\":\"explicit\",\"evidenceText\":\"ราคาให้สำคัญกว่าเลขไมล์\",\"reason\":\"ผู้ใช้ให้ราคามีความสำคัญมากกว่าเลขไมล์\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"เลขไมล์\",\"rawWeight\":0.5,\"importance\":\"secondary\"},\"source\":\"explicit\",\"evidenceText\":\"ราคาให้สำคัญกว่าเลขไมล์\",\"reason\":\"ผู้ใช้จัดให้เลขไมล์มีความสำคัญรองจากราคา\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ราคา\",\"rawWeight\":1.0,\"importance\":\"primary\",\"source\":\"explicit\",\"evidenceText\":\"ราคาให้สำคัญกว่าเลขไมล์\",\"reason\":\"ผู้ใช้ให้ราคามีความสำคัญมากกว่าเลขไมล์\"},{\"factor\":\"เลขไมล์\",\"rawWeight\":0.5,\"importance\":\"secondary\",\"source\":\"explicit\",\"evidenceText\":\"ราคาให้สำคัญกว่าเลขไมล์\",\"reason\":\"ผู้ใช้จัดให้เลขไมล์มีความสำคัญรองจากราคา\"}],\"importanceResolution\":\"ranked\",\"importanceRelation\":{\"type\":\"relative\",\"emphasizedFactors\":[\"ราคา\"],\"deemphasizedFactors\":[\"เลขไมล์\"],\"complete\":true,\"evidenceText\":\"ราคาให้สำคัญกว่าเลขไมล์\",\"reason\":\"ผู้ใช้เปรียบเทียบความสำคัญของราคาและเลขไมล์อย่างชัดเจน\"},\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}"
+  ],
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-H-04",
+    "understoodAssertions": [
+      "price importance greater than mileage",
+      "rerank same snapshot"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-H-04",
+    "fieldUnderstanding": {
+      "expected": 2,
+      "understood": 2,
+      "matched": 2,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 2,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

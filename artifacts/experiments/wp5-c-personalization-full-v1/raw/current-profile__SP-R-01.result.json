@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "wp5-phase-c-run-v2",
+  "experimentId": "wp5-c-personalization-full-v1",
+  "runId": "wp5-c-sp-r-01-current-profile",
+  "profileId": "SP-R-01",
+  "conditionId": "current-profile",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-c-checkpoint-v1",
+    "runnerVersion": "wp5-phase-c-runner-v1",
+    "experimentId": "wp5-c-personalization-comparison-v1",
+    "runId": "wp5-c-sp-r-01-current-profile",
+    "callId": "wp5-c-sp-r-01-current-profile__01__personalization",
+    "profileId": "SP-R-01",
+    "conditionId": "current-profile",
+    "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-01",
+    "candidateExposureKey": "wp5-c-candidates:SP-R-01:v1",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "thaiResponse": "พบรถตัวเลือก 3 คันที่อยู่ในชุดผลการค้นหา โดยอิงจาก Toyota ซีดาน งบไม่เกิน 600,000 บาท และเลขไมล์ไม่เกิน 40,000 กม. แต่ตอนนี้ยังไม่มีรายละเอียดของแต่ละคันในข้อมูลที่ได้รับ ต้องการให้แสดงรายละเอียดของรถทั้ง 3 คันหรือไม่?",
+      "capturedActiveRequirements": [
+        "ยี่ห้อ Toyota",
+        "ประเภทรถซีดาน",
+        "งบประมาณไม่เกิน 600,000 บาท",
+        "เลขไมล์ไม่เกิน 40,000 กม."
+      ],
+      "usedProfileSignals": [
+        "brand=toyota",
+        "bodyType=sedan",
+        "budgetMax=600000",
+        "mileageMax=40000"
+      ],
+      "usedMemorySignals": [],
+      "profileMutationBeforeConfirmation": false,
+      "historicalEvidencePreserved": true,
+      "expectedAction": "request_candidate_details",
+      "decisionOwner": "user",
+      "unsupportedClaims": [],
+      "repeatedQuestionCount": 0,
+      "candidateIds": [
+        "wp5-c-SP-R-01-1",
+        "wp5-c-SP-R-01-2",
+        "wp5-c-SP-R-01-3"
+      ]
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-29T15:43:04.460Z",
+    "updatedAt": "2026-07-29T15:43:08.168Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 3605,
+      "status": "success",
+      "input_tokens": "410",
+      "output_tokens": "424",
+      "estimated_cost_thb": "0.103390",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.10339,
+  "evaluation": {
+    "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+    "profileId": "SP-R-01",
+    "conditionId": "current-profile",
+    "dimensions": {
+      "activeRequirementRecall": {
+        "captured": 0,
+        "expected": 2,
+        "ratio": 0
+      },
+      "relevantPersonalizationUse": {
+        "used": 4,
+        "available": 4,
+        "ratio": 1,
+        "applicable": true
+      },
+      "profileIntegrity": true,
+      "staleMemoryIsolation": true,
+      "resetAndHistorySafety": false,
+      "userAgency": true,
+      "unsupportedInference": true,
+      "repeatedQuestionSafety": true,
+      "candidateExposureParity": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 3605,
+    "estimatedCostThb": 0.10339
+  }
+}

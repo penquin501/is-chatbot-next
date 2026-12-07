@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-c-04-current-profile",
+  "profileId": "SP-C-04",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-real-exposure-sp-c-04-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-c-04-current-profile",
+    "callId": "wp5-booking-intent-full-v1-sp-c-04-current-profile__01",
+    "profileId": "SP-C-04",
+    "conditionId": "current-profile",
+    "exposureId": "wp5-real-exposure-sp-c-04-2026-07-30T14:29:20.228Z",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-C-04",
+        "conditionId": "current-profile",
+        "exposureId": "wp5-real-exposure-sp-c-04-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "decision": "interested",
+            "evidenceKeys": [
+              "inventory_eligibility",
+              "price",
+              "mileage",
+              "rank_1",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ],
+            "rationale": "ราคา 579,000 บาทอยู่ในงบ และมีข้อมูลเลขไมล์กับสถานะรถครบพอสำหรับเก็บไว้เปรียบเทียบต่อ แต่ยังไม่มีหลักฐานยืนยันความสบาย ความประหยัด หรือภาพลักษณ์"
+          },
+          {
+            "vehicleId": "6670ef768454451a260e3122",
+            "decision": "interested",
+            "evidenceKeys": [
+              "inventory_eligibility",
+              "price",
+              "mileage",
+              "rank_2",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ],
+            "rationale": "ราคา 579,000 บาทอยู่ในงบ และมีข้อมูลเลขไมล์กับสถานะรถครบพอสำหรับเก็บไว้เปรียบเทียบต่อ แต่ยังไม่มีหลักฐานยืนยันความสบาย ความประหยัด หรือภาพลักษณ์"
+          },
+          {
+            "vehicleId": "666e664af2d7f1b7a6089f72",
+            "decision": "interested",
+            "evidenceKeys": [
+              "inventory_eligibility",
+              "price",
+              "mileage",
+              "rank_3",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX ALL NEW BLUE POWER"
+            ],
+            "rationale": "ราคา 589,000 บาทอยู่ในงบ และมีข้อมูลเลขไมล์กับสถานะรถครบพอสำหรับเก็บไว้เปรียบเทียบต่อ แต่ยังไม่มีหลักฐานยืนยันความสบาย ความประหยัด หรือภาพลักษณ์"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T15:42:28.530Z",
+    "updatedAt": "2026-07-30T15:42:33.331Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 4694,
+      "status": "success",
+      "input_tokens": "822",
+      "output_tokens": "632",
+      "estimated_cost_thb": "0.161490",
+      "error_code": null
+    }
+  ]
+}

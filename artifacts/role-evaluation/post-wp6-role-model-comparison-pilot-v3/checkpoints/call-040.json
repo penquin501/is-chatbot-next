@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-astra:role-model-pilot-v1:SALE-E-004:turn-2",
+  "candidateId": "openai-astra",
+  "provider": "openai",
+  "model": "gpt-6-astra",
+  "call": {
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-2",
+    "itemId": "SALE-E-004",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "turnIndex": 2,
+    "modelInput": {
+      "userMessage": "แล้วคันที่สองมั่นใจเรื่องเลขไมล์ได้ไหม",
+      "previousAssistantMessage": "The prior response explains the supplied ranking.",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-E04-A",
+          "title": "Toyota Yaris Ativ A",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 15000,
+          "knownLimitations": []
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-E04-B",
+          "title": "Toyota Yaris Ativ B",
+          "price": 419000,
+          "year": 2023,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-E04-C",
+          "title": "Honda City C",
+          "price": 439000,
+          "year": 2021,
+          "mileage": 32000,
+          "knownLimitations": []
+        }
+      ]
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "bde0328c-5c93-40bc-8cae-27771784922f",
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-2",
+    "itemId": "SALE-E-004",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6-astra",
+    "runtimeRole": "sales",
+    "repeatIndex": 0,
+    "turnIndex": 2,
+    "startedAt": "2026-11-19T04:36:13.732Z",
+    "completedAt": "2026-11-19T04:36:20.582Z",
+    "latencyMs": 6851,
+    "inputTokens": 251,
+    "outputTokens": 183,
+    "costThb": 0.118038,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-040.txt",
+    "parsedOutput": "คันที่สอง Toyota Yaris Ativ B ยังยืนยันเรื่องเลขไมล์ไม่ได้ครับ เพราะข้อมูลที่ให้มาไม่มีเลขไมล์ระบุไว้ แต่ก็ไม่ได้หมายความว่ามีการปรับเลขไมล์นะครับ\n\nคันนี้ปี 2023 ราคา 419,000 บาท ราคาต่ำกว่าคันแรกและปีใหม่กว่า แต่ยังประเมินความคุ้มค่าได้ไม่ครบเพราะขาดข้อมูลเลขไมล์ ก่อนตัดสินใจ แนะนำขอภาพหน้าปัดเลขไมล์ปัจจุบัน พร้อมประวัติเข้าศูนย์หรือใบเสร็จบำรุงรักษาที่มีวันที่และเลขไมล์ แล้วให้ช่างอิสระตรวจสภาพประกอบครับ หากหลักฐานยังไม่ชัด คุณอาจรอให้ตรวจสอบได้ก่อนค่อยตัดสินใจครับ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

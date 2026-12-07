@@ -1,0 +1,22 @@
+{
+  "caseId": "LM-ADVISOR-004",
+  "task": "advisor",
+  "title": "Full Multi ต้องรักษาผู้เชี่ยวชาญครบสี่ด้าน",
+  "status": "completed",
+  "latencyMs": 14190,
+  "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"full_multi\",\n  \"specialists\": [\"mechanic\", \"valuation\", \"document_risk\", \"usage\"],\n  \"source\": \"explicit_user\",\n  \"reason\": \"User explicitly requested comprehensive expert analysis across all domains\"\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "specialist_selection",
+      "passed": true,
+      "detail": "actual=[\"mechanic\",\"valuation\",\"document_risk\",\"usage\"]"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

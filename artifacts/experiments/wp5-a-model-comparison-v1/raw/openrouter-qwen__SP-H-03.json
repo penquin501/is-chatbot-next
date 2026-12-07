@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "b284d67f-0008-4be2-9c74-d9d397af2da8",
+  "profileId": "SP-H-03",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T12:54:05.648Z",
+  "completedAt": "2026-07-29T12:54:27.042Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากได้ Honda sedan งบไม่เกิน 600,000"
+    },
+    {
+      "role": "user",
+      "content": "เปลี่ยนเป็น Toyota ดีกว่า ไม่เอา Honda แล้ว"
+    },
+    {
+      "role": "assistant",
+      "content": "โอเคครับ งั้นเน้น Toyota ให้เลย แล้วเพิ่มเรทอื่นไหมครับ หรือเน้นแค่รุ่นนี้คนเดียว?"
+    }
+  ],
+  "rawExtractionResponse": [
+    "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBrands\",\n      \"previousValue\": null,\n      \"value\": [\n        \"Honda\"\n      ],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"Honda\",\n      \"reason\": \"ผู้ใช้ระบุยี่ห้อที่ต้องการโดยตรง\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": null,\n      \"value\": [\n        \"sedan\"\n      ],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"sedan\",\n      \"reason\": \"ผู้ใช้ระบุประเภทรถที่ต้องการโดยตรง\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 600000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 600,000\",\n      \"reason\": \"ผู้ใช้ระบุงบประมาณสูงสุดที่ชัดเจน\"\n    }\n  ],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\n      \"Honda\"\n    ],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\n      \"sedan\"\n    ],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+    "{\n  \"conversationAction\": \"no_change\",\n  \"changes\": [\n    {\n      \"operation\": \"update\",\n      \"field\": \"preferredBrands\",\n      \"previousValue\": [\n        \"Honda\"\n      ],\n      \"value\": [\n        \"Toyota\"\n      ],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เปลี่ยนเป็น Toyota ดีกว่า\",\n      \"reason\": \"ผู้ใช้ระบุชัดเจนว่าต้องการเปลี่ยนแบรนด์ที่ชอบเป็น Toyota\"\n    },\n    {\n      \"operation\": \"update\",\n      \"field\": \"avoidBrands\",\n      \"previousValue\": [],\n      \"value\": [\n        \"Honda\"\n      ],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไม่เอา Honda แล้ว\",\n      \"reason\": \"ผู้ใช้ระบุชัดเจนว่าไม่ต้องการ Honda อีกต่อไป\"\n    }\n  ],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\n      \"Toyota\"\n    ],\n    \"avoidBrands\": [\n      \"Honda\"\n    ],\n    \"preferredBodyTypes\": [\n      \"sedan\"\n    ],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}"
+  ],
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-H-03",
+    "understoodAssertions": [
+      "brand changes from honda to toyota"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": false,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-H-03",
+    "fieldUnderstanding": {
+      "expected": 2,
+      "understood": 1,
+      "matched": 1,
+      "precision": 1,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "missing": [
+        "new search confirmation"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 1,
+      "expected": 2,
+      "ratio": 0.5
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": false,
+      "reasons": [
+        "unsupported_clarification_target"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

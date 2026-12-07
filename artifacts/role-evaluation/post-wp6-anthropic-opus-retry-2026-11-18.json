@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "anthropic-opus-retry-smoke-v1",
+  "experimentId": "post-wp6-anthropic-opus-retry-2026-11-18",
+  "generatedAt": "2026-11-18T13:24:32.931Z",
+  "runtime": "local-supabase",
+  "provider": "anthropic",
+  "model": "claude-opus-5",
+  "maxTokens": 128,
+  "storesPromptOrResponse": false,
+  "responsePresent": true,
+  "failure": null,
+  "metrics": [
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5",
+      "status": "success",
+      "latency_ms": 2106,
+      "input_tokens": "57",
+      "output_tokens": "73",
+      "total_tokens": "130",
+      "estimated_cost_usd": "0.00211000",
+      "estimated_cost_thb": "0.073850",
+      "pricing_version": "anthropic-2026-08-08",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    }
+  ],
+  "passed": true
+}

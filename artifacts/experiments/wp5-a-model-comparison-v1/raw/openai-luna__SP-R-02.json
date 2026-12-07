@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "0b45f226-9708-4f5e-877d-fcdd0b0d2528",
+  "profileId": "SP-R-02",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-07-29T12:55:35.688Z",
+  "completedAt": "2026-07-29T12:55:42.534Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ช่วยแนะนำรถตามที่เคยสนใจไว้"
+    },
+    {
+      "role": "assistant",
+      "content": "ได้ครับ เดี๋ยวผมยึดจาก Toyota เกียร์ออโต้ งบไม่เกิน 600,000 บาท และรายการที่เคยสนใจไว้ มาช่วยเรียงเทียบตามความคุ้มค่า การใช้งาน และความเสี่ยงของรถแต่ละคันให้ครับ"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"search_now\",\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-R-02",
+    "understoodAssertions": [],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": false,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-R-02",
+    "fieldUnderstanding": {
+      "expected": 1,
+      "understood": 0,
+      "matched": 0,
+      "precision": 1,
+      "recall": 0,
+      "f1": 0,
+      "missing": [
+        "derive confirmation-only proposal from active Wishlist"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 0,
+      "expected": 1,
+      "ratio": 0
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": false,
+      "reasons": [
+        "unsupported_clarification_target"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

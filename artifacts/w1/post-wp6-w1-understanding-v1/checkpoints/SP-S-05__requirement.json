@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "33aa95a3-6303-4a0c-8ead-9825e2a15608",
+  "profileId": "SP-S-05",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-16T13:06:34.842Z",
+  "completedAt": "2026-11-16T13:06:40.304Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ต้องการกระบะดีเซลไว้ขนของร้านและวิ่งต่างจังหวัด งบไม่เกิน 650,000"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":650000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 650,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 650,000 บาท\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"กระบะ\"],\"source\":\"explicit\",\"evidenceText\":\"ต้องการกระบะดีเซล\",\"reason\":\"ระบุประเภทรถกระบะที่ต้องการ\"},{\"operation\":\"add\",\"field\":\"mustHave\",\"previousValue\":null,\"value\":{\"factor\":\"เชื้อเพลิง\",\"expectedValue\":\"ดีเซล\"},\"source\":\"explicit\",\"evidenceText\":\"ต้องการกระบะดีเซล\",\"reason\":\"ระบุว่าต้องการรถเครื่องยนต์ดีเซล\"}],\"usageContext\":[{\"value\":\"ขนของร้าน\",\"source\":\"explicit\",\"evidenceText\":\"ไว้ขนของร้าน\",\"reason\":\"ระบุการใช้งานเพื่อขนของสำหรับร้าน\"},{\"value\":\"วิ่งต่างจังหวัด\",\"source\":\"explicit\",\"evidenceText\":\"และวิ่งต่างจังหวัด\",\"reason\":\"ระบุการใช้งานเดินทางต่างจังหวัด\"}],\"concerns\":[],\"mustHave\":[{\"factor\":\"เชื้อเพลิง\",\"expectedValue\":\"ดีเซล\",\"source\":\"explicit\",\"evidenceText\":\"ต้องการกระบะดีเซล\",\"reason\":\"ผู้ใช้ระบุชัดเจนว่าต้องการรถดีเซล\"}],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":650000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"กระบะ\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-05",
+    "understoodAssertions": [
+      "bodyType=pickup",
+      "fuel=diesel",
+      "budgetMax=650000",
+      "usageContext=cargo"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-05",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 4,
+      "matched": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

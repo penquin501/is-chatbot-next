@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-R-01",
+  "turnIndex": 1,
+  "input": "ขอดูรถที่ตรงกับข้อมูลที่ให้ไว้",
+  "expected": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

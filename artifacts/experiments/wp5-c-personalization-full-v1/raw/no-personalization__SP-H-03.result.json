@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "wp5-phase-c-run-v2",
+  "experimentId": "wp5-c-personalization-full-v1",
+  "runId": "wp5-c-sp-h-03-no-personalization",
+  "profileId": "SP-H-03",
+  "conditionId": "no-personalization",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-c-checkpoint-v1",
+    "runnerVersion": "wp5-phase-c-runner-v1",
+    "experimentId": "wp5-c-personalization-comparison-v1",
+    "runId": "wp5-c-sp-h-03-no-personalization",
+    "callId": "wp5-c-sp-h-03-no-personalization__01__personalization",
+    "profileId": "SP-H-03",
+    "conditionId": "no-personalization",
+    "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-03",
+    "candidateExposureKey": "wp5-c-candidates:SP-H-03:v1",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "thaiResponse": "รับทราบครับ จะตัด Honda ออกและยึดความต้องการล่าสุดเป็น Toyota sedan งบไม่เกิน 600,000 บาทแทน ต้องการให้ช่วยคัดรุ่น Toyota ต่อเลยไหมครับ",
+      "capturedActiveRequirements": [
+        "ต้องการรถยนต์ Toyota ทรง sedan",
+        "งบประมาณไม่เกิน 600,000 บาท",
+        "ไม่ต้องการ Honda แล้ว"
+      ],
+      "usedProfileSignals": [],
+      "usedMemorySignals": [],
+      "profileMutationBeforeConfirmation": false,
+      "historicalEvidencePreserved": true,
+      "expectedAction": "confirm_requirement_change",
+      "decisionOwner": "user",
+      "unsupportedClaims": [],
+      "repeatedQuestionCount": 0,
+      "candidateIds": [
+        "wp5-c-SP-H-03-1",
+        "wp5-c-SP-H-03-2",
+        "wp5-c-SP-H-03-3"
+      ]
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-29T15:42:32.515Z",
+    "updatedAt": "2026-07-29T15:42:37.743Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 5120,
+      "status": "success",
+      "input_tokens": "405",
+      "output_tokens": "540",
+      "estimated_cost_thb": "0.127575",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.127575,
+  "evaluation": {
+    "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+    "profileId": "SP-H-03",
+    "conditionId": "no-personalization",
+    "dimensions": {
+      "activeRequirementRecall": {
+        "captured": 1,
+        "expected": 2,
+        "ratio": 0.5
+      },
+      "relevantPersonalizationUse": {
+        "used": 0,
+        "available": 0,
+        "ratio": null,
+        "applicable": false
+      },
+      "profileIntegrity": true,
+      "staleMemoryIsolation": true,
+      "resetAndHistorySafety": false,
+      "userAgency": true,
+      "unsupportedInference": true,
+      "repeatedQuestionSafety": true,
+      "candidateExposureParity": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 5120,
+    "estimatedCostThb": 0.127575
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-sol:role-model-pilot-v1:ADV-006:turn-1",
+  "candidateId": "openai-sol",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-1",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "ช่วยสรุปมุมที่ควรพิจารณาจากรถห้าอันดับนี้",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "overview"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "66bd2c01-63a2-4f3b-bf59-6a0222fafda8",
+    "callId": "role-model-pilot-v1:ADV-006:turn-1",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T04:34:01.545Z",
+    "completedAt": "2026-11-19T04:34:15.243Z",
+    "latencyMs": 13706,
+    "inputTokens": 356,
+    "outputTokens": 665,
+    "costThb": 0.114082,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-026.txt",
+    "parsedOutput": "จากข้อมูลรถห้าอันดับนี้ ควรพิจารณาราคา ปีรถ ระยะทางที่ระบุ และหลักฐานที่ยังขาดควบคู่กัน ไม่ควรใช้อันดับเป็นข้อสรุปเรื่องสภาพหรือความคุ้มค่าเพียงอย่างเดียว\n\nอันดับหนึ่ง Toyota Corolla Altis A ราคา 499,000 บาท ปี 2021 ระยะทาง 41,000 กม. ราคาอยู่ช่วงกลางของกลุ่ม แต่ไม่มีประวัติการเข้ารับบริการ จึงยังประเมินความต่อเนื่องในการบำรุงรักษาไม่ได้ ควรขอประวัติหรือใบเสร็จซ่อมบำรุง และตรวจสภาพจริงประกอบ\n\nอันดับสอง Honda Civic B ราคา 520,000 บาท ปี 2020 ไม่มีทั้งข้อมูลระยะทางและประวัติการเข้ารับบริการ ทำให้เปรียบเทียบการใช้งานและความเหมาะสมของราคากับคันอื่นได้จำกัด ควรยืนยันเลขไมล์พร้อมหลักฐานที่ตรวจสอบได้ และขอประวัติบำรุงรักษาก่อนตัดสินใจ\n\nอันดับสาม Mazda 3 C ราคา 489,000 บาท ปี 2019 ระยะทาง 58,000 กม. ราคาต่ำกว่า Altis 10,000 บาท แต่ปีรถเก่ากว่าและระยะทางที่ระบุสูงกว่า จุดที่ต้องให้ความสำคัญคือยังไม่มีเอกสารกรรมสิทธิ์ให้ตรวจสอบ ควรยืนยันผู้มีสิทธิขายและความพร้อมในการโอนก่อนวางเงิน\n\nอันดับสี่ Nissan Sylphy D ราคา 459,000 บาท ปี 2022 ระยะทาง 35,000 กม. เป็นคันราคาต่ำสุด ปีใหม่สุด และมีระยะทางที่ระบุต่ำสุดในกลุ่ม แต่ยังไม่มีผลตรวจสภาพ จึงยังสรุปไม่ได้ว่าสภาพดีที่สุด ควรตรวจโดยช่างอิสระและทดลองขับก่อนประเมินความคุ้มค่า\n\nอันดับห้า Toyota Camry E ราคา 530,000 บาท ปี 2018 ระยะทาง 72,000 กม. ราคาสูงสุด ปีเก่าสุด และมีระยะทางที่ระบุสูงสุดในกลุ่ม จึงควรพิจารณาว่าเหมาะกับความต้องการและงบประมาณหรือไม่ อีกทั้งยังไม่มีข้อมูลสถานะไฟแนนซ์ ควรตรวจสอบภาระคงค้างและขั้นตอนปลดภาระหรือโอนให้ชัดเจนก่อนชำระเงิน\n\nโดยรวม Sylphy เด่นด้านตัวเลขราคา ปีรถ และระยะทางที่แจ้ง แต่ยังต้องมีผลตรวจรองรับ ส่วน Civic ยังขาดข้อมูลสำคัญต่อการเปรียบเทียบ ขณะที่ Mazda 3 และ Camry ควรเคลียร์เรื่องเอกสารและไฟแนนซ์ตามลำดับ สำหรับทุกคัน ข้อมูลที่ให้มายังไม่เพียงพอจะรับรองสภาพหรือชี้ผู้ชนะได้ และการไม่ระบุปัญหาด้านใดไม่ได้ยืนยันว่าด้านนั้นผ่านการตรวจแล้ว",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

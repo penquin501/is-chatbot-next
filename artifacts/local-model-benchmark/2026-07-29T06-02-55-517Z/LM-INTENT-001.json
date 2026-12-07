@@ -1,0 +1,17 @@
+{
+  "caseId": "LM-INTENT-001",
+  "task": "intent",
+  "title": "ข้อความค้นหารถอยู่ในขอบเขต",
+  "status": "completed",
+  "latencyMs": 371,
+  "rawOutput": "in_scope",
+  "checks": [
+    {
+      "name": "intent_exact_match",
+      "passed": true,
+      "detail": "actual=in_scope"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

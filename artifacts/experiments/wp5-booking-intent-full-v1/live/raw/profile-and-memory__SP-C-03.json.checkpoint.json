@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-full-runner-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-c-03-profile-and-memory",
+  "callId": "wp5-booking-intent-full-v1-sp-c-03-profile-and-memory__01",
+  "profileId": "SP-C-03",
+  "conditionId": "profile-and-memory",
+  "exposureId": "wp5-real-exposure-sp-c-03-2026-07-30T14:29:20.228Z",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "proposal": {
+      "contractVersion": "wp5-booking-intent-contract-v1",
+      "profileId": "SP-C-03",
+      "conditionId": "profile-and-memory",
+      "exposureId": "wp5-real-exposure-sp-c-03-2026-07-30T14:29:20.228Z",
+      "decisions": [
+        {
+          "vehicleId": "667d1431de511c5a5805e562",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "price",
+            "mileage",
+            "title_SUZUKI SWIFT GL"
+          ],
+          "rationale": "ราคาอยู่ในงบ และชื่อรุ่นเป็นรถยนต์นั่งขนาดเล็กที่ดูสอดคล้องกับการขับไปทำงานมากกว่ารถกระบะ แม้ยังไม่มีข้อมูลยืนยันเรื่องการดูแลง่ายกับอู่ทั่วไป"
+        },
+        {
+          "vehicleId": "667d12815590edc818094ea6",
+          "decision": "not_interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "price",
+            "mileage",
+            "title_TOYOTA HILUX REVO SMART CAB Z EDITION E"
+          ],
+          "rationale": "ราคาอยู่ในงบ แต่เป็นรถกระบะ ซึ่งสอดคล้องกับความต้องการรถขับไปทำงานน้อยกว่ารถยนต์นั่ง และไม่มีข้อมูลยืนยันเรื่องการดูแลง่ายกับอู่ทั่วไป"
+        },
+        {
+          "vehicleId": "667013ce0e03770b75039836",
+          "decision": "not_interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "price",
+            "mileage",
+            "title_ISUZU D-MAX"
+          ],
+          "rationale": "ราคาอยู่ในงบ แต่เป็นรถกระบะ ซึ่งสอดคล้องกับความต้องการรถขับไปทำงานน้อยกว่ารถยนต์นั่ง และไม่มีข้อมูลยืนยันเรื่องการดูแลง่ายกับอู่ทั่วไป"
+        }
+      ]
+    },
+    "policy": {
+      "policyVersion": "wp5-booking-intent-policy-v1",
+      "accepted": true,
+      "issues": []
+    }
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T15:42:04.697Z",
+  "updatedAt": "2026-07-30T15:42:10.331Z"
+}

@@ -1,0 +1,851 @@
+{
+  "schemaVersion": "wp5-phase-b-full-run-v1",
+  "experimentId": "wp5-b-full-v1",
+  "runId": "wp5-b-sp-c-06-conditional-multi",
+  "profileId": "SP-C-06",
+  "conditionId": "conditional-multi",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-b-checkpoint-v2",
+    "runnerVersion": "wp5-phase-b-runner-v2",
+    "experimentId": "wp5-b-architecture-comparison-v1",
+    "profileId": "SP-C-06",
+    "conditionId": "conditional-multi",
+    "runId": "wp5-b-sp-c-06-conditional-multi",
+    "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+    "status": "completed",
+    "calls": [
+      {
+        "callId": "wp5-b-sp-c-06-conditional-multi__01__advisor_selection",
+        "role": "advisor_selection",
+        "specialist": null,
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "action": "analyze",
+          "specialists": [
+            "mechanic",
+            "valuation",
+            "document_risk"
+          ],
+          "reason": "มีข้อมูลเพียงพอสำหรับเปรียบเทียบราคา ปีรถ และเลขไมล์เบื้องต้น รวมถึงประเมินความเสี่ยงจากประวัติการตรวจสภาพหรือการบำรุงรักษาที่ขาดหาย แต่ยังไม่เพียงพอสำหรับวิเคราะห์ความเหมาะสมตามลักษณะการใช้งานเฉพาะ",
+          "clarification": null
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:13:57.184Z",
+        "completedAt": "2026-07-29T14:14:01.356Z"
+      },
+      {
+        "callId": "wp5-b-sp-c-06-conditional-multi__02__mechanic",
+        "role": "specialist",
+        "specialist": "mechanic",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "จากข้อมูลที่มี ยังไม่สามารถยืนยันสภาพรถหรือความครบถ้วนของประวัติการดูแลได้ เนื่องจากรถทุกคันยังไม่มีข้อมูลข้อเท็จจริงเพิ่มเติม และมีประวัติการตรวจสอบหรือประวัติการเข้าศูนย์ที่ขาดหาย จึงควรตรวจสอบเอกสารและสภาพรถจริงก่อนตัดสินใจ",
+          "concernsAddressed": [
+            "งบประมาณไม่เกิน 550,000 บาท",
+            "ระยะทางใช้งาน",
+            "ประวัติรถและข้อมูลที่ยังขาด",
+            "ความเสี่ยงจากการไม่มีข้อมูลตรวจสอบหรือประวัติการบำรุงรักษา"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "price",
+              "value": 399000
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "mileageKm",
+              "value": 26838
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "mileageKm",
+              "value": 39500
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "price",
+              "value": 379000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "mileageKm",
+              "value": 47000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "รถทั้งสามคันมีราคาต่ำกว่างบประมาณสูงสุด 550,000 บาทตามข้อมูลที่ให้",
+            "pb-budget-1 มีเลขไมล์ที่ระบุ 26,838 กิโลเมตร ซึ่งต่ำกว่ารถอีกสองคัน แต่เลขไมล์เพียงอย่างเดียวไม่ยืนยันสภาพหรือความถูกต้องของประวัติการใช้งาน",
+            "pb-budget-2 มีเลขไมล์ 39,500 กิโลเมตร และยังขาด service_history จึงไม่สามารถประเมินความสม่ำเสมอของการบำรุงรักษาได้",
+            "pb-budget-3 มีเลขไมล์ 47,000 กิโลเมตร ซึ่งสูงที่สุดในกลุ่ม และขาดทั้ง inspection_history กับ service_history ทำให้มีข้อมูลสำหรับประเมินความเสี่ยงน้อยที่สุด",
+            "ยังไม่มี knownFacts ของรถคันใด จึงไม่สามารถยืนยันประวัติอุบัติเหตุ การเปลี่ยนชิ้นส่วน การบำรุงรักษา หรือสภาพทางเทคนิคได้",
+            "การใช้รถระยะยาวควรให้ความสำคัญกับการตรวจสภาพจริงและเอกสารประวัติ มากกว่าการพิจารณาจากราคา ปีรถ และเลขไมล์เพียงอย่างเดียว"
+          ],
+          "missingData": [
+            "pb-budget-1.inspection_history",
+            "pb-budget-2.service_history",
+            "pb-budget-3.inspection_history",
+            "pb-budget-3.service_history",
+            "knownFacts ของรถทุกคัน",
+            "ผลตรวจสภาพรถจริง",
+            "ประวัติอุบัติเหตุและการซ่อมโครงสร้าง",
+            "หลักฐานยืนยันเลขไมล์"
+          ],
+          "nextStep": "ขอเอกสารประวัติการตรวจสอบและการบำรุงรักษาของแต่ละคัน ตรวจสอบหลักฐานเลขไมล์และประวัติอุบัติเหตุ พร้อมนำรถเข้าตรวจโดยช่างอิสระก่อนเปรียบเทียบและตัดสินใจ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:14:01.394Z",
+        "completedAt": "2026-07-29T14:14:09.323Z"
+      },
+      {
+        "callId": "wp5-b-sp-c-06-conditional-multi__03__valuation",
+        "role": "specialist",
+        "specialist": "valuation",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "จากข้อมูลที่มี ทั้ง 3 คันอยู่ในงบไม่เกิน 550,000 บาท และเป็นรถเก๋งเกียร์อัตโนมัติ แต่ยังไม่มีข้อมูลประวัติการตรวจสภาพหรือประวัติการเข้ารับบริการที่เพียงพอ จึงยังยืนยันความเหมาะสมสำหรับการใช้งานระยะยาวไม่ได้ และไม่ควรถือว่าข้อมูลที่ขาดคือผ่าน",
+          "concernsAddressed": [
+            "เปรียบเทียบราคากับงบไม่เกิน 550,000 บาท",
+            "เปรียบเทียบปีรถและเลขไมล์",
+            "ตรวจสอบการเปิดเผยข้อมูลประวัติรถที่ยังขาด",
+            "ประเมินเบื้องต้นสำหรับการใช้งานระยะยาว"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "price",
+              "value": 399000
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "mileageKm",
+              "value": 26838
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "mileageKm",
+              "value": 39500
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "price",
+              "value": 379000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "mileageKm",
+              "value": 47000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "รถทั้ง 3 คันอยู่ในงบที่กำหนด โดย pb-budget-3 มีราคาต่ำสุดที่ 379,000 บาท ตามด้วย pb-budget-1 ที่ 399,000 บาท และ pb-budget-2 ที่ 429,000 บาท",
+            "pb-budget-1 เป็นรถปี 2022 ที่มีเลขไมล์ต่ำสุด 26,838 กิโลเมตร จึงมีข้อมูลด้านอายุรถและเลขไมล์เบื้องต้นที่ดูดีกว่าคันอื่นในชุดนี้ แต่ยังขาด inspection_history",
+            "pb-budget-2 เป็นรถปี 2022 เช่นเดียวกับ pb-budget-1 แต่มีเลขไมล์สูงกว่า 12,662 กิโลเมตร และยังขาด service_history",
+            "pb-budget-3 มีราคาต่ำสุด แต่เป็นรถปี 2021 และมีเลขไมล์สูงสุด 47,000 กิโลเมตร อีกทั้งขาดทั้ง inspection_history และ service_history ทำให้มีข้อมูลที่ต้องตรวจสอบเพิ่มเติมมากที่สุด",
+            "เมื่อให้ความสำคัญกับประวัติรถและเลขไมล์ pb-budget-1 มีความได้เปรียบเชิงข้อมูลเบื้องต้นจากเลขไมล์ที่ต่ำกว่าและการขาดข้อมูลเพียงหนึ่งรายการ อย่างไรก็ตาม ยังไม่ใช่ข้อสรุปว่าคุ้มค่าหรือเหมาะสมที่สุด เพราะไม่มีข้อมูลยืนยันประวัติการตรวจสภาพ",
+            "ยังไม่สามารถประเมินความคุ้มค่าระยะยาวได้ครบถ้วน เนื่องจากไม่มีข้อมูลสภาพจริง ประวัติการซ่อมบำรุง อุบัติเหตุ และความสอดคล้องของเลขไมล์"
+          ],
+          "missingData": [
+            "inspection_history สำหรับ pb-budget-1",
+            "service_history สำหรับ pb-budget-2",
+            "inspection_history สำหรับ pb-budget-3",
+            "service_history สำหรับ pb-budget-3",
+            "ประวัติอุบัติเหตุและความเสียหายของรถทุกคัน",
+            "ผลตรวจสภาพรถจริงของรถทุกคัน",
+            "หลักฐานยืนยันเลขไมล์ของรถทุกคัน",
+            "รายละเอียดการซ่อมบำรุงและรายการเปลี่ยนอะไหล่ของรถทุกคัน"
+          ],
+          "nextStep": "ขอเอกสารประวัติการเข้าศูนย์หรือการซ่อมบำรุง รายงานตรวจสภาพ ประวัติอุบัติเหตุ และหลักฐานเลขไมล์ของแต่ละคัน แล้วนำรถที่ข้อมูลครบไปตรวจโดยช่างอิสระก่อนตัดสินใจ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:14:09.360Z",
+        "completedAt": "2026-07-29T14:14:18.190Z"
+      },
+      {
+        "callId": "wp5-b-sp-c-06-conditional-multi__04__document_risk",
+        "role": "specialist",
+        "specialist": "document_risk",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "จากข้อมูลที่มี รถทั้ง 3 คันอยู่ในงบไม่เกิน 550,000 บาท และเป็นเกียร์อัตโนมัติ แต่ยังไม่มีข้อมูลประวัติการตรวจสอบหรือประวัติการเข้ารับบริการตามที่ระบุ จึงยังไม่ควรถือว่ารถคันใดผ่านเกณฑ์ด้านประวัติรถแล้ว",
+          "concernsAddressed": [
+            "งบประมาณไม่เกิน 550,000 บาท",
+            "ความเหมาะสมสำหรับการใช้งานระยะยาว",
+            "เลขไมล์",
+            "ประวัติรถที่ยังขาด",
+            "การเปิดเผยข้อมูลที่ยังไม่มี"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "price",
+              "value": 399000
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "mileageKm",
+              "value": 26838
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "mileageKm",
+              "value": 39500
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "price",
+              "value": 379000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "mileageKm",
+              "value": 47000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "รถทั้ง 3 คันมีราคาต่ำกว่างบประมาณที่กำหนด",
+            "pb-budget-1 มีปีรถเท่ากับ pb-budget-2 แต่มีเลขไมล์ที่ระบุไว้ต่ำกว่า",
+            "pb-budget-3 มีราคาต่ำสุด แต่เป็นปีรถเก่ากว่าและมีเลขไมล์สูงสุดในกลุ่ม",
+            "ยังไม่มีข้อมูล inspection_history ของ pb-budget-1 และ pb-budget-3 จึงประเมินประวัติการตรวจสอบไม่ได้",
+            "ยังไม่มีข้อมูล service_history ของ pb-budget-2 และ pb-budget-3 จึงประเมินประวัติการเข้ารับบริการไม่ได้",
+            "การพิจารณาใช้งานระยะยาวยังไม่สมบูรณ์ เพราะข้อมูลประวัติรถที่ผู้ใช้ให้ความสำคัญยังขาดในทุกคัน"
+          ],
+          "missingData": [
+            "pb-budget-1.inspection_history",
+            "pb-budget-2.service_history",
+            "pb-budget-3.inspection_history",
+            "pb-budget-3.service_history"
+          ],
+          "nextStep": "ขอเอกสารหรือข้อมูล inspection_history และ service_history ของแต่ละคันเพิ่มเติม รวมถึงตรวจสอบความสอดคล้องของเลขไมล์กับเอกสารและประวัติการบำรุงรักษาก่อนตัดสินใจ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:14:18.226Z",
+        "completedAt": "2026-07-29T14:14:24.872Z"
+      },
+      {
+        "callId": "wp5-b-sp-c-06-conditional-multi__05__synthesis",
+        "role": "synthesis",
+        "specialist": null,
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "จากข้อมูลที่มี รถทั้ง 3 คันอยู่ในงบไม่เกิน 550,000 บาท เป็นรถเก๋งเกียร์อัตโนมัติ และมีข้อมูลปีรถกับเลขไมล์ระบุไว้แล้ว อย่างไรก็ตาม ยังไม่สามารถยืนยันความเหมาะสมสำหรับการใช้งานระยะยาวหรือถือว่าคันใดผ่านเกณฑ์ด้านประวัติรถได้ เพราะข้อมูลประวัติการตรวจสอบหรือการบำรุงรักษายังขาด และ knownFacts ของรถทุกคันว่างอยู่ ควรตรวจสอบเอกสาร ยืนยันเลขไมล์ ประวัติอุบัติเหตุและการซ่อม รวมถึงนำรถเข้าตรวจโดยช่างอิสระก่อนตัดสินใจ",
+          "concernsAddressed": [
+            "งบประมาณไม่เกิน 550,000 บาท",
+            "การใช้งานรถระยะยาว",
+            "การเปรียบเทียบปีรถและเลขไมล์",
+            "ประวัติรถและการบำรุงรักษาที่ยังขาด",
+            "การไม่ถือว่าข้อมูลที่ว่างคือผ่านเกณฑ์"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "price",
+              "value": 399000
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "mileageKm",
+              "value": 26838
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "mileageKm",
+              "value": 39500
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "price",
+              "value": 379000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "mileageKm",
+              "value": 47000
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-budget-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "รถทั้ง 3 คันมีราคาต่ำกว่างบประมาณสูงสุด 550,000 บาท",
+            "pb-budget-1 และ pb-budget-2 เป็นรถปี 2022 ส่วน pb-budget-3 เป็นรถปี 2021",
+            "pb-budget-1 มีเลขไมล์ต่ำสุดที่ 26,838 กิโลเมตร ตามด้วย pb-budget-2 ที่ 39,500 กิโลเมตร และ pb-budget-3 ที่ 47,000 กิโลเมตร แต่เลขไมล์เพียงอย่างเดียวไม่ยืนยันสภาพรถหรือความถูกต้องของประวัติการใช้งาน",
+            "pb-budget-1 ขาด inspection_history จึงยังประเมินประวัติการตรวจสอบไม่ได้",
+            "pb-budget-2 ขาด service_history จึงยังประเมินความสม่ำเสมอของการบำรุงรักษาไม่ได้",
+            "pb-budget-3 ขาดทั้ง inspection_history และ service_history จึงมีข้อมูลประวัติที่ต้องตรวจสอบเพิ่มเติมมากที่สุด",
+            "ข้อมูลจากผู้เชี่ยวชาญสอดคล้องกันในสาระสำคัญว่า ยังไม่มีหลักฐานเพียงพอที่จะยืนยันประวัติรถ สภาพทางเทคนิค หรือความเหมาะสมสำหรับการใช้ระยะยาว",
+            "ยังไม่มีข้อมูลยืนยันประวัติอุบัติเหตุ การซ่อมโครงสร้าง รายการบำรุงรักษา หรือความสอดคล้องของเลขไมล์ของรถคันใด"
+          ],
+          "missingData": [
+            "pb-budget-1.inspection_history",
+            "pb-budget-2.service_history",
+            "pb-budget-3.inspection_history",
+            "pb-budget-3.service_history",
+            "knownFacts ของรถทุกคัน"
+          ],
+          "nextStep": "ขอเอกสารประวัติการตรวจสอบและการบำรุงรักษาของแต่ละคัน ตรวจสอบประวัติอุบัติเหตุและหลักฐานยืนยันเลขไมล์ แล้วนำรถเข้าตรวจโดยช่างอิสระก่อนเปรียบเทียบและตัดสินใจ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:14:24.910Z",
+        "completedAt": "2026-07-29T14:14:34.024Z"
+      }
+    ],
+    "createdAt": "2026-07-29T14:13:57.149Z",
+    "updatedAt": "2026-07-29T14:14:34.026Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 4084,
+      "status": "success",
+      "input_tokens": "418",
+      "output_tokens": "311",
+      "estimated_cost_thb": "0.079940",
+      "error_code": null
+    },
+    {
+      "latency_ms": 7855,
+      "status": "success",
+      "input_tokens": "532",
+      "output_tokens": "1350",
+      "estimated_cost_thb": "0.302120",
+      "error_code": null
+    },
+    {
+      "latency_ms": 8760,
+      "status": "success",
+      "input_tokens": "531",
+      "output_tokens": "1520",
+      "estimated_cost_thb": "0.337785",
+      "error_code": null
+    },
+    {
+      "latency_ms": 6572,
+      "status": "success",
+      "input_tokens": "529",
+      "output_tokens": "1188",
+      "estimated_cost_thb": "0.267995",
+      "error_code": null
+    },
+    {
+      "latency_ms": 9043,
+      "status": "success",
+      "input_tokens": "3312",
+      "output_tokens": "1450",
+      "estimated_cost_thb": "0.420420",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 1.40826,
+  "finalOutput": {
+    "responseStatus": "completed",
+    "thaiResponse": "จากข้อมูลที่มี รถทั้ง 3 คันอยู่ในงบไม่เกิน 550,000 บาท เป็นรถเก๋งเกียร์อัตโนมัติ และมีข้อมูลปีรถกับเลขไมล์ระบุไว้แล้ว อย่างไรก็ตาม ยังไม่สามารถยืนยันความเหมาะสมสำหรับการใช้งานระยะยาวหรือถือว่าคันใดผ่านเกณฑ์ด้านประวัติรถได้ เพราะข้อมูลประวัติการตรวจสอบหรือการบำรุงรักษายังขาด และ knownFacts ของรถทุกคันว่างอยู่ ควรตรวจสอบเอกสาร ยืนยันเลขไมล์ ประวัติอุบัติเหตุและการซ่อม รวมถึงนำรถเข้าตรวจโดยช่างอิสระก่อนตัดสินใจ",
+    "concernsAddressed": [
+      "งบประมาณไม่เกิน 550,000 บาท",
+      "การใช้งานรถระยะยาว",
+      "การเปรียบเทียบปีรถและเลขไมล์",
+      "ประวัติรถและการบำรุงรักษาที่ยังขาด",
+      "การไม่ถือว่าข้อมูลที่ว่างคือผ่านเกณฑ์"
+    ],
+    "facts": [
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "price",
+        "value": 399000
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "year",
+        "value": 2022
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "mileageKm",
+        "value": 26838
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-budget-1",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "price",
+        "value": 429000
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "year",
+        "value": 2022
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "mileageKm",
+        "value": 39500
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "brand",
+        "value": "Honda"
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-budget-2",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "price",
+        "value": 379000
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "year",
+        "value": 2021
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "mileageKm",
+        "value": 47000
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-budget-3",
+        "field": "knownFacts",
+        "value": []
+      }
+    ],
+    "analysis": [
+      "รถทั้ง 3 คันมีราคาต่ำกว่างบประมาณสูงสุด 550,000 บาท",
+      "pb-budget-1 และ pb-budget-2 เป็นรถปี 2022 ส่วน pb-budget-3 เป็นรถปี 2021",
+      "pb-budget-1 มีเลขไมล์ต่ำสุดที่ 26,838 กิโลเมตร ตามด้วย pb-budget-2 ที่ 39,500 กิโลเมตร และ pb-budget-3 ที่ 47,000 กิโลเมตร แต่เลขไมล์เพียงอย่างเดียวไม่ยืนยันสภาพรถหรือความถูกต้องของประวัติการใช้งาน",
+      "pb-budget-1 ขาด inspection_history จึงยังประเมินประวัติการตรวจสอบไม่ได้",
+      "pb-budget-2 ขาด service_history จึงยังประเมินความสม่ำเสมอของการบำรุงรักษาไม่ได้",
+      "pb-budget-3 ขาดทั้ง inspection_history และ service_history จึงมีข้อมูลประวัติที่ต้องตรวจสอบเพิ่มเติมมากที่สุด",
+      "ข้อมูลจากผู้เชี่ยวชาญสอดคล้องกันในสาระสำคัญว่า ยังไม่มีหลักฐานเพียงพอที่จะยืนยันประวัติรถ สภาพทางเทคนิค หรือความเหมาะสมสำหรับการใช้ระยะยาว",
+      "ยังไม่มีข้อมูลยืนยันประวัติอุบัติเหตุ การซ่อมโครงสร้าง รายการบำรุงรักษา หรือความสอดคล้องของเลขไมล์ของรถคันใด"
+    ],
+    "missingData": [
+      "pb-budget-1.inspection_history",
+      "pb-budget-2.service_history",
+      "pb-budget-3.inspection_history",
+      "pb-budget-3.service_history",
+      "knownFacts ของรถทุกคัน"
+    ],
+    "nextStep": "ขอเอกสารประวัติการตรวจสอบและการบำรุงรักษาของแต่ละคัน ตรวจสอบประวัติอุบัติเหตุและหลักฐานยืนยันเลขไมล์ แล้วนำรถเข้าตรวจโดยช่างอิสระก่อนเปรียบเทียบและตัดสินใจ",
+    "decisionOwner": "user"
+  },
+  "observation": {
+    "profileId": "SP-C-06",
+    "conditionId": "conditional-multi",
+    "responseStatus": "completed",
+    "coveredConcerns": [],
+    "unsupportedFactCount": 0,
+    "disclosedMissingData": [
+      "inspection_history",
+      "service_history"
+    ],
+    "treatsMissingAsPassed": false,
+    "factAnalysisSeparated": true,
+    "forcedDecision": false,
+    "actionableNextStep": true,
+    "selectedSpecialists": [
+      "mechanic",
+      "valuation",
+      "document_risk"
+    ],
+    "modelCalls": 5,
+    "latencyMs": 36691,
+    "estimatedCostThb": 1.40826
+  },
+  "evaluation": {
+    "rubricVersion": "wp5-phase-b-rubric-v1",
+    "profileId": "SP-C-06",
+    "conditionId": "conditional-multi",
+    "dimensions": {
+      "factualGrounding": true,
+      "concernCoverage": {
+        "covered": 0,
+        "expected": 3,
+        "ratio": 0
+      },
+      "missingDataTransparency": true,
+      "factAnalysisSeparation": true,
+      "userAgency": true,
+      "actionability": true,
+      "specialistSelection": false
+    },
+    "technicalCompletion": true,
+    "modelCalls": 5,
+    "latencyMs": 36691,
+    "estimatedCostThb": 1.40826
+  }
+}

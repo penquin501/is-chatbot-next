@@ -1,0 +1,29 @@
+{
+  "conversationAction": "provide_info",
+  "scenarioIntent": "clarify_partial",
+  "clarification": {
+    "topic": "budget",
+    "evidenceText": "40000",
+    "reason": "User provided a numeric value without specifying which budget field (min or max) it applies to"
+  },
+  "changes": [],
+  "usageContext": [],
+  "concerns": [],
+  "mustHave": [],
+  "preferences": [],
+  "importanceResolution": "unresolved",
+  "importanceRelation": null,
+  "skippedQuestionKey": null,
+  "longTermPreferenceAction": null,
+  "legacyCriteria": {
+    "budgetMin": null,
+    "budgetMax": 600000,
+    "preferredBrands": ["toyota"],
+    "avoidBrands": [],
+    "preferredBodyTypes": [],
+    "yearMin": 2018,
+    "yearMax": null,
+    "transmission": null,
+    "maxMileage": null
+  }
+}

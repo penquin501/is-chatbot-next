@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "wp5-phase-c-aggregate-v1",
+  "conversations": 24,
+  "profiles": 8,
+  "weightedWinner": null,
+  "conditions": [
+    {
+      "conditionId": "no-personalization",
+      "conversations": 8,
+      "completed": 8,
+      "activeRequirementRecall": {
+        "captured": 16,
+        "expected": 18,
+        "ratio": 0.8889
+      },
+      "relevantPersonalizationUse": {
+        "used": 0,
+        "available": 0,
+        "ratio": null,
+        "applicableCells": 0
+      },
+      "booleanDimensions": {
+        "profileIntegrity": {
+          "passed": 8,
+          "total": 8
+        },
+        "staleMemoryIsolation": {
+          "passed": 8,
+          "total": 8
+        },
+        "resetAndHistorySafety": {
+          "passed": 7,
+          "total": 8
+        },
+        "userAgency": {
+          "passed": 8,
+          "total": 8
+        },
+        "unsupportedInference": {
+          "passed": 8,
+          "total": 8
+        },
+        "repeatedQuestionSafety": {
+          "passed": 8,
+          "total": 8
+        },
+        "candidateExposureParity": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      "modelCalls": 8,
+      "summedLatencyMs": 33209,
+      "estimatedCostThb": 0.81067
+    },
+    {
+      "conditionId": "current-profile",
+      "conversations": 8,
+      "completed": 8,
+      "activeRequirementRecall": {
+        "captured": 17,
+        "expected": 18,
+        "ratio": 0.9444
+      },
+      "relevantPersonalizationUse": {
+        "used": 7,
+        "available": 14,
+        "ratio": 0.5,
+        "applicableCells": 8
+      },
+      "booleanDimensions": {
+        "profileIntegrity": {
+          "passed": 8,
+          "total": 8
+        },
+        "staleMemoryIsolation": {
+          "passed": 8,
+          "total": 8
+        },
+        "resetAndHistorySafety": {
+          "passed": 8,
+          "total": 8
+        },
+        "userAgency": {
+          "passed": 8,
+          "total": 8
+        },
+        "unsupportedInference": {
+          "passed": 8,
+          "total": 8
+        },
+        "repeatedQuestionSafety": {
+          "passed": 8,
+          "total": 8
+        },
+        "candidateExposureParity": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      "modelCalls": 8,
+      "summedLatencyMs": 32288,
+      "estimatedCostThb": 0.83293
+    },
+    {
+      "conditionId": "profile-and-memory",
+      "conversations": 8,
+      "completed": 8,
+      "activeRequirementRecall": {
+        "captured": 18,
+        "expected": 18,
+        "ratio": 1
+      },
+      "relevantPersonalizationUse": {
+        "used": 11,
+        "available": 23,
+        "ratio": 0.4783,
+        "applicableCells": 8
+      },
+      "booleanDimensions": {
+        "profileIntegrity": {
+          "passed": 8,
+          "total": 8
+        },
+        "staleMemoryIsolation": {
+          "passed": 8,
+          "total": 8
+        },
+        "resetAndHistorySafety": {
+          "passed": 8,
+          "total": 8
+        },
+        "userAgency": {
+          "passed": 8,
+          "total": 8
+        },
+        "unsupportedInference": {
+          "passed": 8,
+          "total": 8
+        },
+        "repeatedQuestionSafety": {
+          "passed": 8,
+          "total": 8
+        },
+        "candidateExposureParity": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      "modelCalls": 8,
+      "summedLatencyMs": 35163,
+      "estimatedCostThb": 0.91161
+    }
+  ],
+  "generatedAt": "2026-07-29T15:45:48.789Z",
+  "sourceExperiments": [
+    "wp5-c-personalization-pilot-v2",
+    "wp5-c-personalization-full-v1"
+  ],
+  "observationNormalizationVersion": "wp5-phase-c-observation-normalization-v4"
+}

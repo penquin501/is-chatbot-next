@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-s-01-current-profile",
+  "profileId": "SP-S-01",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-real-exposure-sp-s-01-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-s-01-current-profile",
+    "callId": "wp5-booking-intent-full-v1-sp-s-01-current-profile__01",
+    "profileId": "SP-S-01",
+    "conditionId": "current-profile",
+    "exposureId": "wp5-real-exposure-sp-s-01-2026-07-30T14:29:20.228Z",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-S-01",
+        "conditionId": "current-profile",
+        "exposureId": "wp5-real-exposure-sp-s-01-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "667ba6298b692aae5a0ea8a6",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_transmission",
+              "must_have_brand",
+              "must_have_bodyType",
+              "price",
+              "mileage",
+              "rank_1",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS ATIV"
+            ],
+            "rationale": "ผ่านเงื่อนไขงบ เกียร์ออโต้ Toyota และรถเก๋ง ข้อมูลราคากับเลขไมล์ทราบแล้ว จึงเก็บไว้เปรียบเทียบต่อ"
+          },
+          {
+            "vehicleId": "667fae5f5ca66a122b0d1823",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_transmission",
+              "must_have_brand",
+              "must_have_bodyType",
+              "price",
+              "mileage",
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS 1.2 SPORT"
+            ],
+            "rationale": "ผ่านเงื่อนไขงบ เกียร์ออโต้ Toyota และรถเก๋ง ข้อมูลราคากับเลขไมล์ทราบแล้ว จึงเก็บไว้เปรียบเทียบต่อ"
+          },
+          {
+            "vehicleId": "667d16fe907203b20d0d2826",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_transmission",
+              "must_have_brand",
+              "must_have_bodyType",
+              "price",
+              "mileage",
+              "rank_3",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS ATIV E"
+            ],
+            "rationale": "ผ่านเงื่อนไขงบ เกียร์ออโต้ Toyota และรถเก๋ง ข้อมูลราคากับเลขไมล์ทราบแล้ว จึงเก็บไว้เปรียบเทียบต่อ"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T14:55:59.577Z",
+    "updatedAt": "2026-07-30T14:56:04.742Z"
+  },
+  "metrics": []
+}

@@ -1,0 +1,11 @@
+{
+  "caseId": "LM-PROFILE-001",
+  "task": "profile_extraction",
+  "title": "เก็บเงื่อนไขหลักจากข้อความภาษาไทยหนึ่งข้อความ",
+  "status": "failed",
+  "latencyMs": 120851,
+  "rawOutput": null,
+  "checks": [],
+  "passed": false,
+  "error": "This operation was aborted"
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "google-access-smoke-v2",
+  "experimentId": "post-wp6-google-access-smoke-2026-11-18-v2",
+  "generatedAt": "2026-11-18T14:16:42.511Z",
+  "runtime": "local-supabase",
+  "provider": "google",
+  "maxTokens": 128,
+  "storesPromptOrResponse": false,
+  "conditions": [
+    {
+      "id": "google-flash-36",
+      "model": "gemini-3.6-flash",
+      "responsePresent": true,
+      "failure": null
+    },
+    {
+      "id": "google-flash-37",
+      "model": "gemini-3.7-flash",
+      "responsePresent": true,
+      "failure": null
+    },
+    {
+      "id": "google-flash-38",
+      "model": "gemini-3.8-flash",
+      "responsePresent": true,
+      "failure": null
+    }
+  ],
+  "metrics": [
+    {
+      "provider": "google",
+      "model": "gemini-3.6-flash",
+      "status": "success",
+      "latency_ms": 2365,
+      "input_tokens": "25",
+      "output_tokens": "3",
+      "total_tokens": "28",
+      "estimated_cost_usd": "0.00001500",
+      "estimated_cost_thb": "0.000525",
+      "pricing_version": "google-2026-08-08",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    },
+    {
+      "provider": "google",
+      "model": "gemini-3.7-flash",
+      "status": "success",
+      "latency_ms": 3274,
+      "input_tokens": "25",
+      "output_tokens": "3",
+      "total_tokens": "28",
+      "estimated_cost_usd": "0.00006450",
+      "estimated_cost_thb": "0.002258",
+      "pricing_version": "google-2026-08-08",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    },
+    {
+      "provider": "google",
+      "model": "gemini-3.8-flash",
+      "status": "success",
+      "latency_ms": 2711,
+      "input_tokens": "25",
+      "output_tokens": "3",
+      "total_tokens": "28",
+      "estimated_cost_usd": "0.00006000",
+      "estimated_cost_thb": "0.002100",
+      "pricing_version": "google-2026-08-08",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    }
+  ],
+  "costRecordCount": 3,
+  "passed": true
+}

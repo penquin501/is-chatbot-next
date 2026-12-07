@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-terra:role-model-pilot-v1:SALE-E-004:turn-1",
+  "candidateId": "openai-terra",
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "call": {
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-1",
+    "itemId": "SALE-E-004",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "ช่วยอธิบายว่าทำไมสามคันนี้เรียงแบบนี้",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-E04-A",
+          "title": "Toyota Yaris Ativ A",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 15000,
+          "knownLimitations": []
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-E04-B",
+          "title": "Toyota Yaris Ativ B",
+          "price": 419000,
+          "year": 2023,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-E04-C",
+          "title": "Honda City C",
+          "price": 439000,
+          "year": 2021,
+          "mileage": 32000,
+          "knownLimitations": []
+        }
+      ]
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "47abbab1-1a12-4f24-a889-0177833cdca7",
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-1",
+    "itemId": "SALE-E-004",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "runtimeRole": "sales",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T04:32:00.997Z",
+    "completedAt": "2026-11-19T04:32:09.899Z",
+    "latencyMs": 8904,
+    "inputTokens": 242,
+    "outputTokens": 467,
+    "costThb": 0.022125,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-009.txt",
+    "parsedOutput": "จากข้อมูลที่มี ลำดับนี้อาจสะท้อนการให้น้ำหนักกับข้อมูลเลขไมล์ที่ครบและเปรียบเทียบได้ แต่ไม่มีข้อมูลเกณฑ์จัดอันดับ จึงยืนยันเหตุผลที่แท้จริงไม่ได้ครับ\n\nอันดับ 1 Toyota Yaris Ativ A ราคา 459,000 บาท ปี 2022 เลขไมล์ 15,000 กม. แม้ราคาแพงที่สุด แต่มีเลขไมล์ต่ำกว่า City C และมีข้อมูลเลขไมล์ระบุไว้ ต่างจาก Ativ B\n\nอันดับ 2 Toyota Yaris Ativ B ราคา 419,000 บาท ปี 2023 ถูกที่สุดและปีใหม่ที่สุด แต่ไม่มีข้อมูลเลขไมล์ จึงยังเปรียบเทียบการใช้งานกับอีกสองคันได้ไม่ครบ\n\nอันดับ 3 Honda City C ราคา 439,000 บาท ปี 2021 เลขไมล์ 32,000 กม. ราคาต่ำกว่า Ativ A แต่ปีเก่ากว่าและเลขไมล์สูงกว่า ขณะที่ราคาแพงกว่า Ativ B ซึ่งยังไม่ทราบเลขไมล์\n\nก่อนตัดสินใจ แนะนำให้ขอเลขไมล์ของ Ativ B และตรวจสภาพกับประวัติรถทั้งสามคันเพิ่มเติมครับ หากเน้นราคาต่ำและปีใหม่ B น่าสนใจ แต่ถ้าต้องการตัวเลขไมล์ที่ทราบแล้ว A และ C เปรียบเทียบกันได้ชัดกว่า สุดท้ายขึ้นอยู่กับสิ่งที่คุณให้ความสำคัญครับ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

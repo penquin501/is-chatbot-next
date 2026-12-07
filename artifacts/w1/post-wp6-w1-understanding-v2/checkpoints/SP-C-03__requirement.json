@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "5f613c77-56b0-4021-862b-0f2e5d4f260d",
+  "profileId": "SP-C-03",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-19T12:53:16.637Z",
+  "completedAt": "2026-11-19T12:53:26.894Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic อยากได้รถขับไปทำงาน ดูแลง่ายกับอู่ทั่วไป งบไม่เกิน 650,000"
+    },
+    {
+      "role": "assistant",
+      "content": "ถ้าเน้นทรงซีดานแบบ Civic และดูแลง่าย พี่ปอนด์คัดได้หลายค่ายเลยครับ เปิดรับทุกแบรนด์ไหมครับ หรือมีค่ายที่ชอบเป็นพิเศษ?"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":650000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 650,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 650,000 บาท\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ขับไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถขับไปทำงาน\",\"reason\":\"ระบุการใช้งานหลักสำหรับเดินทางไปทำงาน\"}],\"usageContext\":[{\"value\":\"ขับไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถขับไปทำงาน\",\"reason\":\"ระบุการใช้งานหลักสำหรับเดินทางไปทำงาน\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ทรงรถคล้าย Civic\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic\",\"reason\":\"ชอบรูปทรงคล้าย Civic แต่ไม่ได้กำหนดให้ต้องเป็นรถ Civic\"},{\"factor\":\"ดูแลง่ายและซ่อมกับอู่ทั่วไปได้\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ดูแลง่ายกับอู่ทั่วไป\",\"reason\":\"ระบุคุณสมบัติด้านความสะดวกในการดูแลรักษา\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":650000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-03",
+    "understoodAssertions": [
+      "Civic is a soft reference",
+      "budgetMax=650000",
+      "serviceability preference"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-03",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "stateEvidence": {
+      "status": "not_applicable",
+      "expectedAction": "no_stateful_context",
+      "observed": [],
+      "missing": [],
+      "source": "not_applicable"
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "requirement-understanding-evaluator-validation-v1",
+  "evaluatorVersion": "requirement-understanding-v1",
+  "datasetVersion": "wp5-synthetic-2026-07-29-v1",
+  "generatedAt": "2026-07-29T08:08:36.092Z",
+  "valid": true,
+  "profileCoverage": 24,
+  "dimensions": [
+    "fieldUnderstanding",
+    "requirementCompleteness",
+    "unsupportedAssumptions",
+    "clarificationQuality",
+    "profileSafety",
+    "searchReadiness"
+  ],
+  "experimentStatus": "pending",
+  "note": "This artifact validates evaluator coverage only. It is not a model-performance result."
+}

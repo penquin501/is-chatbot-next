@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-full-runner-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-s-06-current-profile",
+  "callId": "wp5-booking-intent-full-v1-sp-s-06-current-profile__01",
+  "profileId": "SP-S-06",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-real-exposure-sp-s-06-2026-07-30T14:29:20.228Z",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "proposal": {
+      "contractVersion": "wp5-booking-intent-contract-v1",
+      "profileId": "SP-S-06",
+      "conditionId": "current-profile",
+      "exposureId": "wp5-real-exposure-sp-s-06-2026-07-30T14:29:20.228Z",
+      "decisions": [
+        {
+          "vehicleId": "667d1431de511c5a5805e562",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_year",
+            "must_have_mileage",
+            "price",
+            "mileage",
+            "rank_1",
+            "filter_status_eligible",
+            "title_SUZUKI SWIFT GL"
+          ],
+          "rationale": "ผ่านเงื่อนไขงบ ปี และไมล์ และมีข้อมูลราคาและไมล์สำหรับเปรียบเทียบต่อ"
+        },
+        {
+          "vehicleId": "6662ca5f8c405e1a8309c834",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_year",
+            "must_have_mileage",
+            "price",
+            "mileage",
+            "rank_2",
+            "filter_status_eligible",
+            "title_SUZUKI CIAZ RS"
+          ],
+          "rationale": "ผ่านเงื่อนไขงบ ปี และไมล์ และมีข้อมูลราคาและไมล์สำหรับเปรียบเทียบต่อ"
+        },
+        {
+          "vehicleId": "667d12815590edc818094ea6",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_year",
+            "must_have_mileage",
+            "price",
+            "mileage",
+            "rank_3",
+            "filter_status_eligible",
+            "title_TOYOTA HILUX REVO SMART CAB Z EDITION E"
+          ],
+          "rationale": "ผ่านเงื่อนไขงบ ปี และไมล์ และมีข้อมูลราคาและไมล์สำหรับเปรียบเทียบต่อ"
+        }
+      ]
+    },
+    "policy": {
+      "policyVersion": "wp5-booking-intent-policy-v1",
+      "accepted": true,
+      "issues": []
+    }
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T15:41:24.716Z",
+  "updatedAt": "2026-07-30T15:41:31.888Z"
+}

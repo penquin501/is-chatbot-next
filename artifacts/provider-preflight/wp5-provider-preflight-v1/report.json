@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "wp5-provider-preflight-v1",
+  "experimentId": "wp5-provider-preflight-v1",
+  "generatedAt": "2026-11-18T12:44:42.586Z",
+  "storesPromptOrResponse": false,
+  "conditions": [
+    {
+      "id": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "responsePresent": true,
+      "failure": null
+    },
+    {
+      "id": "anthropic-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "responsePresent": true,
+      "failure": null
+    },
+    {
+      "id": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "responsePresent": true,
+      "failure": null
+    }
+  ],
+  "metrics": [
+    {
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "latency_ms": 2459,
+      "status": "success",
+      "input_tokens": "36",
+      "output_tokens": "7",
+      "total_tokens": "43",
+      "estimated_cost_usd": "0.00007800",
+      "estimated_cost_thb": "0.002730",
+      "pricing_version": "openai-gpt-5.6-luna-2026-07-29",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "latency_ms": 1379,
+      "status": "success",
+      "input_tokens": "62",
+      "output_tokens": "40",
+      "total_tokens": "102",
+      "estimated_cost_usd": "0.00052400",
+      "estimated_cost_thb": "0.018340",
+      "pricing_version": "anthropic-claude-sonnet-5-intro-2026-07-29",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "latency_ms": 1900,
+      "status": "success",
+      "input_tokens": "42",
+      "output_tokens": "6",
+      "total_tokens": "48",
+      "estimated_cost_usd": "0.00000708",
+      "estimated_cost_thb": "0.000248",
+      "pricing_version": "openrouter-qwen3-235b-a22b-2507-2026-07-29",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    }
+  ],
+  "passed": true
+}

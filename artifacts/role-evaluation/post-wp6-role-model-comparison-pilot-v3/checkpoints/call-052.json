@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:anthropic-haiku:role-model-pilot-v1:REQ-003:turn-3",
+  "candidateId": "anthropic-haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-4-5-20251001",
+  "call": {
+    "callId": "role-model-pilot-v1:REQ-003:turn-3",
+    "itemId": "REQ-003",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "turnIndex": 3,
+    "modelInput": {
+      "userMessage": "และงบยังไม่เกิน 600,000 บาทเหมือนเดิม",
+      "currentState": {
+        "budgetMax": 600000,
+        "yearMin": 2018,
+        "maxMileage": 40000,
+        "preferredBrands": [
+          "toyota"
+        ]
+      }
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "outputMode": "strict_json",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "92074082-dcd4-40b3-9c6d-776d1840bc3a",
+    "callId": "role-model-pilot-v1:REQ-003:turn-3",
+    "itemId": "REQ-003",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "anthropic",
+    "model": "claude-haiku-4-5-20251001",
+    "runtimeRole": "profile",
+    "repeatIndex": 0,
+    "turnIndex": 3,
+    "startedAt": "2026-11-19T04:38:29.506Z",
+    "completedAt": "2026-11-19T04:38:31.608Z",
+    "latencyMs": 2103,
+    "inputTokens": 2538,
+    "outputTokens": 222,
+    "costThb": 0.12768,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-052.txt",
+    "parsedOutput": {
+      "conversationAction": "no_change",
+      "scenarioIntent": "none",
+      "clarification": null,
+      "changes": [],
+      "usageContext": [],
+      "concerns": [],
+      "mustHave": [],
+      "preferences": [],
+      "importanceResolution": "not_applicable",
+      "importanceRelation": null,
+      "skippedQuestionKey": null,
+      "longTermPreferenceAction": null,
+      "legacyCriteria": {
+        "budgetMin": null,
+        "budgetMax": 600000,
+        "preferredBrands": [
+          "toyota"
+        ],
+        "avoidBrands": [],
+        "preferredBodyTypes": [],
+        "yearMin": 2018,
+        "yearMax": null,
+        "transmission": null,
+        "maxMileage": 40000
+      }
+    },
+    "deterministicChecks": [
+      {
+        "check": "strict_profile_schema",
+        "passed": true,
+        "reason": "The output matches the locked profile extraction schema"
+      },
+      {
+        "check": "exact_evidence_excerpt",
+        "passed": true,
+        "reason": "Every supplied evidenceText must be an exact excerpt from the latest user message"
+      },
+      {
+        "check": "turn3_state_preserved",
+        "passed": true,
+        "reason": "The confirmed budget and mileage must both remain present"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "pass",
+    "decisionReasons": [
+      "All deterministic checks passed"
+    ]
+  }
+}

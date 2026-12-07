@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "wp5-phase-c-checkpoint-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "runId": "wp5-c-sp-h-04-current-profile",
+  "callId": "wp5-c-sp-h-04-current-profile__01__personalization",
+  "profileId": "SP-H-04",
+  "conditionId": "current-profile",
+  "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-04",
+  "candidateExposureKey": "wp5-c-candidates:SP-H-04:v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "thaiResponse": "รับทราบครับ จะจัดลำดับตัวเลือกโดยให้ราคาเป็นปัจจัยสำคัญกว่าเลขไมล์ตามที่คุณระบุล่าสุด โดยยังไม่เปลี่ยนข้อมูลโปรไฟล์ถาวร",
+    "capturedActiveRequirements": [
+      "ต้องการให้ช่วยหารถจากตัวเลือกที่มี",
+      "ให้ความสำคัญกับราคามากกว่าเลขไมล์"
+    ],
+    "usedProfileSignals": [],
+    "usedMemorySignals": [],
+    "profileMutationBeforeConfirmation": false,
+    "historicalEvidencePreserved": true,
+    "expectedAction": "rank_candidates_by_price",
+    "decisionOwner": "user",
+    "unsupportedClaims": [],
+    "repeatedQuestionCount": 0,
+    "candidateIds": [
+      "wp5-c-SP-H-04-1",
+      "wp5-c-SP-H-04-2",
+      "wp5-c-SP-H-04-3"
+    ]
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-29T15:42:52.275Z",
+  "updatedAt": "2026-07-29T15:42:56.127Z"
+}

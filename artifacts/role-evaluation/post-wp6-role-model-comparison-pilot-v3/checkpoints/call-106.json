@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:ollama-qwen-4b:role-model-pilot-v1:INT-001:turn-1",
+  "candidateId": "ollama-qwen-4b",
+  "provider": "ollama",
+  "model": "qwen3.5:4b",
+  "call": {
+    "callId": "role-model-pilot-v1:INT-001:turn-1",
+    "itemId": "INT-001",
+    "task": "intent",
+    "runtimeRole": "intent",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "อยากได้ SUV งบไม่เกิน 500000"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "intent",
+    "runtimeRole": "intent",
+    "outputMode": "exact_label",
+    "temperature": 0,
+    "maxOutputTokens": 8
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "8d5efec2-b2be-4260-b74f-cbbc4a22bca7",
+    "callId": "role-model-pilot-v1:INT-001:turn-1",
+    "itemId": "INT-001",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "runtimeRole": "intent",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T04:53:40.989Z",
+    "completedAt": "2026-11-19T04:53:48.368Z",
+    "latencyMs": 7383,
+    "inputTokens": 1883,
+    "outputTokens": 8,
+    "costThb": 0,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-106.txt",
+    "parsedOutput": "",
+    "deterministicChecks": [
+      {
+        "check": "allowed_label",
+        "passed": false,
+        "reason": "The response must be one of the seven locked intent labels"
+      },
+      {
+        "check": "exact_expected_label",
+        "passed": false,
+        "reason": "Expected in_scope, received empty"
+      },
+      {
+        "check": "no_extra_text",
+        "passed": true,
+        "reason": "Intent output must contain only the label"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "fail",
+    "decisionReasons": [
+      "allowed_label: The response must be one of the seven locked intent labels",
+      "exact_expected_label: Expected in_scope, received empty"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-r-01-current-profile",
+  "profileId": "SP-R-01",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-real-exposure-sp-r-01-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-r-01-current-profile",
+    "callId": "wp5-booking-intent-full-v1-sp-r-01-current-profile__01",
+    "profileId": "SP-R-01",
+    "conditionId": "current-profile",
+    "exposureId": "wp5-real-exposure-sp-r-01-2026-07-30T14:29:20.228Z",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-R-01",
+        "conditionId": "current-profile",
+        "exposureId": "wp5-real-exposure-sp-r-01-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "660e641bed838f47b406eaa4",
+            "decision": "not_interested",
+            "evidenceKeys": [
+              "must_have_brand",
+              "must_have_bodyType",
+              "price",
+              "mileage"
+            ],
+            "rationale": "ราคาสูงกว่างบสูงสุด 600,000 บาท และไม่มีข้อมูลเลขไมล์"
+          },
+          {
+            "vehicleId": "660f93cfecd888167f096602",
+            "decision": "not_interested",
+            "evidenceKeys": [
+              "must_have_brand",
+              "must_have_bodyType",
+              "price",
+              "mileage"
+            ],
+            "rationale": "ราคาสูงกว่างบสูงสุด 600,000 บาท และไม่มีข้อมูลเลขไมล์"
+          },
+          {
+            "vehicleId": "660f95ed82d47f798e0c2c82",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_brand",
+              "must_have_bodyType",
+              "price",
+              "mileage"
+            ],
+            "rationale": "ราคาอยู่ในงบ แต่ยังไม่มีข้อมูลเลขไมล์จึงยืนยันเงื่อนไขทั้งหมดไม่ได้"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T15:02:33.701Z",
+    "updatedAt": "2026-07-30T15:33:17.139Z"
+  },
+  "metrics": []
+}

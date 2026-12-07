@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "172b9f1b-3c10-41b8-b68c-2bfee5d9a6ea",
+  "profileId": "SP-A-02",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-07-29T12:47:13.784Z",
+  "completedAt": "2026-07-29T12:47:22.177Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย"
+    },
+    {
+      "role": "assistant",
+      "content": "ได้ครับ รถถูกและปีใหม่หน่อยจะคัดได้ตรงงบมากขึ้น อยากตั้งงบไว้ประมาณเท่าไหร่ครับ"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"changes\":[{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"unclear\"},\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถถูก ๆ\",\"reason\":\"ผู้ใช้ต้องการรถราคาถูก แต่ไม่ได้ระบุงบประมาณหรือลำดับความสำคัญ\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ความใหม่ของรถ\",\"rawWeight\":null,\"importance\":\"unclear\"},\"source\":\"explicit\",\"evidenceText\":\"ใหม่หน่อย\",\"reason\":\"ผู้ใช้ต้องการรถที่ค่อนข้างใหม่ แต่ไม่ได้ระบุปีรถขั้นต่ำ\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถถูก ๆ\",\"reason\":\"ผู้ใช้ต้องการรถราคาถูก แต่ไม่ได้ระบุลำดับความสำคัญหรือช่วงงบประมาณ\"},{\"factor\":\"ความใหม่ของรถ\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ใหม่หน่อย\",\"reason\":\"ผู้ใช้ต้องการรถที่ค่อนข้างใหม่ แต่ไม่ได้ระบุปีรถขั้นต่ำหรือระดับความใหม่\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-A-02",
+    "understoodAssertions": [
+      "budget unresolved",
+      "vehicle age preference unresolved"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-A-02",
+    "fieldUnderstanding": {
+      "expected": 2,
+      "understood": 2,
+      "matched": 2,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 2,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

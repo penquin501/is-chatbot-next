@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "w1-targeted-rerun-evidence-v1",
+  "generatedAt": "2026-11-19T14:00:00Z",
+  "experimentId": "post-wp6-w1-understanding-v3-clarification",
+  "sourceArtifact": "artifacts/w1/post-wp6-w1-understanding-v2/report.json",
+  "report": "artifacts/w1/post-wp6-w1-understanding-v3-clarification/report.json",
+  "providerCalled": true,
+  "provider": "openai / gpt-5.6-luna",
+  "scope": {
+    "caseType": "requirement_only",
+    "profiles": ["SP-C-01", "SP-A-03", "SP-A-04", "SP-H-03", "SP-R-02"],
+    "caseCount": 5
+  },
+  "cost": {
+    "metricRows": 11,
+    "thb": 1.4301,
+    "hardLimitThb": 100,
+    "withinHardLimit": true
+  },
+  "result": {
+    "targetRequirementCasesPassed": 5,
+    "targetRequirementCases": 5,
+    "targetClarificationCasesPassed": 5,
+    "targetClarificationCases": 5,
+    "targetFailureCount": 0,
+    "finalQuestionsMatchLockedTargets": 5
+  },
+  "limitation": "The targeted runner stores raw profile-extraction responses but does not persist the raw sales-question response separately. Final questions passed the guard; fallback attribution cannot be determined from this artifact.",
+  "allowedClaim": "The updated W1 system contract produced supported final outputs for the five targeted synthetic requirement cases under the approved provider rerun scope. This does not isolate raw model sales-question quality.",
+  "status": "supported_with_attribution_limit"
+}

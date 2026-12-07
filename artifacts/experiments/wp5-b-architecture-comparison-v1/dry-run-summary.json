@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "wp5-phase-b-dry-run-summary-v1",
+  "checkpointVersion": "wp5-phase-b-checkpoint-v2",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "mode": "dry-run",
+  "generatedAt": "2026-07-29T13:46:15.949Z",
+  "providerCalled": false,
+  "budgetSpentThb": 0,
+  "plannedConversations": 24,
+  "completedConversations": 24,
+  "expectedDryRunCalls": 74,
+  "completedCalls": 74,
+  "resumedCalls": 74,
+  "status": "complete"
+}

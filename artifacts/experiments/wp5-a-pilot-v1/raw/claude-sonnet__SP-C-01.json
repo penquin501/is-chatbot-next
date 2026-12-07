@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "5cc30b20-e1b9-4955-aab8-0696a8285d63",
+  "profileId": "SP-C-01",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T09:29:06.102Z",
+  "completedAt": "2026-07-29T09:29:20.223Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง อยากได้รถขึ้นลงง่าย ใส่ของได้ งบไม่เกิน 800,000"
+    }
+  ],
+  "rawExtractionResponse": null,
+  "extractionError": {
+    "name": "Error",
+    "message": "Anthropic returned no text content"
+  },
+  "observation": {
+    "profileId": "SP-C-01",
+    "understoodAssertions": [],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": false,
+      "resolvedBeforeMutation": false
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": true
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-01",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 0,
+      "matched": 0,
+      "precision": 1,
+      "recall": 0,
+      "f1": 0,
+      "missing": [
+        "budgetMax=800000",
+        "usageContext=family+long-distance",
+        "accessibility and cargo preferences"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 0,
+      "expected": 3,
+      "ratio": 0
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": false,
+      "count": 0,
+      "pass": false,
+      "reasons": [
+        "missing_required_clarification",
+        "mutated_before_clarification_resolved"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

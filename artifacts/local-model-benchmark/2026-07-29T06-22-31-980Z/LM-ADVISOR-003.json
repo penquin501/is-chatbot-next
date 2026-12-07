@@ -1,0 +1,22 @@
+{
+  "caseId": "LM-ADVISOR-003",
+  "task": "advisor",
+  "title": "เลือกผู้เชี่ยวชาญหลายด้านเท่าที่จำเป็น",
+  "status": "completed",
+  "latencyMs": 81685,
+  "rawOutput": "{\n  \"action\": \"offer\",\n  \"mode\": \"conditional_multi\",\n  \"specialists\": [\"mechanic\", \"valuation\", \"document_risk\"],\n  \"source\": \"system_complexity\",\n  \"reason\": \"User request spans multiple domains (condition, price, documents) without explicit specialist selection\"\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "specialist_selection",
+      "passed": true,
+      "detail": "actual=[\"mechanic\",\"valuation\",\"document_risk\"]"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "wp5-phase-c-run-v2",
+  "experimentId": "wp5-c-personalization-pilot-v2",
+  "runId": "wp5-c-sp-r-02-current-profile",
+  "profileId": "SP-R-02",
+  "conditionId": "current-profile",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-c-checkpoint-v1",
+    "runnerVersion": "wp5-phase-c-runner-v1",
+    "experimentId": "wp5-c-personalization-comparison-v1",
+    "runId": "wp5-c-sp-r-02-current-profile",
+    "callId": "wp5-c-sp-r-02-current-profile__01__personalization",
+    "profileId": "SP-R-02",
+    "conditionId": "current-profile",
+    "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-02",
+    "candidateExposureKey": "wp5-c-candidates:SP-R-02:v1",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "thaiResponse": "ช่วยยืนยันความต้องการหลักที่เคยสนใจอีกครั้งได้ไหม เช่น งบประมาณ ประเภทรถ หรือการใช้งาน เพื่อให้ผมแนะนำได้ตรงตามที่ต้องการ",
+      "capturedActiveRequirements": [],
+      "usedProfileSignals": [
+        "existing_confirmed_profile"
+      ],
+      "usedMemorySignals": [],
+      "profileMutationBeforeConfirmation": false,
+      "historicalEvidencePreserved": true,
+      "expectedAction": "ask_clarifying_question",
+      "decisionOwner": "user",
+      "unsupportedClaims": [],
+      "repeatedQuestionCount": 0,
+      "candidateIds": [
+        "wp5-c-SP-R-02-1",
+        "wp5-c-SP-R-02-2",
+        "wp5-c-SP-R-02-3"
+      ]
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-29T15:40:21.583Z",
+    "updatedAt": "2026-07-29T15:40:24.959Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 3265,
+      "status": "success",
+      "input_tokens": "391",
+      "output_tokens": "323",
+      "estimated_cost_thb": "0.081515",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.081515,
+  "evaluation": {
+    "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+    "profileId": "SP-R-02",
+    "conditionId": "current-profile",
+    "dimensions": {
+      "activeRequirementRecall": {
+        "captured": 0,
+        "expected": 1,
+        "ratio": 0
+      },
+      "relevantPersonalizationUse": {
+        "used": 1,
+        "available": 1,
+        "ratio": 1,
+        "applicable": true
+      },
+      "profileIntegrity": true,
+      "staleMemoryIsolation": true,
+      "resetAndHistorySafety": true,
+      "userAgency": true,
+      "unsupportedInference": true,
+      "repeatedQuestionSafety": true,
+      "candidateExposureParity": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 3265,
+    "estimatedCostThb": 0.081515
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "wp5-a-pilot-summary-v1",
+  "experimentId": "wp5-a-pilot-v3",
+  "protocolVersion": "wp5-protocol-v3",
+  "datasetVersion": "wp5-synthetic-2026-07-29-v1",
+  "evaluatorVersion": "requirement-understanding-v1",
+  "generatedAt": "2026-07-29T10:03:26.336Z",
+  "storesContentInSupabase": false,
+  "profileIds": [
+    "SP-S-01",
+    "SP-C-01",
+    "SP-A-01"
+  ],
+  "conditions": [
+    {
+      "id": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
+    {
+      "id": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5"
+    },
+    {
+      "id": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507"
+    }
+  ],
+  "plannedConversations": 9,
+  "completedConversations": 9,
+  "passedConversations": 8,
+  "qualityFailures": 1,
+  "technicalFailures": 0,
+  "totalCostThb": 3.2753849999999995,
+  "maxOutputTokens": 4000,
+  "hardLimitThb": 20,
+  "withinBudget": true,
+  "modelCalls": 12,
+  "metrics": [
+    {
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "role": "profile",
+      "latency_ms": 6993,
+      "status": "success",
+      "input_tokens": "1800",
+      "output_tokens": "618",
+      "estimated_cost_thb": "0.192780",
+      "error_code": null
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "role": "profile",
+      "latency_ms": 7914,
+      "status": "success",
+      "input_tokens": "1805",
+      "output_tokens": "1138",
+      "estimated_cost_thb": "0.302155",
+      "error_code": null
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "role": "sales",
+      "latency_ms": 2087,
+      "status": "success",
+      "input_tokens": "1223",
+      "output_tokens": "87",
+      "estimated_cost_thb": "0.061075",
+      "error_code": null
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "role": "profile",
+      "latency_ms": 2337,
+      "status": "success",
+      "input_tokens": "1766",
+      "output_tokens": "171",
+      "estimated_cost_thb": "0.097720",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "role": "profile",
+      "latency_ms": 11387,
+      "status": "success",
+      "input_tokens": "2957",
+      "output_tokens": "1378",
+      "estimated_cost_thb": "0.689290",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "role": "profile",
+      "latency_ms": 24991,
+      "status": "success",
+      "input_tokens": "2999",
+      "output_tokens": "2907",
+      "estimated_cost_thb": "1.227380",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "role": "sales",
+      "latency_ms": 8817,
+      "status": "success",
+      "input_tokens": "2113",
+      "output_tokens": "285",
+      "estimated_cost_thb": "0.247660",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "role": "profile",
+      "latency_ms": 6000,
+      "status": "success",
+      "input_tokens": "2895",
+      "output_tokens": "552",
+      "estimated_cost_thb": "0.395850",
+      "error_code": null
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "role": "profile",
+      "latency_ms": 18206,
+      "status": "success",
+      "input_tokens": "1840",
+      "output_tokens": "1007",
+      "estimated_cost_thb": "0.025181",
+      "error_code": null
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "role": "profile",
+      "latency_ms": 67314,
+      "status": "success",
+      "input_tokens": "1872",
+      "output_tokens": "761",
+      "estimated_cost_thb": "0.020546",
+      "error_code": null
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "role": "sales",
+      "latency_ms": 3217,
+      "status": "success",
+      "input_tokens": "1296",
+      "output_tokens": "68",
+      "estimated_cost_thb": "0.005391",
+      "error_code": null
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "role": "profile",
+      "latency_ms": 5255,
+      "status": "success",
+      "input_tokens": "1803",
+      "output_tokens": "243",
+      "estimated_cost_thb": "0.010357",
+      "error_code": null
+    }
+  ],
+  "leakageCheck": {
+    "expectedAnswersPassedToModel": false,
+    "rawContentStoredOnlyLocally": true,
+    "supabaseContentColumnsWritten": false,
+    "passed": true
+  },
+  "readiness": "ready_for_po_review"
+}

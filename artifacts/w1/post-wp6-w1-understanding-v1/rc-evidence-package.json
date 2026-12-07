@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "w1-rc-evidence-package-v1",
+  "generatedAt": "2026-11-17T13:26:49.188Z",
+  "experimentId": "post-wp6-w1-understanding-v1",
+  "sourceReport": "artifacts/w1/post-wp6-w1-understanding-v1/report.json",
+  "records": [
+    {
+      "wave": "W1",
+      "datasetVersion": "wp5-synthetic-2026-07-29-v1",
+      "protocolVersion": "w1-protocol-v1",
+      "promptVersion": {
+        "intentSha256": "73bf6b9dad0944aad907190d6e6c82c814ca07b50cd6bc3d5852d995c7388d00",
+        "profileSha256": "d0cd575207ec6081097dbfe248b450f8ae8d3a5c2f92612800504e8bd71cb520",
+        "profileVersion": "wp1a-extraction-5-brand-polarity"
+      },
+      "modelProvider": "openai / gpt-5.6-luna",
+      "environment": "local-supabase",
+      "evidenceType": "synthetic",
+      "sourceTable": "evaluation_artifacts",
+      "sourceRef": "artifacts/w1/post-wp6-w1-understanding-v1/report.json",
+      "failureSourceRef": "artifacts/w1/post-wp6-w1-understanding-v1/failure-taxonomy.json",
+      "recordedBy": "Codex",
+      "reviewedBy": "pending PO review",
+      "storesPromptOrResponse": false,
+      "recordId": "w1-rc01-aggregate-2026-11-16",
+      "rcId": "RC-01",
+      "metricName": "intent_accuracy_macro_f1",
+      "runId": "post-wp6-w1-understanding-v1",
+      "numerator": 29,
+      "denominator": 30,
+      "value": {
+        "accuracy": 0.966667,
+        "macroF1": 0.491525,
+        "criticalIntentRecall": 0,
+        "labelStats": [
+          {
+            "label": "in_scope",
+            "truePositive": 29,
+            "expected": 29,
+            "observed": 30,
+            "precision": 0.966667,
+            "recall": 1,
+            "f1": 0.983051
+          },
+          {
+            "label": "reset",
+            "truePositive": 0,
+            "expected": 1,
+            "observed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          }
+        ]
+      },
+      "excludedCount": 0,
+      "exclusionReasons": [],
+      "qualityGate": {
+        "accuracy": "pass",
+        "macroF1": "fail",
+        "criticalIntentRecall": "fail"
+      },
+      "limitation": "ผลจาก synthetic 24-profile W1 protocol เท่านั้น ไม่ใช่หลักฐานความเข้าใจผู้ใช้ทั่วไป; label reset มีตัวอย่าง 1 turn และถูกทายเป็น in_scope",
+      "allowedClaim": "คุณภาพการจำแนก intent ในชุดทดสอบ W1 ที่ระบุเท่านั้น",
+      "status": "failed",
+      "failureSummary": {
+        "model_quality_gap": 4,
+        "clarification_contract_gap": 4,
+        "insufficient_state_evidence": 4
+      }
+    },
+    {
+      "wave": "W1",
+      "datasetVersion": "wp5-synthetic-2026-07-29-v1",
+      "protocolVersion": "w1-protocol-v1",
+      "promptVersion": {
+        "intentSha256": "73bf6b9dad0944aad907190d6e6c82c814ca07b50cd6bc3d5852d995c7388d00",
+        "profileSha256": "d0cd575207ec6081097dbfe248b450f8ae8d3a5c2f92612800504e8bd71cb520",
+        "profileVersion": "wp1a-extraction-5-brand-polarity"
+      },
+      "modelProvider": "openai / gpt-5.6-luna",
+      "environment": "local-supabase",
+      "evidenceType": "synthetic",
+      "sourceTable": "evaluation_artifacts",
+      "sourceRef": "artifacts/w1/post-wp6-w1-understanding-v1/report.json",
+      "failureSourceRef": "artifacts/w1/post-wp6-w1-understanding-v1/failure-taxonomy.json",
+      "recordedBy": "Codex",
+      "reviewedBy": "pending PO review",
+      "storesPromptOrResponse": false,
+      "recordId": "w1-rc02-aggregate-2026-11-16",
+      "rcId": "RC-02",
+      "metricName": "profile_field_f1_completeness",
+      "runId": "post-wp6-w1-understanding-v1",
+      "numerator": 57,
+      "denominator": 65,
+      "value": {
+        "fieldPrecision": 0.982759,
+        "fieldRecall": 0.876923,
+        "fieldF1": 0.926829,
+        "completeness": 0.876923,
+        "passedRequirementCases": 13,
+        "totalRequirementCases": 24,
+        "unsupportedAssumptionCount": 1,
+        "clarification": {
+          "expectedOpportunities": 10,
+          "asked": 10,
+          "qualityPasses": 19
+        },
+        "stateEvidence": {
+          "not_applicable": 19,
+          "insufficient": 4,
+          "supported": 1
+        }
+      },
+      "excludedCount": 0,
+      "exclusionReasons": [
+        "state evidence insufficiency is reported separately and is not converted to zero field accuracy"
+      ],
+      "qualityGate": {
+        "fieldF1": "pass",
+        "completeness": "pass",
+        "unsupportedImportantAssumption": "fail",
+        "clarificationContract": "fail",
+        "stateEvidence": "insufficient_for_4_cases",
+        "overall": "fail"
+      },
+      "limitation": "ผลจาก synthetic 24-profile W1 protocol เท่านั้น; raw extraction ไม่เพียงพอจะยืนยัน state transition/history ใน 4 cases และไม่ใช่หลักฐานพฤติกรรมผู้ใช้จริง",
+      "allowedClaim": "คุณภาพการสกัด requirement ในชุด scenario และ protocol W1 ที่ระบุเท่านั้น",
+      "status": "failed",
+      "failureSummary": {
+        "model_quality_gap": 4,
+        "clarification_contract_gap": 4,
+        "insufficient_state_evidence": 4
+      }
+    }
+  ],
+  "summary": {
+    "recordCount": 2,
+    "statusCounts": {
+      "failed": 2
+    },
+    "sourceEvidence": "synthetic W1 report and failure taxonomy; no provider rerun"
+  }
+}

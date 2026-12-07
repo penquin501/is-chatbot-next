@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "w1-rc-evidence-package-v2",
+  "generatedAt": "2026-11-19T13:15:00Z",
+  "experimentId": "post-wp6-w1-understanding-v2-state-evidence-v1",
+  "sourceReport": "artifacts/w1/post-wp6-w1-understanding-v2-state-evidence-v1/report.json",
+  "providerCalled": false,
+  "reEvaluationOnly": true,
+  "records": [
+    {
+      "wave": "W1",
+      "datasetVersion": "wp5-synthetic-2026-07-29-v1",
+      "protocolVersion": "w1-protocol-v1",
+      "modelProvider": "openai / gpt-5.6-luna",
+      "environment": "local-supabase",
+      "evidenceType": "synthetic",
+      "sourceRef": "artifacts/w1/post-wp6-w1-understanding-v2-state-evidence-v1/report.json",
+      "failureSourceRef": "artifacts/w1/post-wp6-w1-understanding-v2-state-evidence-v1/failure-taxonomy.json",
+      "recordedBy": "Codex",
+      "reviewedBy": "pending PO review",
+      "storesPromptOrResponse": false,
+      "recordId": "w1-state-evidence-rc01-aggregate-2026-11-19",
+      "rcId": "RC-01",
+      "metricName": "intent_accuracy_macro_f1",
+      "runId": "post-wp6-w1-understanding-v2-state-evidence-v1",
+      "numerator": 30,
+      "denominator": 30,
+      "value": {
+        "accuracy": 1,
+        "macroF1": 1,
+        "criticalIntentRecall": 1
+      },
+      "excludedCount": 0,
+      "qualityGate": {
+        "accuracy": "pass",
+        "macroF1": "pass",
+        "criticalIntentRecall": "pass"
+      },
+      "status": "supported",
+      "limitation": "สืบทอดผล intent จาก W1 v2 แล้ว re-evaluate เฉพาะ requirement state evidence; ไม่มี provider call ใหม่",
+      "allowedClaim": "คุณภาพ intent ในชุด synthetic W1 ที่ระบุเท่านั้น"
+    },
+    {
+      "wave": "W1",
+      "datasetVersion": "wp5-synthetic-2026-07-29-v1",
+      "protocolVersion": "w1-protocol-v1",
+      "modelProvider": "openai / gpt-5.6-luna",
+      "environment": "local-supabase",
+      "evidenceType": "synthetic",
+      "sourceRef": "artifacts/w1/post-wp6-w1-understanding-v2-state-evidence-v1/report.json",
+      "failureSourceRef": "artifacts/w1/post-wp6-w1-understanding-v2-state-evidence-v1/failure-taxonomy.json",
+      "recordedBy": "Codex",
+      "reviewedBy": "pending PO review",
+      "storesPromptOrResponse": false,
+      "recordId": "w1-state-evidence-rc02-aggregate-2026-11-19",
+      "rcId": "RC-02",
+      "metricName": "profile_field_f1_completeness",
+      "runId": "post-wp6-w1-understanding-v2-state-evidence-v1",
+      "numerator": 65,
+      "denominator": 65,
+      "value": {
+        "fieldPrecision": 1,
+        "fieldRecall": 1,
+        "fieldF1": 1,
+        "completeness": 1,
+        "passedRequirementCases": 24,
+        "totalRequirementCases": 24,
+        "unsupportedAssumptionCount": 0,
+        "clarification": {
+          "expectedOpportunities": 10,
+          "asked": 10,
+          "qualityPasses": 19
+        },
+        "stateEvidence": {
+          "not_applicable": 19,
+          "insufficient": 0,
+          "supported": 5
+        }
+      },
+      "excludedCount": 0,
+      "exclusionReasons": [
+        "state evidence insufficiency is reported separately and is not converted to zero field accuracy"
+      ],
+      "qualityGate": {
+        "fieldF1": "pass",
+        "completeness": "pass",
+        "unsupportedImportantAssumption": "pass",
+        "clarificationContract": "pass",
+        "stateEvidence": "pass",
+        "requirementCasePass": "pass",
+        "overall": "pass"
+      },
+      "limitation": "เป็น local-only deterministic re-evaluation ของ synthetic W1 v2 หลังแก้ evaluator/runner contract; ไม่ใช่ provider rerun และไม่ใช่หลักฐานแทนพฤติกรรมผู้ใช้จริง",
+      "allowedClaim": "ภายใต้ W1 synthetic protocol และ deterministic recovery contract ที่ระบุ ทั้ง 24 requirement cases ผ่าน; raw model responses ยังคงถูกเก็บไว้แยกต่างหาก",
+      "status": "supported"
+    }
+  ],
+  "summary": {
+    "recordCount": 2,
+    "statusCounts": {
+      "supported": 2,
+      "failed": 0
+    },
+    "stateEvidenceDelta": {
+      "before": {
+        "insufficient": 4,
+        "supported": 1
+      },
+      "after": {
+        "insufficient": 0,
+        "supported": 5
+      }
+    },
+    "sourceEvidence": "synthetic W1 v2 report re-evaluated locally with requirement-understanding-v2 and deterministic clarification/assertion recovery; providerCalled=false; all 24 cases pass under the updated contract"
+  }
+}

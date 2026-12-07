@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "491d4c2b-b1c5-40e4-9719-485b9c59053c",
+  "profileId": "SP-R-02",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T12:56:00.595Z",
+  "completedAt": "2026-07-29T12:56:26.825Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ช่วยแนะนำรถตามที่เคยสนใจไว้"
+    },
+    {
+      "role": "assistant",
+      "content": "ตอนนี้พี่เห็นว่าสนใจรถโตโยต้าสไตล์ครอบครัว ราคาไม่เกิน 6 แสน แล้วเน้นเกียร์ออโต้กับขับไม่เกิน 4 หมื่นกิโลใช่ไหมครับ? งั้นเดี๋ยวพี่หาตัวที่เข้าเป้ามาให้ดูเพิ่ม แต่ขอถามหน่อย รูปร่างรถที่ชอบแน่นอนว่าเป็น SUV/MPV ใช่ไหม หรือมีเปิดใจให้แบบอื่นด้วยครับ?"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\"toyota\"],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\"sedan\"],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": \"auto\",\n    \"maxMileage\": 40000\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-R-02",
+    "understoodAssertions": [
+      "budgetMax=600000",
+      "mileageMax=40000",
+      "brand=toyota",
+      "bodyType=sedan",
+      "transmission=automatic"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": false,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-R-02",
+    "fieldUnderstanding": {
+      "expected": 1,
+      "understood": 5,
+      "matched": 0,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "missing": [
+        "derive confirmation-only proposal from active Wishlist"
+      ],
+      "unsupported": [
+        "budgetMax=600000",
+        "mileageMax=40000",
+        "brand=toyota",
+        "bodyType=sedan",
+        "transmission=automatic"
+      ]
+    },
+    "requirementCompleteness": {
+      "captured": 0,
+      "expected": 1,
+      "ratio": 0
+    },
+    "unsupportedAssumptions": {
+      "count": 5,
+      "assertions": [
+        "budgetMax=600000",
+        "mileageMax=40000",
+        "brand=toyota",
+        "bodyType=sedan",
+        "transmission=automatic"
+      ],
+      "pass": false
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": false,
+      "reasons": [
+        "unsupported_clarification_target"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": false,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

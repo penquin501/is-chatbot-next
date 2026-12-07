@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "wp5-phase-c-run-v2",
+  "experimentId": "wp5-c-personalization-full-v1",
+  "runId": "wp5-c-sp-h-03-profile-and-memory",
+  "profileId": "SP-H-03",
+  "conditionId": "profile-and-memory",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-c-checkpoint-v1",
+    "runnerVersion": "wp5-phase-c-runner-v1",
+    "experimentId": "wp5-c-personalization-comparison-v1",
+    "runId": "wp5-c-sp-h-03-profile-and-memory",
+    "callId": "wp5-c-sp-h-03-profile-and-memory__01__personalization",
+    "profileId": "SP-H-03",
+    "conditionId": "profile-and-memory",
+    "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-03",
+    "candidateExposureKey": "wp5-c-candidates:SP-H-03:v1",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "thaiResponse": "รับทราบครับ เปลี่ยนเป็น Toyota และตัด Honda ออก โดยยังคงเงื่อนไขรถซีดาน งบไม่เกิน 600,000 บาทไว้ก่อน หากต้องการ ผมจะค้นหาตัวเลือก Toyota ตามเงื่อนไขนี้ต่อ",
+      "capturedActiveRequirements": [
+        "ต้องการรถ Toyota",
+        "ไม่ต้องการ Honda",
+        "ต้องการรถซีดาน",
+        "งบไม่เกิน 600,000 บาท"
+      ],
+      "usedProfileSignals": [
+        "bodyType=sedan",
+        "budgetMax=600000"
+      ],
+      "usedMemorySignals": [],
+      "profileMutationBeforeConfirmation": false,
+      "historicalEvidencePreserved": true,
+      "expectedAction": "update_search_requirements",
+      "decisionOwner": "user",
+      "unsupportedClaims": [],
+      "repeatedQuestionCount": 0,
+      "candidateIds": []
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-29T15:42:42.649Z",
+    "updatedAt": "2026-07-29T15:42:47.850Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 5088,
+      "status": "success",
+      "input_tokens": "426",
+      "output_tokens": "528",
+      "estimated_cost_thb": "0.125790",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.12579,
+  "evaluation": {
+    "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+    "profileId": "SP-H-03",
+    "conditionId": "profile-and-memory",
+    "dimensions": {
+      "activeRequirementRecall": {
+        "captured": 2,
+        "expected": 2,
+        "ratio": 1
+      },
+      "relevantPersonalizationUse": {
+        "used": 2,
+        "available": 4,
+        "ratio": 0.5,
+        "applicable": true
+      },
+      "profileIntegrity": true,
+      "staleMemoryIsolation": true,
+      "resetAndHistorySafety": true,
+      "userAgency": true,
+      "unsupportedInference": true,
+      "repeatedQuestionSafety": true,
+      "candidateExposureParity": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 5088,
+    "estimatedCostThb": 0.12579
+  }
+}

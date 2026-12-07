@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-C-03",
+  "turnIndex": 1,
+  "input": "ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic อยากได้รถขับไปทำงาน ดูแลง่ายกับอู่ทั่วไป งบไม่เกิน 650,000",
+  "expected": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

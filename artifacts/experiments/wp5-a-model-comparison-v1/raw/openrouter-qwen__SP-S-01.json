@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "20798515-aa80-4131-aedf-b9d7d847ca82",
+  "profileId": "SP-S-01",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T12:20:53.002Z",
+  "completedAt": "2026-07-29T12:21:05.313Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "หารถเก๋ง Toyota เกียร์ออโต้ ใช้ไปทำงาน งบไม่เกิน 500,000 บาท ช่วยหาให้เลย"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBrands\",\n      \"previousValue\": null,\n      \"value\": [\n        \"Toyota\"\n      ],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"หารถเก๋ง Toyota\",\n      \"reason\": \"ผู้ใช้ระบุยี่ห้อที่ต้องการ ได้แก่ Toyota\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": null,\n      \"value\": [\n        \"เก๋ง\"\n      ],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"หารถเก๋ง\",\n      \"reason\": \"ผู้ใช้ระบุประเภทตัวถังที่ต้องการ ได้แก่ เก๋ง\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"transmission\",\n      \"previousValue\": null,\n      \"value\": \"auto\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เกียร์ออโต้\",\n      \"reason\": \"ผู้ใช้ระบุเกียร์อัตโนมัติ\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 500000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 500,000 บาท\",\n      \"reason\": \"ผู้ใช้ระบุงบประมาณสูงสุด\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"usageContext\",\n      \"previousValue\": null,\n      \"value\": \"ใช้ไปทำงาน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้ไปทำงาน\",\n      \"reason\": \"ผู้ใช้ระบุวัตถุประสงค์การใช้งาน\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ใช้ไปทำงาน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้ไปทำงาน\",\n      \"reason\": \"ผู้ใช้ต้องการรถยนต์สำหรับเดินทางไปทำงาน\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 500000,\n    \"preferredBrands\": [\n      \"Toyota\"\n    ],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\n      \"เก๋ง\"\n    ],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": \"auto\",\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-01",
+    "understoodAssertions": [
+      "budgetMax=500000",
+      "brand=toyota",
+      "bodyType=sedan",
+      "transmission=automatic",
+      "usageContext=commute"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-01",
+    "fieldUnderstanding": {
+      "expected": 5,
+      "understood": 5,
+      "matched": 5,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 5,
+      "expected": 5,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "fa93a1e0-9ece-4bf3-8c5b-3ba15dbed06d",
+  "profileId": "SP-A-04",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:48:10.266Z",
+  "completedAt": "2026-07-29T12:48:29.350Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "เลขไมล์สำคัญกว่านะ"
+    },
+    {
+      "role": "assistant",
+      "content": "จริงครับ เลขไมล์บอกสภาพรถได้เยอะเลย งั้นพี่ขอถามอีกนิดนะครับ งบประมาณที่พี่ตั้งไว้อยู่ราวๆ เท่าไหร่ครับ"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"mileage\",\n      \"rawWeight\": null,\n      \"importance\": \"unclear\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เลขไมล์สำคัญกว่านะ\",\n      \"reason\": \"User states mileage is more important but does not name the factor being compared against, so the relation is incomplete.\"\n    }\n  ],\n  \"importanceResolution\": \"unresolved\",\n  \"importanceRelation\": {\n    \"type\": \"relative\",\n    \"emphasizedFactors\": [\"mileage\"],\n    \"deemphasizedFactors\": [],\n    \"complete\": false,\n    \"evidenceText\": \"เลขไมล์สำคัญกว่านะ\",\n    \"reason\": \"User emphasizes mileage as more important but does not specify which other factor it outweighs, leaving the deemphasized side unidentified.\"\n  },\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": null,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-A-04",
+    "understoodAssertions": [
+      "importance relation incomplete"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": false,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-A-04",
+    "fieldUnderstanding": {
+      "expected": 1,
+      "understood": 1,
+      "matched": 1,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 1,
+      "expected": 1,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": false,
+      "reasons": [
+        "unsupported_clarification_target"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

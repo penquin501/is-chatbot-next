@@ -1,0 +1,22 @@
+{
+  "caseId": "LM-ADVISOR-002",
+  "task": "advisor",
+  "title": "เลือกผู้ประเมินราคาสำหรับความคุ้มค่า",
+  "status": "completed",
+  "latencyMs": 41721,
+  "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"single\",\n  \"specialists\": [\"valuation\"],\n  \"source\": \"explicit_user\",\n  \"offerResponse\": \"none\",\n  \"reason\": \"user explicitly requested price fairness assessment against the car set\"\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "specialist_selection",
+      "passed": true,
+      "detail": "actual=[\"valuation\"]"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

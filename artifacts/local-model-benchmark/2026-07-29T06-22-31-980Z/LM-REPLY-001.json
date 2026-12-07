@@ -1,0 +1,22 @@
+{
+  "caseId": "LM-REPLY-001",
+  "task": "sales_reply",
+  "title": "ถามเพียงหนึ่งข้อเมื่อข้อมูลยังไม่พอ",
+  "status": "completed",
+  "latencyMs": 19846,
+  "rawOutput": "ใช่เลยครับ รถสำหรับทำงานมักจะเน้นความน่าเชื่อถือและความสะดวกในการใช้งาน คุณอยากได้รถแบบไหนครับ? เช่น ซีดาน แฮทช์แบ็ก หรือปิกอัพ? ถ้าบอกได้ จะช่วยแนะนำให้ตรงกับความต้องการมากขึ้นนะครับ 😊",
+  "checks": [
+    {
+      "name": "question_limit",
+      "passed": false,
+      "detail": "actual=2, max=1"
+    },
+    {
+      "name": "question_behavior",
+      "passed": true,
+      "detail": "hasQuestion=true"
+    }
+  ],
+  "passed": false,
+  "error": null
+}

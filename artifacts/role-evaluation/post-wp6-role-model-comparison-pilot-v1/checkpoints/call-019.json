@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-sol:role-model-pilot-v1:INT-019:turn-1",
+  "candidateId": "openai-sol",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "call": {
+    "callId": "role-model-pilot-v1:INT-019:turn-1",
+    "itemId": "INT-019",
+    "task": "intent",
+    "runtimeRole": "intent",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "ผ่อนเดือนละเท่าไหร่"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "intent",
+    "runtimeRole": "intent",
+    "outputMode": "exact_label",
+    "temperature": 0,
+    "maxOutputTokens": 8
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "provider_failure",
+      "errorCode": "unsupported_value",
+      "errorStatus": 400
+    },
+    {
+      "attempt": 2,
+      "status": "provider_failure",
+      "errorCode": "unsupported_value",
+      "errorStatus": 400
+    }
+  ],
+  "result": {
+    "runId": "826635bd-5773-4df8-96e6-728facaad446",
+    "callId": "role-model-pilot-v1:INT-019:turn-1",
+    "itemId": "INT-019",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "runtimeRole": "intent",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-18T14:32:30.045Z",
+    "completedAt": "2026-11-18T14:32:30.922Z",
+    "latencyMs": 539,
+    "inputTokens": null,
+    "outputTokens": null,
+    "costThb": null,
+    "technicalStatus": "transport_failure",
+    "rawOutputRef": null,
+    "parsedOutput": null,
+    "deterministicChecks": [],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "technical_failure",
+    "decisionReasons": [
+      "transport_failure: unsupported_value"
+    ]
+  }
+}

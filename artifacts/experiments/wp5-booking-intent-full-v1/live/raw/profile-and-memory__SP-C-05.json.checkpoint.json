@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-full-runner-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-c-05-profile-and-memory",
+  "callId": "wp5-booking-intent-full-v1-sp-c-05-profile-and-memory__01",
+  "profileId": "SP-C-05",
+  "conditionId": "profile-and-memory",
+  "exposureId": "wp5-real-exposure-sp-c-05-2026-07-30T14:29:20.228Z",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "proposal": {
+      "contractVersion": "wp5-booking-intent-contract-v1",
+      "profileId": "SP-C-05",
+      "conditionId": "profile-and-memory",
+      "exposureId": "wp5-real-exposure-sp-c-05-2026-07-30T14:29:20.228Z",
+      "decisions": [
+        {
+          "vehicleId": "667d09f89324beb78f0614c2",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_transmission",
+            "must_have_brand",
+            "must_have_bodyType",
+            "price",
+            "mileage",
+            "rank_1",
+            "filter_status_eligible",
+            "title_TOYOTA YARIS E"
+          ],
+          "rationale": "ผ่านเงื่อนไขงบ เกียร์ออโต้ แบรนด์ และประเภทรถ ราคาและเลขไมล์เป็นข้อมูลที่ทราบ จึงเก็บไว้เปรียบเทียบต่อ"
+        },
+        {
+          "vehicleId": "6662927b200b804a740113cb",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_transmission",
+            "must_have_brand",
+            "must_have_bodyType",
+            "price",
+            "mileage",
+            "rank_2",
+            "filter_status_eligible",
+            "title_HONDA CITY S"
+          ],
+          "rationale": "ผ่านเงื่อนไขงบ เกียร์ออโต้ แบรนด์ และประเภทรถ ราคาและเลขไมล์เป็นข้อมูลที่ทราบ จึงเก็บไว้เปรียบเทียบต่อ"
+        },
+        {
+          "vehicleId": "66861d04ad9ebf257206f974",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_transmission",
+            "must_have_brand",
+            "must_have_bodyType",
+            "price",
+            "mileage",
+            "rank_3",
+            "filter_status_eligible",
+            "title_TOYOTA YARIS G"
+          ],
+          "rationale": "ผ่านเงื่อนไขงบ เกียร์ออโต้ แบรนด์ และประเภทรถ ราคาและเลขไมล์เป็นข้อมูลที่ทราบ จึงเก็บไว้เปรียบเทียบต่อ"
+        }
+      ]
+    },
+    "policy": {
+      "policyVersion": "wp5-booking-intent-policy-v1",
+      "accepted": true,
+      "issues": []
+    }
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T15:01:22.836Z",
+  "updatedAt": "2026-07-30T15:01:27.229Z"
+}

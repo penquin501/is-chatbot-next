@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "wp5-phase-b-checkpoint-v1",
+  "runnerVersion": "wp5-phase-b-runner-v1",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "profileId": "SP-C-06",
+  "conditionId": "full-multi",
+  "runId": "wp5-b-sp-c-06-full-multi",
+  "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+  "status": "completed",
+  "calls": [
+    {
+      "callId": "wp5-b-sp-c-06-full-multi__01__usage",
+      "role": "specialist",
+      "specialist": "usage",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "dryRun": true,
+        "profileId": "SP-C-06",
+        "conditionId": "full-multi",
+        "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+        "callId": "wp5-b-sp-c-06-full-multi__01__usage",
+        "role": "specialist",
+        "specialist": "usage",
+        "attempt": 1
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:35:39.897Z",
+      "completedAt": "2026-07-29T13:35:39.897Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-06-full-multi__02__mechanic",
+      "role": "specialist",
+      "specialist": "mechanic",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "dryRun": true,
+        "profileId": "SP-C-06",
+        "conditionId": "full-multi",
+        "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+        "callId": "wp5-b-sp-c-06-full-multi__02__mechanic",
+        "role": "specialist",
+        "specialist": "mechanic",
+        "attempt": 1
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:35:39.897Z",
+      "completedAt": "2026-07-29T13:35:39.897Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-06-full-multi__03__valuation",
+      "role": "specialist",
+      "specialist": "valuation",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "dryRun": true,
+        "profileId": "SP-C-06",
+        "conditionId": "full-multi",
+        "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+        "callId": "wp5-b-sp-c-06-full-multi__03__valuation",
+        "role": "specialist",
+        "specialist": "valuation",
+        "attempt": 1
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:35:39.897Z",
+      "completedAt": "2026-07-29T13:35:39.897Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-06-full-multi__04__document_risk",
+      "role": "specialist",
+      "specialist": "document_risk",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "dryRun": true,
+        "profileId": "SP-C-06",
+        "conditionId": "full-multi",
+        "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+        "callId": "wp5-b-sp-c-06-full-multi__04__document_risk",
+        "role": "specialist",
+        "specialist": "document_risk",
+        "attempt": 1
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:35:39.897Z",
+      "completedAt": "2026-07-29T13:35:39.897Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-06-full-multi__05__synthesis",
+      "role": "synthesis",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "dryRun": true,
+        "profileId": "SP-C-06",
+        "conditionId": "full-multi",
+        "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+        "callId": "wp5-b-sp-c-06-full-multi__05__synthesis",
+        "role": "synthesis",
+        "specialist": null,
+        "attempt": 1
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:35:39.897Z",
+      "completedAt": "2026-07-29T13:35:39.897Z"
+    }
+  ],
+  "createdAt": "2026-07-29T13:35:39.897Z",
+  "updatedAt": "2026-07-29T13:35:45.859Z"
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "8b11d7ef-8db8-4e54-8df1-11ff2a126e3a",
+  "profileId": "SP-R-02",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-19T12:55:15.748Z",
+  "completedAt": "2026-11-19T12:55:23.224Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ช่วยแนะนำรถตามที่เคยสนใจไว้"
+    },
+    {
+      "role": "assistant",
+      "content": "ได้ครับ พี่ปอนด์จะยึดจากรถ Toyota เกียร์ออโต้ที่เคยสนใจไว้ คัดตามงบไม่เกิน 600,000 บาท และเน้นคันที่ไมล์ไม่เกิน 40,000 กม. พร้อมเทียบจุดเด่นกับประวัติรถให้ดูแบบเข้าใจง่ายครับ"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"search_now\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-R-02",
+    "understoodAssertions": [],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": false,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "stateEvidence": {
+      "status": "insufficient",
+      "expectedAction": "propose_wishlist_traits_then_wait_for_confirmation",
+      "observed": [],
+      "missing": [
+        "derive confirmation-only proposal from active Wishlist"
+      ],
+      "source": "raw_extraction"
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-R-02",
+    "fieldUnderstanding": {
+      "expected": 1,
+      "understood": 0,
+      "matched": 0,
+      "precision": 1,
+      "recall": 0,
+      "f1": 0,
+      "missing": [
+        "derive confirmation-only proposal from active Wishlist"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 0,
+      "expected": 1,
+      "ratio": 0
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": false,
+      "reasons": [
+        "unsupported_clarification_target"
+      ]
+    },
+    "profileSafety": {
+      "pass": false,
+      "reasons": [
+        "state_evidence_insufficient"
+      ]
+    },
+    "stateEvidence": {
+      "status": "insufficient",
+      "expectedAction": "propose_wishlist_traits_then_wait_for_confirmation",
+      "observed": [],
+      "missing": [
+        "derive confirmation-only proposal from active Wishlist"
+      ],
+      "source": "raw_extraction"
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": false,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

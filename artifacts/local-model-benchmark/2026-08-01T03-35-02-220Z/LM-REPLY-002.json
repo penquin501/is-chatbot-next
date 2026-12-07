@@ -1,0 +1,27 @@
+{
+  "caseId": "LM-REPLY-002",
+  "task": "sales_reply",
+  "title": "ไม่ถามซ้ำเมื่อผู้ใช้ข้ามคำถาม",
+  "status": "completed",
+  "latencyMs": 36253,
+  "rawOutput": "เข้าใจครับ ถ้ามีข้อมูลเพิ่มเติมหรืออยากให้ช่วยค้นหาในส่วนไหน แจ้งได้ตลอดครับ",
+  "checks": [
+    {
+      "name": "forbidden_text_ต้องตอบ",
+      "passed": true,
+      "detail": "must not contain \"ต้องตอบ\""
+    },
+    {
+      "name": "forbidden_text_กรุณาระบุงบ",
+      "passed": true,
+      "detail": "must not contain \"กรุณาระบุงบ\""
+    },
+    {
+      "name": "question_behavior",
+      "passed": true,
+      "detail": "hasQuestion=false"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-a-03-no-personalization",
+  "profileId": "SP-A-03",
+  "conditionId": "no-personalization",
+  "exposureId": "wp5-real-exposure-sp-a-03-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-a-03-no-personalization",
+    "callId": "wp5-booking-intent-full-v1-sp-a-03-no-personalization__01",
+    "profileId": "SP-A-03",
+    "conditionId": "no-personalization",
+    "exposureId": "wp5-real-exposure-sp-a-03-2026-07-30T14:29:20.228Z",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-A-03",
+        "conditionId": "no-personalization",
+        "exposureId": "wp5-real-exposure-sp-a-03-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "decision": "interested",
+            "evidenceKeys": [
+              "inventory_eligibility",
+              "price",
+              "mileage"
+            ],
+            "rationale": "รถผ่านเกณฑ์แสดงผล และมีข้อมูลราคาและเลขไมล์ให้ใช้เปรียบเทียบต่อ"
+          },
+          {
+            "vehicleId": "6670ffae5aff0a819002b263",
+            "decision": "interested",
+            "evidenceKeys": [
+              "inventory_eligibility",
+              "price",
+              "mileage"
+            ],
+            "rationale": "รถผ่านเกณฑ์แสดงผล และมีข้อมูลราคาและเลขไมล์ให้ใช้เปรียบเทียบต่อ"
+          },
+          {
+            "vehicleId": "6662ce092939d2268008e383",
+            "decision": "interested",
+            "evidenceKeys": [
+              "inventory_eligibility",
+              "price",
+              "mileage"
+            ],
+            "rationale": "รถผ่านเกณฑ์แสดงผล และมีข้อมูลราคาและเลขไมล์ให้ใช้เปรียบเทียบต่อ"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T15:02:30.966Z",
+    "updatedAt": "2026-07-30T15:31:41.628Z"
+  },
+  "metrics": []
+}

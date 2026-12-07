@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "e0b14523-b7fa-420c-9cc9-8a5d2814e954",
+  "profileId": "SP-S-03",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-07-29T12:21:45.205Z",
+  "completedAt": "2026-07-29T12:21:50.622Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากได้ Honda งบไม่เกิน 600,000 บาท ราคาและเลขไมล์สำคัญเท่ากัน"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"changes\":[{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":600000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 600,000 บาท\",\"reason\":\"ผู้ใช้กำหนดงบประมาณสูงสุดไม่เกิน 600,000 บาท\"},{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"Honda\"],\"source\":\"explicit\",\"evidenceText\":\"อยากได้ Honda\",\"reason\":\"ผู้ใช้ระบุแบรนด์ที่ต้องการ\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":[{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"equal\"},{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"equal\"}],\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุว่าราคาและเลขไมล์มีความสำคัญเท่ากัน\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุว่าราคามีความสำคัญเท่ากับเลขไมล์\"},{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์มีความสำคัญเท่ากับราคา\"}],\"importanceResolution\":\"equal\",\"importanceRelation\":{\"type\":\"equal\",\"emphasizedFactors\":[\"ราคา\",\"เลขไมล์\"],\"deemphasizedFactors\":[],\"complete\":true,\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุความสำคัญของราคาและเลขไมล์ว่าเท่ากัน\"},\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":600000,\"preferredBrands\":[\"Honda\"],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-03",
+    "understoodAssertions": [
+      "brand=honda",
+      "budgetMax=600000",
+      "price=mileage equal importance"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-03",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

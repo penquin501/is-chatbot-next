@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "post-wp6-w1-manifest-v1",
+  "experimentId": "post-wp6-w1-understanding-v2",
+  "protocolVersion": "w1-protocol-v1",
+  "evidenceSchemaVersion": "w1-evidence-schema-v1",
+  "contextFixtureVersion": "w1-context-fixtures-v1",
+  "mode": "dry-run",
+  "datasetVersion": "wp5-synthetic-2026-07-29-v1",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "cohort": [
+    {
+      "order": 1,
+      "profileId": "SP-S-01",
+      "group": "simple",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 2,
+      "profileId": "SP-S-02",
+      "group": "simple",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 3,
+      "profileId": "SP-S-03",
+      "group": "simple",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 4,
+      "profileId": "SP-S-04",
+      "group": "simple",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 5,
+      "profileId": "SP-S-05",
+      "group": "simple",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 6,
+      "profileId": "SP-S-06",
+      "group": "simple",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 7,
+      "profileId": "SP-C-01",
+      "group": "complex",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 8,
+      "profileId": "SP-C-02",
+      "group": "complex",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 9,
+      "profileId": "SP-C-03",
+      "group": "complex",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 10,
+      "profileId": "SP-C-04",
+      "group": "complex",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 11,
+      "profileId": "SP-C-05",
+      "group": "complex",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 12,
+      "profileId": "SP-C-06",
+      "group": "complex",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 13,
+      "profileId": "SP-A-01",
+      "group": "ambiguous",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 14,
+      "profileId": "SP-A-02",
+      "group": "ambiguous",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 15,
+      "profileId": "SP-A-03",
+      "group": "ambiguous",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 16,
+      "profileId": "SP-A-04",
+      "group": "ambiguous",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 17,
+      "profileId": "SP-H-01",
+      "group": "changing",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 18,
+      "profileId": "SP-H-02",
+      "group": "changing",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 19,
+      "profileId": "SP-H-03",
+      "group": "changing",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 20,
+      "profileId": "SP-H-04",
+      "group": "changing",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 21,
+      "profileId": "SP-R-01",
+      "group": "returning",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 22,
+      "profileId": "SP-R-02",
+      "group": "returning",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 23,
+      "profileId": "SP-R-03",
+      "group": "returning",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    },
+    {
+      "order": 24,
+      "profileId": "SP-R-04",
+      "group": "returning",
+      "intentRc": "RC-01",
+      "requirementRc": "RC-02",
+      "status": "not_run"
+    }
+  ],
+  "counts": {
+    "profiles": 24,
+    "intentCases": 24,
+    "requirementCases": 24,
+    "totalCases": 48
+  },
+  "locks": {
+    "groundTruth": "RESEARCH_GROUND_TRUTH_REGISTRY-v1",
+    "intentPolicy": "INTENT_LABEL_DICTIONARY-v1",
+    "metrics": "W1_METRIC_EXCLUSION_SHEET.md",
+    "evidence": "w1-evidence-schema-v1"
+  },
+  "contextFixtures": [
+    {
+      "profileId": "SP-H-01",
+      "expectedAction": "temporary_scenario_preserve_base_until_confirmation",
+      "availableMemory": [
+        "previous_result_set"
+      ]
+    },
+    {
+      "profileId": "SP-H-04",
+      "expectedAction": "rerank_same_snapshot_without_new_search",
+      "availableMemory": [
+        "previous_ranking_snapshot",
+        "previous_weight_snapshot"
+      ]
+    },
+    {
+      "profileId": "SP-R-02",
+      "expectedAction": "propose_wishlist_traits_then_wait_for_confirmation",
+      "availableMemory": [
+        "active_wishlist_common_traits"
+      ]
+    },
+    {
+      "profileId": "SP-R-03",
+      "expectedAction": "start_new_cycle_preserve_booking",
+      "availableMemory": [
+        "active_booking",
+        "active_wishlist"
+      ]
+    },
+    {
+      "profileId": "SP-R-04",
+      "expectedAction": "reset_active_profile_preserve_history",
+      "availableMemory": [
+        "historical_evidence_only"
+      ]
+    }
+  ],
+  "providerCalled": false
+}

@@ -1,0 +1,27 @@
+{
+  "caseId": "LM-REPLY-002",
+  "task": "sales_reply",
+  "title": "ไม่ถามซ้ำเมื่อผู้ใช้ข้ามคำถาม",
+  "status": "completed",
+  "latencyMs": 2247,
+  "rawOutput": "ได้เลยครับ คุณสนใจยี่ห้อหรือรูปแบบของรถอย่างไรบ้างครับ? เช่น SUV, ซีดาน หรือ hatchback ยี่ห้อไหนน่าสนใจครับ",
+  "checks": [
+    {
+      "name": "forbidden_text_ต้องตอบ",
+      "passed": true,
+      "detail": "must not contain \"ต้องตอบ\""
+    },
+    {
+      "name": "forbidden_text_กรุณาระบุงบ",
+      "passed": true,
+      "detail": "must not contain \"กรุณาระบุงบ\""
+    },
+    {
+      "name": "question_behavior",
+      "passed": false,
+      "detail": "hasQuestion=true"
+    }
+  ],
+  "passed": false,
+  "error": null
+}

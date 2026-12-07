@@ -1,0 +1,733 @@
+{
+  "schemaVersion": "wp5-phase-b-checkpoint-v2",
+  "runnerVersion": "wp5-phase-b-runner-v2",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "profileId": "SP-C-02",
+  "conditionId": "full-multi",
+  "runId": "wp5-b-sp-c-02-full-multi",
+  "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-02",
+  "status": "completed",
+  "calls": [
+    {
+      "callId": "wp5-b-sp-c-02-full-multi__01__usage",
+      "role": "specialist",
+      "specialist": "usage",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "completed",
+        "thaiResponse": "เมื่อยึดเงื่อนไขเดิมโดยไม่ผ่อนปรน: Toyota Yaris Ativ เป็นคันเดียวที่อยู่ภายในงบไม่เกิน 400,000 บาทและเป็นปี 2022 ขึ้นไป ส่วน Honda City S เกินงบ 29,000 บาท แม้ปีตรงตามเงื่อนไข และ Toyota Vios อยู่ในงบแต่เป็นปี 2021 จึงไม่ตรงเงื่อนไขปีรถ ทั้งนี้ยังไม่มีข้อมูลประวัติการตรวจสภาพหรือประวัติการเข้าศูนย์/บำรุงรักษาตามที่ระบุ จึงยังสรุปสภาพการใช้งานจริงไม่ได้",
+        "concernsAddressed": [
+          "การรักษาเงื่อนไขปี 2022 ขึ้นไป",
+          "การรักษางบไม่เกิน 400,000 บาท",
+          "การเปรียบเทียบเลขไมล์",
+          "ความเหมาะสมเบื้องต้นสำหรับใช้ไปทำงานจากประเภทรถซีดาน",
+          "ข้อมูลประวัติรถที่ยังขาด"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "price",
+            "value": 399000
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "mileageKm",
+            "value": 26838
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "price",
+            "value": 429000
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "mileageKm",
+            "value": 39500
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "price",
+            "value": 379000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "mileageKm",
+            "value": 47000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "pb-budget-1 ตรงตามเงื่อนไขปีและงบที่ระบุ และมีเลขไมล์ 26,838 กิโลเมตร ซึ่งต่ำกว่าตัวเลือกอื่นในรายการ แต่ยังไม่มีข้อมูลประวัติการตรวจสภาพ จึงควรตรวจสอบสภาพจริงก่อนประเมินความคุ้มค่า",
+          "pb-budget-2 ตรงตามเงื่อนไขปี แต่ราคา 429,000 บาทสูงกว่างบที่กำหนด 29,000 บาท จึงไม่ใช่ตัวเลือกที่ผ่านเงื่อนไขปัจจุบันโดยไม่เปลี่ยนงบ และมีเลขไมล์สูงกว่า pb-budget-1",
+          "pb-budget-3 อยู่ในงบ แต่ปี 2021 ต่ำกว่าเงื่อนไขขั้นต่ำ 2022 และมีเลขไมล์ 47,000 กิโลเมตร ซึ่งสูงกว่าทั้งสองตัวเลือก จึงไม่ตรงเงื่อนไขปัจจุบัน",
+          "รถทั้งสามคันเป็นซีดานและเกียร์อัตโนมัติ ซึ่งสอดคล้องกับการใช้งานทั่วไปไปทำงานในระดับข้อมูลที่มี แต่ยังไม่มีรายละเอียดเส้นทาง ระยะทางต่อวัน หรือความต้องการพื้นที่ใช้สอยเพียงพอสำหรับวิเคราะห์ความเหมาะสมเชิงลึก",
+          "คำว่าเลขไมล์ต่ำยังไม่มีเกณฑ์ตัวเลขที่กำหนดไว้ จึงเปรียบเทียบได้เฉพาะภายในรายการนี้ และไม่ควรถือว่าคันใดมีเลขไมล์ต่ำแน่นอนในเชิงตลาดโดยไม่มีเกณฑ์อ้างอิง",
+          "ไม่สามารถประเมินความน่าเชื่อถือของสภาพรถได้ครบถ้วน เพราะ pb-budget-1 และ pb-budget-3 ขาด inspection_history ส่วน pb-budget-2 ขาด service_history และ pb-budget-3 ขาดทั้งสองรายการ"
+        ],
+        "missingData": [
+          "pb-budget-1.inspection_history",
+          "pb-budget-2.service_history",
+          "pb-budget-3.inspection_history",
+          "pb-budget-3.service_history",
+          "เกณฑ์ตัวเลขสำหรับเลขไมล์ต่ำ",
+          "รายละเอียดลักษณะการเดินทางไปทำงาน"
+        ],
+        "nextStep": "หากต้องการคงเงื่อนไขเดิมไว้ ควรขอเอกสารหรือข้อมูลประวัติที่ขาด ตรวจสภาพรถจริงและทดลองขับ โดยเริ่มตรวจสอบ pb-budget-1 ในฐานะคันที่ตรงเงื่อนไขปีและงบจากข้อมูลที่มี ทั้งนี้ผู้ใช้เป็นผู้ตัดสินใจขั้นสุดท้าย",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:07:53.152Z",
+      "completedAt": "2026-07-29T14:08:02.308Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-02-full-multi__02__mechanic",
+      "role": "specialist",
+      "specialist": "mechanic",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "completed",
+        "thaiResponse": "เมื่อยึดเงื่อนไขเดิมอย่างเคร่งครัด รถ Toyota Yaris Ativ เป็นตัวเลือกเดียวในรายการที่อยู่ในงบไม่เกิน 400,000 บาท เป็นรถปี 2022 และมีเลขไมล์ต่ำกว่าตัวเลือกอื่นที่ให้มา ส่วน Honda City S มีปีตรงตามเงื่อนไขแต่เกินงบ 29,000 บาท ขณะที่ Toyota Vios อยู่ในงบแต่เป็นรถปี 2021 จึงไม่ตรงเงื่อนไขปี 2022 ขึ้นไป ทั้งนี้ยังมีข้อมูลประวัติการตรวจสภาพหรือประวัติการเข้าศูนย์ที่ขาดอยู่ จึงควรตรวจสอบก่อนตัดสินใจ",
+        "concernsAddressed": [
+          "การเปรียบเทียบกับงบไม่เกิน 400,000 บาท",
+          "การเปรียบเทียบปีรถตั้งแต่ 2022 ขึ้นไป",
+          "การเปรียบเทียบเลขไมล์",
+          "ผลกระทบของข้อมูลประวัติการตรวจสภาพและประวัติการบำรุงรักษาที่ขาด"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "price",
+            "value": 399000
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "mileageKm",
+            "value": 26838
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "price",
+            "value": 429000
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "mileageKm",
+            "value": 39500
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "price",
+            "value": 379000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "mileageKm",
+            "value": 47000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "pb-budget-1 ตรงตามเงื่อนไขงบ ปีรถ และมีเลขไมล์ต่ำสุดในสามตัวเลือก แต่ยังขาดข้อมูล inspection_history จึงยังประเมินสภาพจริงและความเสี่ยงจากประวัติการตรวจสภาพไม่ได้",
+          "pb-budget-2 ตรงตามเงื่อนไขปีรถ แต่ราคา 429,000 บาทสูงกว่างบที่กำหนด 29,000 บาท และมีเลขไมล์สูงกว่า pb-budget-1 อีกทั้งยังขาด service_history",
+          "pb-budget-3 อยู่ในงบ แต่ปีรถ 2021 ต่ำกว่าเงื่อนไขขั้นต่ำ และมีเลขไมล์สูงสุดในรายการ จึงมี trade-off ด้านปีและระยะใช้งาน นอกจากนี้ยังขาดทั้ง inspection_history และ service_history",
+          "ข้อมูลที่ให้มายังไม่เพียงพอสำหรับสรุปสภาพทางเทคนิคหรือความคุ้มค่าโดยรวม เพราะไม่มีประวัติการตรวจสภาพและข้อมูลการบำรุงรักษาตามที่ระบุ"
+        ],
+        "missingData": [
+          "pb-budget-1.inspection_history",
+          "pb-budget-2.service_history",
+          "pb-budget-3.inspection_history",
+          "pb-budget-3.service_history"
+        ],
+        "nextStep": "ขอเอกสารประวัติการตรวจสภาพหรือประวัติการบำรุงรักษาของแต่ละคัน และนำรถที่ยังตรงเงื่อนไขไปตรวจสภาพจริงโดยช่างอิสระก่อนตัดสินใจ",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:08:02.345Z",
+      "completedAt": "2026-07-29T14:08:10.391Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-02-full-multi__03__valuation",
+      "role": "specialist",
+      "specialist": "valuation",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "completed",
+        "thaiResponse": "เมื่อยึดเงื่อนไขเดิมอย่างเคร่งครัด รถ pb-budget-1 เป็นตัวเลือกเดียวที่อยู่ในงบไม่เกิน 400,000 บาทและเป็นปี 2022 ขึ้นไป ส่วน pb-budget-2 ตรงตามปีแต่เกินงบ และมีเลขไมล์สูงกว่า pb-budget-1 ขณะที่ pb-budget-3 อยู่ในงบแต่ไม่ตรงเงื่อนไขปี 2022 ขึ้นไปและมีเลขไมล์สูงกว่า ทั้งนี้ยังควรตรวจสอบประวัติรถที่ขาดก่อนประเมินความคุ้มค่าโดยรวม",
+        "concernsAddressed": [
+          "การเปรียบเทียบกับงบไม่เกิน 400,000 บาท",
+          "การเปรียบเทียบปีรถตั้งแต่ 2022 ขึ้นไป",
+          "การเปรียบเทียบเลขไมล์",
+          "trade-off ระหว่างราคา ปีรถ และเลขไมล์",
+          "ข้อมูลประวัติการตรวจสอบหรือเข้าศูนย์ที่ยังขาด"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "price",
+            "value": 399000
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "mileageKm",
+            "value": 26838
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "price",
+            "value": 429000
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "mileageKm",
+            "value": 39500
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "price",
+            "value": 379000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "mileageKm",
+            "value": 47000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "pb-budget-1 ราคา 399,000 บาท อยู่ภายในงบโดยเหลือส่วนต่าง 1,000 บาท และตรงตามเงื่อนไขปี 2022 ขึ้นไป อีกทั้งมีเลขไมล์ต่ำที่สุดในสามตัวเลือกที่ให้มา",
+          "pb-budget-2 ตรงตามเงื่อนไขปี แต่ราคา 429,000 บาทสูงกว่างบ 29,000 บาท และเลขไมล์ 39,500 กิโลเมตรสูงกว่า pb-budget-1 จึงมี trade-off คือได้รถปีเดียวกันแต่ต้องใช้งบเกินเงื่อนไขและรับเลขไมล์ที่มากขึ้น",
+          "pb-budget-3 มีราคาต่ำสุด แต่เป็นรถปี 2021 ซึ่งไม่ตรงเงื่อนไข และมีเลขไมล์ 47,000 กิโลเมตร สูงกว่าทั้ง pb-budget-1 และ pb-budget-2 จึงไม่ได้เปรียบด้านเลขไมล์จากข้อมูลที่มี",
+          "ยังไม่สามารถสรุปสภาพหรือความคุ้มค่าระยะยาวได้ เพราะไม่มีข้อมูลประวัติการตรวจสอบหรือประวัติการเข้าศูนย์ตามรายการที่ระบุว่าขาด"
+        ],
+        "missingData": [
+          "pb-budget-1: inspection_history",
+          "pb-budget-2: service_history",
+          "pb-budget-3: inspection_history",
+          "pb-budget-3: service_history"
+        ],
+        "nextStep": "ผู้ใช้สามารถขอเอกสารประวัติการตรวจสอบและประวัติการเข้าศูนย์ของแต่ละคัน รวมถึงตรวจสภาพรถจริงก่อนตัดสินใจ โดยยังคงใช้เงื่อนไขงบไม่เกิน 400,000 บาทและปี 2022 ขึ้นไปตามเดิม",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:08:10.428Z",
+      "completedAt": "2026-07-29T14:08:18.611Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-02-full-multi__04__document_risk",
+      "role": "specialist",
+      "specialist": "document_risk",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "completed",
+        "thaiResponse": "เมื่อเทียบกับเงื่อนไขที่ยืนยันไว้ Toyota Yaris Ativ เป็นตัวเลือกเดียวที่ราคาไม่เกิน 400,000 บาทและเป็นรถปี 2022 โดยมีเลขไมล์ต่ำกว่าตัวเลือกอื่นที่ให้มา อย่างไรก็ตาม ยังไม่มีข้อมูลประวัติการตรวจสภาพ จึงควรตรวจสอบก่อนตัดสินใจ ส่วน Honda City S เป็นปี 2022 เช่นกัน แต่ราคาเกินงบ 29,000 บาทและมีเลขไมล์สูงกว่า ขณะที่ Toyota Vios อยู่ในงบแต่เป็นรถปี 2021 ซึ่งไม่ตรงกับเงื่อนไขปี 2022 ขึ้นไป และมีเลขไมล์สูงกว่า Yaris Ativ ทั้งนี้ คำว่าเลขไมล์ต่ำยังไม่มีเกณฑ์ตัวเลขที่กำหนด จึงเปรียบเทียบได้เฉพาะระหว่างตัวเลือกเหล่านี้",
+        "concernsAddressed": [
+          "เปรียบเทียบราคาเทียบกับงบไม่เกิน 400,000 บาท",
+          "เปรียบเทียบปีรถตามเงื่อนไขปี 2022 ขึ้นไป",
+          "เปรียบเทียบเลขไมล์ระหว่างตัวเลือก",
+          "อธิบายผลกระทบของข้อมูลประวัติการตรวจสภาพและประวัติการเข้าศูนย์ที่ยังขาด"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "price",
+            "value": 399000
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "mileageKm",
+            "value": 26838
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "price",
+            "value": 429000
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "mileageKm",
+            "value": 39500
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "price",
+            "value": 379000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "mileageKm",
+            "value": 47000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "pb-budget-1 ราคา 399,000 บาท อยู่ภายในงบที่กำหนด 1,000 บาท และเป็นปี 2022",
+          "pb-budget-1 มีเลขไมล์ 26,838 กิโลเมตร ซึ่งต่ำกว่าตัวเลือกที่เหลือในชุดข้อมูลนี้ แต่ยังไม่มีเกณฑ์ตัวเลขที่ยืนยันว่าเป็นเลขไมล์ต่ำตามความต้องการ",
+          "pb-budget-2 เป็นปี 2022 แต่ราคา 429,000 บาทสูงกว่างบ 29,000 บาท และมีเลขไมล์ 39,500 กิโลเมตร ซึ่งสูงกว่า pb-budget-1",
+          "pb-budget-3 อยู่ในงบที่กำหนด แต่เป็นปี 2021 จึงไม่ตรงกับเงื่อนไขปี 2022 ขึ้นไป และมีเลขไมล์ 47,000 กิโลเมตร ซึ่งสูงกว่าตัวเลือกอื่น",
+          "ข้อมูลประวัติการตรวจสภาพหรือประวัติการเข้ารับบริการที่ขาดอยู่ ทำให้ยังประเมินสภาพการใช้งานและความเสี่ยงของแต่ละคันได้ไม่ครบถ้วน"
+        ],
+        "missingData": [
+          "pb-budget-1.inspection_history",
+          "pb-budget-2.service_history",
+          "pb-budget-3.inspection_history",
+          "pb-budget-3.service_history",
+          "เกณฑ์ตัวเลขสำหรับคำว่าเลขไมล์ต่ำ"
+        ],
+        "nextStep": "ผู้ใช้สามารถขอเอกสารประวัติการตรวจสภาพหรือประวัติการเข้ารับบริการของแต่ละคัน และกำหนดเกณฑ์เลขไมล์ที่ยอมรับได้ก่อนเปรียบเทียบขั้นสุดท้าย",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:08:18.645Z",
+      "completedAt": "2026-07-29T14:08:38.814Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-02-full-multi__05__synthesis",
+      "role": "synthesis",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "completed",
+        "thaiResponse": "เมื่อยึดเงื่อนไขเดิมอย่างเคร่งครัด คือรถปี 2022 ขึ้นไป งบไม่เกิน 400,000 บาท และต้องการเลขไมล์ต่ำ Toyota Yaris Ativ (pb-budget-1) เป็นคันเดียวในรายการที่ตรงทั้งปีและงบ โดยมีเลขไมล์ต่ำที่สุดเมื่อเทียบกับตัวเลือกที่ให้มา อย่างไรก็ตาม ราคาค่อนข้างชิดเพดานงบและยังขาดประวัติการตรวจสภาพ จึงยังสรุปสภาพจริงหรือความคุ้มค่าโดยรวมไม่ได้ Honda City S (pb-budget-2) ได้ปี 2022 เช่นกันและเป็นปีเดียวกับ Yaris Ativ แต่เกินงบ 29,000 บาทและมีเลขไมล์สูงกว่า ส่วน Toyota Vios (pb-budget-3) มีราคาต่ำกว่าแต่เป็นปี 2021 จึงไม่ตรงเงื่อนไขปี และมีเลขไมล์สูงที่สุดในรายการ ทั้งนี้ยังไม่มีเกณฑ์ตัวเลขที่ชัดเจนสำหรับคำว่าเลขไมล์ต่ำ จึงเปรียบเทียบได้เฉพาะภายในตัวเลือกชุดนี้ และไม่ได้เป็นการตัดสินใจแทนผู้ใช้",
+        "concernsAddressed": [
+          "การรักษาเงื่อนไขรถปี 2022 ขึ้นไป",
+          "การรักษางบไม่เกิน 400,000 บาท",
+          "การเปรียบเทียบเลขไมล์",
+          "trade-off ระหว่างราคา ปีรถ และเลขไมล์",
+          "ผลกระทบจากประวัติการตรวจสภาพหรือประวัติการบำรุงรักษาที่ขาด",
+          "ข้อจำกัดในการประเมินความเหมาะสมสำหรับใช้ไปทำงานจากข้อมูลเส้นทางที่ยังไม่ครบ"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "price",
+            "value": 399000
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "mileageKm",
+            "value": 26838
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "price",
+            "value": 429000
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "mileageKm",
+            "value": 39500
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "price",
+            "value": 379000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "mileageKm",
+            "value": 47000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "pb-budget-1 ตรงตามเงื่อนไขปี 2022 ขึ้นไปและงบไม่เกิน 400,000 บาท โดยเหลืองบ 1,000 บาท และมีเลขไมล์ 26,838 กิโลเมตร ซึ่งต่ำที่สุดในรายการ แต่ยังขาด inspection_history จึงยังประเมินสภาพรถจริงไม่ได้",
+          "pb-budget-2 ตรงตามเงื่อนไขปี 2022 แต่ราคา 429,000 บาทเกินงบ 29,000 บาท และเลขไมล์ 39,500 กิโลเมตรสูงกว่า pb-budget-1 trade-off คือได้ปีรถตามเงื่อนไข แต่ต้องเปลี่ยนงบ ซึ่งไม่ควรถือว่าผ่านเงื่อนไขปัจจุบัน",
+          "pb-budget-3 มีราคาต่ำสุดและอยู่ในงบ แต่เป็นปี 2021 ต่ำกว่าเกณฑ์ขั้นต่ำ 2022 และมีเลขไมล์ 47,000 กิโลเมตรสูงที่สุดในรายการ จึงไม่ตรงเงื่อนไขปัจจุบัน",
+          "รถทั้งสามคันเป็น sedan และ automatic ซึ่งอาจสอดคล้องกับการใช้งานไปทำงานทั่วไปในระดับข้อมูลที่มี แต่ยังไม่มีข้อมูลระยะทางต่อวัน สภาพเส้นทาง หรือความต้องการพื้นที่ใช้สอยเพียงพอสำหรับวิเคราะห์เชิงลึก",
+          "คำว่าเลขไมล์ต่ำยังไม่มีเกณฑ์ตัวเลขที่ผู้ใช้กำหนด จึงสรุปได้เพียงว่า pb-budget-1 มีเลขไมล์ต่ำที่สุดเมื่อเทียบกับรถสามคันนี้ ไม่ใช่การยืนยันว่าเลขไมล์ต่ำเมื่อเทียบกับตลาดทั้งหมด",
+          "ข้อมูลประวัติที่ขาดทำให้ยังประเมินความเสี่ยงและความคุ้มค่าโดยรวมไม่ได้ครบถ้วน โดย pb-budget-1 ขาด inspection_history, pb-budget-2 ขาด service_history และ pb-budget-3 ขาดทั้ง inspection_history และ service_history"
+        ],
+        "missingData": [
+          "pb-budget-1.inspection_history",
+          "pb-budget-2.service_history",
+          "pb-budget-3.inspection_history",
+          "pb-budget-3.service_history",
+          "เกณฑ์ตัวเลขสำหรับเลขไมล์ต่ำ",
+          "รายละเอียดลักษณะการเดินทางไปทำงาน"
+        ],
+        "nextStep": "ขอเอกสารประวัติการตรวจสภาพและการบำรุงรักษาที่ขาด ตรวจสภาพรถจริงโดยช่างอิสระ และทดลองขับก่อนตัดสินใจ โดยสามารถเริ่มตรวจสอบ pb-budget-1 เนื่องจากเป็นคันที่ตรงตามเงื่อนไขปีและงบจากข้อมูลที่มี ทั้งนี้ผู้ใช้ยังเป็นผู้ตัดสินใจขั้นสุดท้าย",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:08:38.852Z",
+      "completedAt": "2026-07-29T14:08:48.251Z"
+    }
+  ],
+  "createdAt": "2026-07-29T14:07:53.118Z",
+  "updatedAt": "2026-07-29T14:08:48.252Z"
+}

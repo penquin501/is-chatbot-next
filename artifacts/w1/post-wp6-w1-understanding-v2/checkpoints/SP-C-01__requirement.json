@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "db3acce3-1414-4bff-94b1-68fb0fb353b1",
+  "profileId": "SP-C-01",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-19T12:52:55.663Z",
+  "completedAt": "2026-11-19T12:53:06.380Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง อยากได้รถขึ้นลงง่าย ใส่ของได้ งบไม่เกิน 800,000"
+    },
+    {
+      "role": "assistant",
+      "content": "ถ้าเน้นขึ้นลงง่ายและใส่ของได้ พี่มองทรง SUV หรือ MPV ไว้ก่อนครับ อยากเอนเอียงไปทางทรงไหน หรือมีแบรนด์ที่ชอบเป็นพิเศษไหมครับ?"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":800000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 800,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 800,000 บาท\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"มีเด็กและผู้สูงอายุในบ้าน\",\"source\":\"explicit\",\"evidenceText\":\"บ้านมีเด็กกับผู้สูงอายุ\",\"reason\":\"ระบุลักษณะผู้โดยสารในบ้าน\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ใช้รับส่งทุกวัน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้รับส่งทุกวัน\",\"reason\":\"ระบุการใช้งานประจำวัน\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ออกต่างจังหวัดเดือนละสองครั้ง\",\"source\":\"explicit\",\"evidenceText\":\"ออกต่างจังหวัดเดือนละสองครั้ง\",\"reason\":\"ระบุการเดินทางต่างจังหวัดเดือนละสองครั้ง\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ขึ้นลงง่าย\",\"rawWeight\":null,\"importance\":\"unclear\"},\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถขึ้นลงง่าย\",\"reason\":\"ผู้ใช้ต้องการรถที่ขึ้นลงง่าย แต่ไม่ได้ระบุระดับความสำคัญเมื่อเทียบกับปัจจัยอื่น\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ใส่ของได้\",\"rawWeight\":null,\"importance\":\"unclear\"},\"source\":\"explicit\",\"evidenceText\":\"ใส่ของได้\",\"reason\":\"ผู้ใช้ต้องการรถที่บรรทุกของได้ แต่ไม่ได้ระบุระดับความสำคัญเมื่อเทียบกับปัจจัยอื่น\"}],\"usageContext\":[{\"value\":\"มีเด็กและผู้สูงอายุในบ้าน\",\"source\":\"explicit\",\"evidenceText\":\"บ้านมีเด็กกับผู้สูงอายุ\",\"reason\":\"ระบุลักษณะผู้โดยสารในบ้าน\"},{\"value\":\"ใช้รับส่งทุกวัน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้รับส่งทุกวัน\",\"reason\":\"ระบุการใช้งานประจำวัน\"},{\"value\":\"ออกต่างจังหวัดเดือนละสองครั้ง\",\"source\":\"explicit\",\"evidenceText\":\"ออกต่างจังหวัดเดือนละสองครั้ง\",\"reason\":\"ระบุการเดินทางต่างจังหวัดเดือนละสองครั้ง\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ขึ้นลงง่าย\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถขึ้นลงง่าย\",\"reason\":\"ผู้ใช้ต้องการรถที่ขึ้นลงง่าย แต่ไม่ได้จัดลำดับความสำคัญ\"},{\"factor\":\"ใส่ของได้\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ใส่ของได้\",\"reason\":\"ผู้ใช้ต้องการรถที่ใส่ของได้ แต่ไม่ได้จัดลำดับความสำคัญ\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":800000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-01",
+    "understoodAssertions": [
+      "budgetMax=800000",
+      "usageContext=family+long-distance",
+      "accessibility and cargo preferences"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": false,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-01",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": false,
+      "reasons": [
+        "unsupported_clarification_target"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "stateEvidence": {
+      "status": "not_applicable",
+      "expectedAction": "no_stateful_context",
+      "observed": [],
+      "missing": [],
+      "source": "not_applicable"
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

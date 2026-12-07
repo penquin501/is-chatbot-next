@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "w1-baseline-real-chat-comparison-v1",
+  "generatedAt": "2026-11-17T14:10:07.610Z",
+  "baselineSource": "artifacts/w1/post-wp6-w1-understanding-v1/failure-taxonomy.json",
+  "baselineEvidenceSource": "artifacts/w1/post-wp6-w1-understanding-v1/rc-evidence-package.json",
+  "realChatSource": [
+    "docs/PROJECT_TRACKER.md#POST-WP6-REAL-CHAT-EVIDENCE-REVIEW-2026-11-16",
+    "docs/SESSION_HANDOFF.md#Latest-Handoff--Persisted-real-chat-evidence-reviewed-16-November-2026"
+  ],
+  "realChatSummary": {
+    "sessions": 15,
+    "messages": 146,
+    "changeTurns": 7,
+    "continueContextTurns": 7,
+    "bookingRelatedTurns": 2,
+    "permissiveTransmissionTurns": 1
+  },
+  "decisions": [
+    {
+      "baselineCategory": "model_quality_gap",
+      "baselineCases": [
+        "SP-R-04 intent reset failure"
+      ],
+      "realChatPattern": "A new-search request could fall back to ordinary search text.",
+      "decision": "reproduced_pattern",
+      "evidenceStrength": "direct thematic match",
+      "action": "prepare a narrowly scoped reset/new-search fix proposal; do not rerun yet",
+      "limitation": "Real-chat review does not provide the W1 per-turn ground-truth label or a full metric denominator."
+    },
+    {
+      "baselineCategory": "model_quality_gap",
+      "baselineCases": [
+        "SP-S-04 requirement",
+        "SP-C-02 requirement",
+        "SP-C-06 requirement"
+      ],
+      "realChatPattern": "Seven change turns and repeated/stale search-context behavior were observed.",
+      "decision": "related_but_insufficient",
+      "evidenceStrength": "indirect pattern match",
+      "action": "collect targeted field-level runtime evidence before proposing a model/profile fix",
+      "limitation": "No real-chat ground truth, expected field set or observed field comparison is available for these turns."
+    },
+    {
+      "baselineCategory": "clarification_contract_gap",
+      "baselineCases": [
+        "SP-C-01",
+        "SP-A-03",
+        "SP-A-04",
+        "SP-H-03"
+      ],
+      "realChatPattern": "Seven continue-context turns were observed across two sessions.",
+      "decision": "related_but_insufficient",
+      "evidenceStrength": "indirect pattern match",
+      "action": "define a small live clarification evidence pack before changing prompts or routing",
+      "limitation": "The review does not establish whether each response asked the correct clarification or silently inferred a value."
+    },
+    {
+      "baselineCategory": "insufficient_state_evidence",
+      "baselineCases": [
+        "SP-H-01",
+        "SP-R-02",
+        "SP-R-03",
+        "SP-R-04"
+      ],
+      "realChatPattern": "Persisted history contains change and continue-context behavior.",
+      "decision": "stateful_scenario_confirmed_not_quality_failure",
+      "evidenceStrength": "context confirmed; failure not proven",
+      "action": "use real-chat cases to design state-aware evidence, not to mark the baseline model failure as reproduced",
+      "limitation": "Real-chat history shows the scenario exists but does not prove the exact state transition failed."
+    },
+    {
+      "baselineCategory": "not_in_w1_failure_taxonomy",
+      "baselineCases": [],
+      "realChatPattern": "Natural-language booking requests did not enter the booking flow; two booking-related turns were observed.",
+      "decision": "separate_real_chat_issue",
+      "evidenceStrength": "direct runtime diagnosis",
+      "action": "keep separate from RC-01/RC-02; local booking integration was implemented and verified separately",
+      "limitation": "This is a product integration boundary, not an RC-01/RC-02 baseline quality result or verified sale."
+    },
+    {
+      "baselineCategory": "not_in_w1_failure_taxonomy",
+      "baselineCases": [],
+      "realChatPattern": "One permissive-transmission turn was treated as unresolved.",
+      "decision": "new_issue_needs_targeted_case",
+      "evidenceStrength": "single observed turn",
+      "action": "add a targeted clarification/permissive-language case only after PO approves the fix scope",
+      "limitation": "One real-chat turn cannot establish a product-wide rate or quality metric."
+    }
+  ],
+  "overallDecision": {
+    "baselinePreserve": true,
+    "directReproductionCount": 1,
+    "indirectMatches": 2,
+    "stateContextOnly": 1,
+    "separateRealChatIssues": 2,
+    "providerRerunAuthorized": false,
+    "codeChangeAuthorized": false,
+    "nextDecision": "PO review of the reset/new-search fix proposal boundary"
+  }
+}

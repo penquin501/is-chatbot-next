@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "63070e5a-5568-4ba3-8783-1bae1571c5a2",
+  "profileId": "SP-C-06",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-16T13:07:44.790Z",
+  "completedAt": "2026-11-16T13:07:55.094Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากใช้รถยาว ๆ งบไม่เกิน 550,000 ประวัติรถกับเลขไมล์สำคัญ ช่วยแนะนำแบบบอกด้วยว่าข้อมูลไหนต้องตรวจเพิ่ม"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":550000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 550,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 550,000 บาท\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ใช้รถระยะยาว\",\"source\":\"explicit\",\"evidenceText\":\"อยากใช้รถยาว ๆ\",\"reason\":\"ระบุแผนการใช้งานรถระยะยาว\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ประวัติรถ\",\"rawWeight\":null,\"importance\":\"equal\"},\"source\":\"explicit\",\"evidenceText\":\"ประวัติรถกับเลขไมล์สำคัญ\",\"reason\":\"ผู้ใช้ระบุว่าประวัติรถเป็นปัจจัยสำคัญเท่าเทียมกับเลขไมล์\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"equal\"},\"source\":\"explicit\",\"evidenceText\":\"ประวัติรถกับเลขไมล์สำคัญ\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์เป็นปัจจัยสำคัญเท่าเทียมกับประวัติรถ\"}],\"usageContext\":[{\"value\":\"ใช้รถระยะยาว\",\"source\":\"explicit\",\"evidenceText\":\"อยากใช้รถยาว ๆ\",\"reason\":\"ระบุแผนการใช้งานรถระยะยาว\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ประวัติรถ\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ประวัติรถกับเลขไมล์สำคัญ\",\"reason\":\"ผู้ใช้ระบุว่าประวัติรถสำคัญ\"},{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ประวัติรถกับเลขไมล์สำคัญ\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์สำคัญ\"}],\"importanceResolution\":\"equal\",\"importanceRelation\":{\"type\":\"equal\",\"emphasizedFactors\":[\"ประวัติรถ\",\"เลขไมล์\"],\"deemphasizedFactors\":[],\"complete\":true,\"evidenceText\":\"ประวัติรถกับเลขไมล์สำคัญ\",\"reason\":\"ระบุปัจจัยสำคัญสองด้านโดยไม่ได้จัดลำดับความสำคัญ\"},\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":550000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-06",
+    "understoodAssertions": [
+      "budgetMax=550000",
+      "history and mileage preferences"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-06",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 2,
+      "matched": 2,
+      "precision": 1,
+      "recall": 0.6667,
+      "f1": 0.8,
+      "missing": [
+        "verification disclosure requested"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 3,
+      "ratio": 0.6667
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

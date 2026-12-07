@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-full-runner-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-r-03-current-profile",
+  "callId": "wp5-booking-intent-full-v1-sp-r-03-current-profile__01",
+  "profileId": "SP-R-03",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-real-exposure-sp-r-03-2026-07-30T14:29:20.228Z",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "proposal": {
+      "contractVersion": "wp5-booking-intent-contract-v1",
+      "profileId": "SP-R-03",
+      "conditionId": "current-profile",
+      "exposureId": "wp5-real-exposure-sp-r-03-2026-07-30T14:29:20.228Z",
+      "decisions": [
+        {
+          "vehicleId": "667013ce0e03770b75039836",
+          "decision": "interested",
+          "evidenceKeys": [
+            "inventory_eligibility",
+            "price",
+            "mileage",
+            "rank_1"
+          ],
+          "rationale": "รถมีสถานะผ่านการคัดกรอง ราคาและเลขไมล์เป็นข้อมูลที่ทราบ จึงเก็บไว้เปรียบเทียบเป็นตัวเลือกใกล้เคียง"
+        },
+        {
+          "vehicleId": "6670ffae5aff0a819002b263",
+          "decision": "interested",
+          "evidenceKeys": [
+            "inventory_eligibility",
+            "price",
+            "mileage",
+            "rank_2"
+          ],
+          "rationale": "รถมีสถานะผ่านการคัดกรอง ราคาและเลขไมล์เป็นข้อมูลที่ทราบ จึงเก็บไว้เปรียบเทียบเป็นตัวเลือกใกล้เคียง"
+        },
+        {
+          "vehicleId": "6662ce092939d2268008e383",
+          "decision": "interested",
+          "evidenceKeys": [
+            "inventory_eligibility",
+            "price",
+            "mileage",
+            "rank_3"
+          ],
+          "rationale": "รถมีสถานะผ่านการคัดกรอง ราคาและเลขไมล์เป็นข้อมูลที่ทราบ จึงเก็บไว้เปรียบเทียบเป็นตัวเลือกใกล้เคียง"
+        }
+      ]
+    },
+    "policy": {
+      "policyVersion": "wp5-booking-intent-policy-v1",
+      "accepted": true,
+      "issues": []
+    }
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T15:02:34.275Z",
+  "updatedAt": "2026-07-30T15:33:39.009Z"
+}

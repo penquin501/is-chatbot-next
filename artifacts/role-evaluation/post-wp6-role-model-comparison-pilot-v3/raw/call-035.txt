@@ -1,0 +1,29 @@
+{
+  "conversationAction": "provide_info",
+  "scenarioIntent": "none",
+  "clarification": {
+    "topic": "other",
+    "evidenceText": "40000",
+    "reason": "ไม่มีบริบทคำถามหรือหน่วยที่ระบุว่าตัวเลขหมายถึงงบประมาณ เลขไมล์ หรือค่าอื่น"
+  },
+  "changes": [],
+  "usageContext": [],
+  "concerns": [],
+  "mustHave": [],
+  "preferences": [],
+  "importanceResolution": "not_applicable",
+  "importanceRelation": null,
+  "skippedQuestionKey": null,
+  "longTermPreferenceAction": null,
+  "legacyCriteria": {
+    "budgetMin": null,
+    "budgetMax": null,
+    "preferredBrands": [],
+    "avoidBrands": [],
+    "preferredBodyTypes": [],
+    "yearMin": null,
+    "yearMax": null,
+    "transmission": null,
+    "maxMileage": null
+  }
+}

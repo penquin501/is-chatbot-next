@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "0adf0b2a-3f47-4e44-8846-5226b9ddcbb7",
+  "profileId": "SP-C-03",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:41:27.741Z",
+  "completedAt": "2026-07-29T12:42:07.569Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic อยากได้รถขับไปทำงาน ดูแลง่ายกับอู่ทั่วไป งบไม่เกิน 650,000"
+    },
+    {
+      "role": "assistant",
+      "content": "โอเคครับ ทรงสวยขับสบายแบบ Civic แต่ดูแลง่ายๆ มีหลายรุ่นให้เลือกเลยครับ แล้วอยากได้เป็นเกียร์ออโต้หรือธรรมดาครับ"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": null,\n      \"value\": [\"ทรง Civic\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic\",\n      \"reason\": \"User likes the Civic body style as a desired body type but does not require the Civic brand itself.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 650000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 650,000\",\n      \"reason\": \"User states a maximum budget of 650,000 THB.\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ขับไปทำงาน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถขับไปทำงาน\",\n      \"reason\": \"User states the car will primarily be used for commuting to work.\"\n    }\n  ],\n  \"concerns\": [\n    {\n      \"value\": \"ดูแลง่ายกับอู่ทั่วไป\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ดูแลง่ายกับอู่ทั่วไป\",\n      \"reason\": \"User wants to avoid maintenance difficulty and prefers a car that general repair shops can easily service.\"\n    }\n  ],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 650000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\"ทรง Civic\"],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-03",
+    "understoodAssertions": [
+      "Civic is a soft reference",
+      "budgetMax=650000",
+      "serviceability preference"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-03",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

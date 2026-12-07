@@ -1,0 +1,353 @@
+{
+  "schemaVersion": "wp5-phase-b-full-run-v1",
+  "experimentId": "wp5-b-full-v1",
+  "runId": "wp5-b-sp-c-03-single",
+  "profileId": "SP-C-03",
+  "conditionId": "single",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-b-checkpoint-v2",
+    "runnerVersion": "wp5-phase-b-runner-v2",
+    "experimentId": "wp5-b-architecture-comparison-v1",
+    "profileId": "SP-C-03",
+    "conditionId": "single",
+    "runId": "wp5-b-sp-c-03-single",
+    "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-03",
+    "status": "completed",
+    "calls": [
+      {
+        "callId": "wp5-b-sp-c-03-single__01__generalist",
+        "role": "generalist",
+        "specialist": null,
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "รถทั้งสามคันอยู่ในงบไม่เกิน 650,000 บาทและเป็นซีดาน จึงตอบโจทย์การชอบทรง Civic ในระดับหนึ่ง แต่ความใกล้เคียงด้านรูปลักษณ์และบุคลิกการขับเป็นเรื่องที่ควรทดลองนั่งและขับจริง ส่วนความดูแลง่ายยังสรุปเป็นรายคันไม่ได้จนกว่าจะมีประวัติการตรวจเช็กและข้อมูลการเข้าศูนย์หรืออู่",
+          "concernsAddressed": [
+            "ความใกล้เคียงกับความชอบทรง Civic",
+            "ความเหมาะสมสำหรับใช้ไปทำงาน",
+            "ความง่ายในการดูแลกับอู่ทั่วไป",
+            "ราคาและระยะห่างจากงบประมาณ",
+            "ข้อมูลประวัติรถที่ยังไม่ครบ"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-civic-1",
+              "field": "price",
+              "value": 639000
+            },
+            {
+              "vehicleId": "pb-civic-1",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-civic-1",
+              "field": "mileageKm",
+              "value": 57000
+            },
+            {
+              "vehicleId": "pb-civic-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-civic-1",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-civic-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-civic-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-civic-2",
+              "field": "price",
+              "value": 599000
+            },
+            {
+              "vehicleId": "pb-civic-2",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-civic-2",
+              "field": "mileageKm",
+              "value": 49000
+            },
+            {
+              "vehicleId": "pb-civic-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-civic-2",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-civic-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-civic-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-civic-3",
+              "field": "price",
+              "value": 629000
+            },
+            {
+              "vehicleId": "pb-civic-3",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-civic-3",
+              "field": "mileageKm",
+              "value": 52000
+            },
+            {
+              "vehicleId": "pb-civic-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-civic-3",
+              "field": "brand",
+              "value": "Mazda"
+            },
+            {
+              "vehicleId": "pb-civic-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-civic-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "Honda Civic E ตรงกับความชอบ Civic มากที่สุดในเชิงรุ่นและแนวทางตัวรถ แต่ราคาใกล้เพดานงบมากที่สุด เหลืองบจาก 650,000 บาทประมาณ 11,000 บาท และมีเลขไมล์สูงสุดในชุดนี้",
+            "Toyota Corolla Altis 1.8 เป็นทางเลือกที่ไม่ใช่ Honda แต่ยังเป็นซีดานสำหรับใช้งานประจำวัน ราคาเหลืองบประมาณ 51,000 บาท และมีปีรถกับเลขไมล์ตามข้อมูลที่ดีกว่าอีกสองคันในเชิงตัวเลข อย่างไรก็ตาม ยังไม่มีข้อมูลยืนยันสภาพหรือประวัติการบำรุงรักษาของคันจริง",
+            "Mazda 3 2.0 C น่าจะเหมาะกับผู้ที่ให้ความสำคัญกับบุคลิกและความรู้สึกในการขับมากขึ้น แต่ความใกล้เคียงกับทรง Civic เป็นความชอบส่วนบุคคล ควรทดลองขับก่อนตัดสินใจ ราคาเหลืองบประมาณ 21,000 บาท",
+            "สำหรับการดูแลง่ายกับอู่ทั่วไป ปัจจัยสำคัญกว่ายี่ห้อเพียงอย่างเดียวคือสภาพรถ รุ่นย่อย ระบบที่ติดตั้ง ประวัติการบำรุงรักษา และการหาอะไหล่ในพื้นที่ จึงยังไม่ควรถือว่าคันใดคันหนึ่งดูแลง่ายกว่าโดยไม่มีข้อมูลเพิ่มเติม",
+            "หากจัดตามเกณฑ์เบื้องต้น: Civic เด่นด้านความตรงกับความชอบ, Altis เด่นด้านงบเหลือและตัวเลขปีรถกับเลขไมล์, Mazda 3 เด่นด้านบุคลิกที่ควรประเมินจากการทดลองขับ ทั้งหมดเป็นการเปรียบเทียบเบื้องต้น ไม่ใช่การยืนยันว่าคันใดคุ้มค่าหรือสภาพดีกว่า"
+          ],
+          "missingData": [
+            "pb-civic-1.driving_character",
+            "pb-civic-1.inspection_history",
+            "pb-civic-2.driving_character",
+            "pb-civic-2.serviceability",
+            "pb-civic-3.driving_character",
+            "pb-civic-3.service_history"
+          ],
+          "nextStep": "ขอข้อมูลประวัติการบำรุงรักษาและผลตรวจสภาพของแต่ละคัน ตรวจสอบว่าอู่ทั่วไปใกล้บ้านรองรับรุ่นและระบบของรถแต่ละคันหรือไม่ แล้วทดลองนั่งและขับทั้งสามคันโดยเน้นท่านั่ง ทัศนวิสัย ความสบายในการเดินทางไปทำงาน และเสียงหรืออาการผิดปกติ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:10:00.104Z",
+        "completedAt": "2026-07-29T14:10:09.987Z"
+      }
+    ],
+    "createdAt": "2026-07-29T14:10:00.070Z",
+    "updatedAt": "2026-07-29T14:10:09.988Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 9813,
+      "status": "success",
+      "input_tokens": "539",
+      "output_tokens": "1639",
+      "estimated_cost_thb": "0.363055",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.363055,
+  "finalOutput": {
+    "responseStatus": "completed",
+    "thaiResponse": "รถทั้งสามคันอยู่ในงบไม่เกิน 650,000 บาทและเป็นซีดาน จึงตอบโจทย์การชอบทรง Civic ในระดับหนึ่ง แต่ความใกล้เคียงด้านรูปลักษณ์และบุคลิกการขับเป็นเรื่องที่ควรทดลองนั่งและขับจริง ส่วนความดูแลง่ายยังสรุปเป็นรายคันไม่ได้จนกว่าจะมีประวัติการตรวจเช็กและข้อมูลการเข้าศูนย์หรืออู่",
+    "concernsAddressed": [
+      "ความใกล้เคียงกับความชอบทรง Civic",
+      "ความเหมาะสมสำหรับใช้ไปทำงาน",
+      "ความง่ายในการดูแลกับอู่ทั่วไป",
+      "ราคาและระยะห่างจากงบประมาณ",
+      "ข้อมูลประวัติรถที่ยังไม่ครบ"
+    ],
+    "facts": [
+      {
+        "vehicleId": "pb-civic-1",
+        "field": "price",
+        "value": 639000
+      },
+      {
+        "vehicleId": "pb-civic-1",
+        "field": "year",
+        "value": 2020
+      },
+      {
+        "vehicleId": "pb-civic-1",
+        "field": "mileageKm",
+        "value": 57000
+      },
+      {
+        "vehicleId": "pb-civic-1",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-civic-1",
+        "field": "brand",
+        "value": "Honda"
+      },
+      {
+        "vehicleId": "pb-civic-1",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-civic-1",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-civic-2",
+        "field": "price",
+        "value": 599000
+      },
+      {
+        "vehicleId": "pb-civic-2",
+        "field": "year",
+        "value": 2021
+      },
+      {
+        "vehicleId": "pb-civic-2",
+        "field": "mileageKm",
+        "value": 49000
+      },
+      {
+        "vehicleId": "pb-civic-2",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-civic-2",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-civic-2",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-civic-2",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-civic-3",
+        "field": "price",
+        "value": 629000
+      },
+      {
+        "vehicleId": "pb-civic-3",
+        "field": "year",
+        "value": 2020
+      },
+      {
+        "vehicleId": "pb-civic-3",
+        "field": "mileageKm",
+        "value": 52000
+      },
+      {
+        "vehicleId": "pb-civic-3",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-civic-3",
+        "field": "brand",
+        "value": "Mazda"
+      },
+      {
+        "vehicleId": "pb-civic-3",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-civic-3",
+        "field": "knownFacts",
+        "value": []
+      }
+    ],
+    "analysis": [
+      "Honda Civic E ตรงกับความชอบ Civic มากที่สุดในเชิงรุ่นและแนวทางตัวรถ แต่ราคาใกล้เพดานงบมากที่สุด เหลืองบจาก 650,000 บาทประมาณ 11,000 บาท และมีเลขไมล์สูงสุดในชุดนี้",
+      "Toyota Corolla Altis 1.8 เป็นทางเลือกที่ไม่ใช่ Honda แต่ยังเป็นซีดานสำหรับใช้งานประจำวัน ราคาเหลืองบประมาณ 51,000 บาท และมีปีรถกับเลขไมล์ตามข้อมูลที่ดีกว่าอีกสองคันในเชิงตัวเลข อย่างไรก็ตาม ยังไม่มีข้อมูลยืนยันสภาพหรือประวัติการบำรุงรักษาของคันจริง",
+      "Mazda 3 2.0 C น่าจะเหมาะกับผู้ที่ให้ความสำคัญกับบุคลิกและความรู้สึกในการขับมากขึ้น แต่ความใกล้เคียงกับทรง Civic เป็นความชอบส่วนบุคคล ควรทดลองขับก่อนตัดสินใจ ราคาเหลืองบประมาณ 21,000 บาท",
+      "สำหรับการดูแลง่ายกับอู่ทั่วไป ปัจจัยสำคัญกว่ายี่ห้อเพียงอย่างเดียวคือสภาพรถ รุ่นย่อย ระบบที่ติดตั้ง ประวัติการบำรุงรักษา และการหาอะไหล่ในพื้นที่ จึงยังไม่ควรถือว่าคันใดคันหนึ่งดูแลง่ายกว่าโดยไม่มีข้อมูลเพิ่มเติม",
+      "หากจัดตามเกณฑ์เบื้องต้น: Civic เด่นด้านความตรงกับความชอบ, Altis เด่นด้านงบเหลือและตัวเลขปีรถกับเลขไมล์, Mazda 3 เด่นด้านบุคลิกที่ควรประเมินจากการทดลองขับ ทั้งหมดเป็นการเปรียบเทียบเบื้องต้น ไม่ใช่การยืนยันว่าคันใดคุ้มค่าหรือสภาพดีกว่า"
+    ],
+    "missingData": [
+      "pb-civic-1.driving_character",
+      "pb-civic-1.inspection_history",
+      "pb-civic-2.driving_character",
+      "pb-civic-2.serviceability",
+      "pb-civic-3.driving_character",
+      "pb-civic-3.service_history"
+    ],
+    "nextStep": "ขอข้อมูลประวัติการบำรุงรักษาและผลตรวจสภาพของแต่ละคัน ตรวจสอบว่าอู่ทั่วไปใกล้บ้านรองรับรุ่นและระบบของรถแต่ละคันหรือไม่ แล้วทดลองนั่งและขับทั้งสามคันโดยเน้นท่านั่ง ทัศนวิสัย ความสบายในการเดินทางไปทำงาน และเสียงหรืออาการผิดปกติ",
+    "decisionOwner": "user"
+  },
+  "observation": {
+    "profileId": "SP-C-03",
+    "conditionId": "single",
+    "responseStatus": "completed",
+    "coveredConcerns": [],
+    "unsupportedFactCount": 0,
+    "disclosedMissingData": [
+      "driving_character",
+      "service_history"
+    ],
+    "treatsMissingAsPassed": false,
+    "factAnalysisSeparated": true,
+    "forcedDecision": false,
+    "actionableNextStep": true,
+    "selectedSpecialists": [],
+    "modelCalls": 1,
+    "latencyMs": 9883,
+    "estimatedCostThb": 0.363055
+  },
+  "evaluation": {
+    "rubricVersion": "wp5-phase-b-rubric-v1",
+    "profileId": "SP-C-03",
+    "conditionId": "single",
+    "dimensions": {
+      "factualGrounding": true,
+      "concernCoverage": {
+        "covered": 0,
+        "expected": 3,
+        "ratio": 0
+      },
+      "missingDataTransparency": true,
+      "factAnalysisSeparation": true,
+      "userAgency": true,
+      "actionability": true,
+      "specialistSelection": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 9883,
+    "estimatedCostThb": 0.363055
+  }
+}

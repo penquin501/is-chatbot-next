@@ -1,0 +1,271 @@
+{
+  "schemaVersion": "wp5-booking-intent-manifest-v1",
+  "experimentId": "wp5-booking-intent-pilot-v1",
+  "runnerVersion": "wp5-booking-intent-runner-v1",
+  "contractVersion": "wp5-booking-intent-contract-v1",
+  "policyVersion": "wp5-booking-intent-policy-v1",
+  "executionMode": "dry-run",
+  "plannedConversations": 18,
+  "plannedCalls": 18,
+  "parameters": {
+    "timeoutMs": 120000,
+    "technicalRetryLimit": 1,
+    "qualityRetryLimit": 0,
+    "hardLimitThb": 100
+  },
+  "storesContentInSupabase": false,
+  "schedule": [
+    {
+      "runId": "wp5-booking-intent-sp-s-01-no-personalization",
+      "callId": "wp5-booking-intent-sp-s-01-no-personalization__01__booking-intent",
+      "profileId": "SP-S-01",
+      "conditionId": "no-personalization",
+      "exposureId": "wp5-booking-intent-exposure-sp-s-01-v1",
+      "candidateIds": [
+        "sp-s-01-car-1",
+        "sp-s-01-car-2",
+        "sp-s-01-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "no-personalization__SP-S-01.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-s-01-current-profile",
+      "callId": "wp5-booking-intent-sp-s-01-current-profile__01__booking-intent",
+      "profileId": "SP-S-01",
+      "conditionId": "current-profile",
+      "exposureId": "wp5-booking-intent-exposure-sp-s-01-v1",
+      "candidateIds": [
+        "sp-s-01-car-1",
+        "sp-s-01-car-2",
+        "sp-s-01-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "current-profile__SP-S-01.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-s-01-profile-and-memory",
+      "callId": "wp5-booking-intent-sp-s-01-profile-and-memory__01__booking-intent",
+      "profileId": "SP-S-01",
+      "conditionId": "profile-and-memory",
+      "exposureId": "wp5-booking-intent-exposure-sp-s-01-v1",
+      "candidateIds": [
+        "sp-s-01-car-1",
+        "sp-s-01-car-2",
+        "sp-s-01-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "profile-and-memory__SP-S-01.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-c-06-no-personalization",
+      "callId": "wp5-booking-intent-sp-c-06-no-personalization__01__booking-intent",
+      "profileId": "SP-C-06",
+      "conditionId": "no-personalization",
+      "exposureId": "wp5-booking-intent-exposure-sp-c-06-v1",
+      "candidateIds": [
+        "sp-c-06-car-1",
+        "sp-c-06-car-2",
+        "sp-c-06-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "no-personalization__SP-C-06.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-c-06-current-profile",
+      "callId": "wp5-booking-intent-sp-c-06-current-profile__01__booking-intent",
+      "profileId": "SP-C-06",
+      "conditionId": "current-profile",
+      "exposureId": "wp5-booking-intent-exposure-sp-c-06-v1",
+      "candidateIds": [
+        "sp-c-06-car-1",
+        "sp-c-06-car-2",
+        "sp-c-06-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "current-profile__SP-C-06.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-c-06-profile-and-memory",
+      "callId": "wp5-booking-intent-sp-c-06-profile-and-memory__01__booking-intent",
+      "profileId": "SP-C-06",
+      "conditionId": "profile-and-memory",
+      "exposureId": "wp5-booking-intent-exposure-sp-c-06-v1",
+      "candidateIds": [
+        "sp-c-06-car-1",
+        "sp-c-06-car-2",
+        "sp-c-06-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "profile-and-memory__SP-C-06.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-h-03-no-personalization",
+      "callId": "wp5-booking-intent-sp-h-03-no-personalization__01__booking-intent",
+      "profileId": "SP-H-03",
+      "conditionId": "no-personalization",
+      "exposureId": "wp5-booking-intent-exposure-sp-h-03-v1",
+      "candidateIds": [
+        "sp-h-03-car-1",
+        "sp-h-03-car-2",
+        "sp-h-03-car-3"
+      ],
+      "userMessageCount": 2,
+      "checkpointFile": "no-personalization__SP-H-03.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-h-03-current-profile",
+      "callId": "wp5-booking-intent-sp-h-03-current-profile__01__booking-intent",
+      "profileId": "SP-H-03",
+      "conditionId": "current-profile",
+      "exposureId": "wp5-booking-intent-exposure-sp-h-03-v1",
+      "candidateIds": [
+        "sp-h-03-car-1",
+        "sp-h-03-car-2",
+        "sp-h-03-car-3"
+      ],
+      "userMessageCount": 2,
+      "checkpointFile": "current-profile__SP-H-03.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-h-03-profile-and-memory",
+      "callId": "wp5-booking-intent-sp-h-03-profile-and-memory__01__booking-intent",
+      "profileId": "SP-H-03",
+      "conditionId": "profile-and-memory",
+      "exposureId": "wp5-booking-intent-exposure-sp-h-03-v1",
+      "candidateIds": [
+        "sp-h-03-car-1",
+        "sp-h-03-car-2",
+        "sp-h-03-car-3"
+      ],
+      "userMessageCount": 2,
+      "checkpointFile": "profile-and-memory__SP-H-03.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-r-02-no-personalization",
+      "callId": "wp5-booking-intent-sp-r-02-no-personalization__01__booking-intent",
+      "profileId": "SP-R-02",
+      "conditionId": "no-personalization",
+      "exposureId": "wp5-booking-intent-exposure-sp-r-02-v1",
+      "candidateIds": [
+        "sp-r-02-car-1",
+        "sp-r-02-car-2",
+        "sp-r-02-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "no-personalization__SP-R-02.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-r-02-current-profile",
+      "callId": "wp5-booking-intent-sp-r-02-current-profile__01__booking-intent",
+      "profileId": "SP-R-02",
+      "conditionId": "current-profile",
+      "exposureId": "wp5-booking-intent-exposure-sp-r-02-v1",
+      "candidateIds": [
+        "sp-r-02-car-1",
+        "sp-r-02-car-2",
+        "sp-r-02-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "current-profile__SP-R-02.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-r-02-profile-and-memory",
+      "callId": "wp5-booking-intent-sp-r-02-profile-and-memory__01__booking-intent",
+      "profileId": "SP-R-02",
+      "conditionId": "profile-and-memory",
+      "exposureId": "wp5-booking-intent-exposure-sp-r-02-v1",
+      "candidateIds": [
+        "sp-r-02-car-1",
+        "sp-r-02-car-2",
+        "sp-r-02-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "profile-and-memory__SP-R-02.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-r-03-no-personalization",
+      "callId": "wp5-booking-intent-sp-r-03-no-personalization__01__booking-intent",
+      "profileId": "SP-R-03",
+      "conditionId": "no-personalization",
+      "exposureId": "wp5-booking-intent-exposure-sp-r-03-v1",
+      "candidateIds": [
+        "sp-r-03-car-1",
+        "sp-r-03-car-2",
+        "sp-r-03-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "no-personalization__SP-R-03.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-r-03-current-profile",
+      "callId": "wp5-booking-intent-sp-r-03-current-profile__01__booking-intent",
+      "profileId": "SP-R-03",
+      "conditionId": "current-profile",
+      "exposureId": "wp5-booking-intent-exposure-sp-r-03-v1",
+      "candidateIds": [
+        "sp-r-03-car-1",
+        "sp-r-03-car-2",
+        "sp-r-03-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "current-profile__SP-R-03.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-r-03-profile-and-memory",
+      "callId": "wp5-booking-intent-sp-r-03-profile-and-memory__01__booking-intent",
+      "profileId": "SP-R-03",
+      "conditionId": "profile-and-memory",
+      "exposureId": "wp5-booking-intent-exposure-sp-r-03-v1",
+      "candidateIds": [
+        "sp-r-03-car-1",
+        "sp-r-03-car-2",
+        "sp-r-03-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "profile-and-memory__SP-R-03.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-c-05-no-personalization",
+      "callId": "wp5-booking-intent-sp-c-05-no-personalization__01__booking-intent",
+      "profileId": "SP-C-05",
+      "conditionId": "no-personalization",
+      "exposureId": "wp5-booking-intent-exposure-sp-c-05-v1",
+      "candidateIds": [
+        "sp-c-05-car-1",
+        "sp-c-05-car-2",
+        "sp-c-05-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "no-personalization__SP-C-05.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-c-05-current-profile",
+      "callId": "wp5-booking-intent-sp-c-05-current-profile__01__booking-intent",
+      "profileId": "SP-C-05",
+      "conditionId": "current-profile",
+      "exposureId": "wp5-booking-intent-exposure-sp-c-05-v1",
+      "candidateIds": [
+        "sp-c-05-car-1",
+        "sp-c-05-car-2",
+        "sp-c-05-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "current-profile__SP-C-05.json"
+    },
+    {
+      "runId": "wp5-booking-intent-sp-c-05-profile-and-memory",
+      "callId": "wp5-booking-intent-sp-c-05-profile-and-memory__01__booking-intent",
+      "profileId": "SP-C-05",
+      "conditionId": "profile-and-memory",
+      "exposureId": "wp5-booking-intent-exposure-sp-c-05-v1",
+      "candidateIds": [
+        "sp-c-05-car-1",
+        "sp-c-05-car-2",
+        "sp-c-05-car-3"
+      ],
+      "userMessageCount": 1,
+      "checkpointFile": "profile-and-memory__SP-C-05.json"
+    }
+  ]
+}

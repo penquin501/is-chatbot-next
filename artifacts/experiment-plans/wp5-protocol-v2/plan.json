@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "wp5-experiment-plan-v1",
+  "protocolVersion": "wp5-protocol-v2",
+  "datasetVersion": "wp5-synthetic-2026-07-29-v1",
+  "evaluatorVersion": "requirement-understanding-v1",
+  "status": "planned",
+  "parameters": {
+    "samplingMode": "provider_default",
+    "temperature": null,
+    "maxOutputTokens": 1200,
+    "timeoutMs": 120000,
+    "technicalRetryLimit": 1,
+    "qualityRetryLimit": 0,
+    "seed": null
+  },
+  "failurePolicy": {
+    "technicalFailures": [
+      "network_or_transport_error",
+      "provider_timeout",
+      "authentication_or_quota_error",
+      "provider_5xx"
+    ],
+    "qualityFailures": [
+      "invalid_structured_output",
+      "missing_or_unsupported_requirement",
+      "guardrail_or_profile_safety_failure"
+    ],
+    "includeRetryInPrimaryResult": false
+  },
+  "storage": {
+    "rawResultLocation": "artifacts/experiments/<experiment-id>/raw",
+    "aggregateLocation": "artifacts/experiments/<experiment-id>/summary.json",
+    "metricsLocation": "supabase:model_run_metrics",
+    "supabaseStoresContent": false
+  },
+  "phases": [
+    {
+      "id": "A",
+      "experimentId": "wp5-a-model-comparison-v1",
+      "purpose": "Compare requirement understanding across three model/provider conditions.",
+      "profileIds": [
+        "SP-S-01",
+        "SP-S-02",
+        "SP-S-03",
+        "SP-S-04",
+        "SP-S-05",
+        "SP-S-06",
+        "SP-C-01",
+        "SP-C-02",
+        "SP-C-03",
+        "SP-C-04",
+        "SP-C-05",
+        "SP-C-06",
+        "SP-A-01",
+        "SP-A-02",
+        "SP-A-03",
+        "SP-A-04",
+        "SP-H-01",
+        "SP-H-02",
+        "SP-H-03",
+        "SP-H-04",
+        "SP-R-01",
+        "SP-R-02",
+        "SP-R-03",
+        "SP-R-04"
+      ],
+      "conditions": [
+        {
+          "id": "openai-luna",
+          "label": "OpenAI quality/cost-balanced candidate",
+          "provider": "openai",
+          "model": "gpt-5.6-luna",
+          "availability": "confirmed",
+          "blocker": null
+        },
+        {
+          "id": "claude-sonnet",
+          "label": "Claude quality reference",
+          "provider": "anthropic",
+          "model": "claude-sonnet-5",
+          "availability": "confirmed",
+          "blocker": null
+        },
+        {
+          "id": "openrouter-qwen",
+          "label": "OpenRouter Qwen low-cost reference",
+          "provider": "openrouter",
+          "model": "qwen/qwen3-235b-a22b-2507",
+          "availability": "confirmed",
+          "blocker": null
+        }
+      ],
+      "plannedConversations": 72,
+      "budgetLimitThb": 800
+    },
+    {
+      "id": "B",
+      "experimentId": "wp5-b-architecture-comparison-v1",
+      "purpose": "Compare Single, Full Multi and Conditional Multi-Agent on the same complex cases.",
+      "profileIds": [
+        "SP-C-01",
+        "SP-C-02",
+        "SP-C-03",
+        "SP-C-04",
+        "SP-C-05",
+        "SP-C-06",
+        "SP-A-03",
+        "SP-A-04"
+      ],
+      "conditions": [
+        {
+          "id": "single",
+          "label": "Single-Agent",
+          "provider": null,
+          "model": "selected-from-phase-a",
+          "availability": "preflight_required",
+          "blocker": "The selected model is determined only after Phase A is complete."
+        },
+        {
+          "id": "full-multi",
+          "label": "Full Multi-Agent",
+          "provider": null,
+          "model": "selected-from-phase-a",
+          "availability": "preflight_required",
+          "blocker": "The selected model is determined only after Phase A is complete."
+        },
+        {
+          "id": "conditional-multi",
+          "label": "Conditional Multi-Agent",
+          "provider": null,
+          "model": "selected-from-phase-a",
+          "availability": "preflight_required",
+          "blocker": "The selected model is determined only after Phase A is complete."
+        }
+      ],
+      "plannedConversations": 24,
+      "budgetLimitThb": 900
+    },
+    {
+      "id": "C",
+      "experimentId": "wp5-c-personalization-comparison-v1",
+      "purpose": "Compare no personalization, current profile and profile plus cross-session memory.",
+      "profileIds": [
+        "SP-H-01",
+        "SP-H-02",
+        "SP-H-03",
+        "SP-H-04",
+        "SP-R-01",
+        "SP-R-02",
+        "SP-R-03",
+        "SP-R-04"
+      ],
+      "conditions": [
+        {
+          "id": "no-personalization",
+          "label": "No personalization",
+          "provider": null,
+          "model": "selected-from-phase-a",
+          "availability": "preflight_required",
+          "blocker": "The selected model is determined only after Phase A is complete."
+        },
+        {
+          "id": "current-profile",
+          "label": "Current profile",
+          "provider": null,
+          "model": "selected-from-phase-a",
+          "availability": "preflight_required",
+          "blocker": "The selected model is determined only after Phase A is complete."
+        },
+        {
+          "id": "profile-and-memory",
+          "label": "Current profile plus cross-session memory",
+          "provider": null,
+          "model": "selected-from-phase-a",
+          "availability": "preflight_required",
+          "blocker": "The selected model is determined only after Phase A is complete."
+        }
+      ],
+      "plannedConversations": 24,
+      "budgetLimitThb": 600
+    }
+  ],
+  "plannedConversationTotal": 120,
+  "apiBudgetLimitThb": 3000,
+  "experimentBudgetLimitThb": 2300,
+  "preflightRequired": true,
+  "exclusions": [
+    "No provider call is authorized by this plan.",
+    "No production prompt, routing, ranking or chat UI change.",
+    "No real participant or sales-history claim.",
+    "No outcome-driven dataset, evaluator or threshold change."
+  ]
+}

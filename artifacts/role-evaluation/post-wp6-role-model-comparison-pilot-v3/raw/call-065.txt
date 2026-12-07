@@ -1,0 +1,31 @@
+```json
+{
+  "conversationAction": "provide_info",
+  "scenarioIntent": "none",
+  "clarification": {
+    "topic": "other",
+    "evidenceText": "40000",
+    "reason": "The user provided a bare number '40000' with no previous question or context indicating whether it refers to budget, mileage, or another numeric field."
+  },
+  "changes": [],
+  "usageContext": [],
+  "concerns": [],
+  "mustHave": [],
+  "preferences": [],
+  "importanceResolution": "not_applicable",
+  "importanceRelation": null,
+  "skippedQuestionKey": null,
+  "longTermPreferenceAction": null,
+  "legacyCriteria": {
+    "budgetMin": null,
+    "budgetMax": null,
+    "preferredBrands": [],
+    "avoidBrands": [],
+    "preferredBodyTypes": [],
+    "yearMin": null,
+    "yearMax": null,
+    "transmission": null,
+    "maxMileage": null
+  }
+}
+```

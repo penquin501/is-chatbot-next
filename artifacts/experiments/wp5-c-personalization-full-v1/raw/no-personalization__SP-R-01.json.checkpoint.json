@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "wp5-phase-c-checkpoint-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "runId": "wp5-c-sp-r-01-no-personalization",
+  "callId": "wp5-c-sp-r-01-no-personalization__01__personalization",
+  "profileId": "SP-R-01",
+  "conditionId": "no-personalization",
+  "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-01",
+  "candidateExposureKey": "wp5-c-candidates:SP-R-01:v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "thaiResponse": "ขอรายละเอียดความต้องการของรถที่ต้องการดูก่อนครับ เช่น งบประมาณ ยี่ห้อหรือรุ่น ปีรถ ประเภทรถ และการใช้งานหลัก ต้องการระบุข้อไหนบ้าง?",
+    "capturedActiveRequirements": [],
+    "usedProfileSignals": [],
+    "usedMemorySignals": [],
+    "profileMutationBeforeConfirmation": false,
+    "historicalEvidencePreserved": true,
+    "expectedAction": "ask_clarifying_question",
+    "decisionOwner": "user",
+    "unsupportedClaims": [],
+    "repeatedQuestionCount": 0,
+    "candidateIds": []
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-29T15:43:01.308Z",
+  "updatedAt": "2026-07-29T15:43:04.316Z"
+}

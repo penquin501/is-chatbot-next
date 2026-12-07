@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "35541fc6-2c19-4c88-8b27-6f0eea42dc29",
+  "profileId": "SP-R-04",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-19T12:55:28.102Z",
+  "completedAt": "2026-11-19T12:55:37.579Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่ อยากได้รถกระบะไว้ขนของ งบไม่เกิน 700,000"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":600000,\"value\":700000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 700,000\",\"reason\":\"อัปเดตงบสูงสุดเป็น 700,000 บาท\"},{\"operation\":\"remove\",\"field\":\"preferredBrands\",\"previousValue\":[\"toyota\"],\"value\":[],\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"เริ่มค้นหาใหม่และยกเลิกแบรนด์เดิม\"},{\"operation\":\"remove\",\"field\":\"preferredBodyTypes\",\"previousValue\":[\"sedan\"],\"value\":[],\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"ยกเลิกประเภทรถเดิมก่อนกำหนดประเภทรถใหม่\"},{\"operation\":\"remove\",\"field\":\"transmission\",\"previousValue\":\"auto\",\"value\":null,\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"ยกเลิกเงื่อนไขเดิมทั้งหมดเมื่อเริ่มค้นหาใหม่\"},{\"operation\":\"remove\",\"field\":\"maxMileage\",\"previousValue\":40000,\"value\":null,\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"ยกเลิกเงื่อนไขเลขไมล์เดิมเมื่อเริ่มค้นหาใหม่\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"pickup\"],\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถกระบะไว้ขนของ\",\"reason\":\"ระบุประเภทรถกระบะที่ต้องการ\"}],\"usageContext\":[{\"value\":\"ขนของ\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถกระบะไว้ขนของ\",\"reason\":\"ระบุการใช้งานหลักของรถ\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":700000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"pickup\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-R-04",
+    "understoodAssertions": [
+      "confirmed reset",
+      "bodyType=pickup",
+      "budgetMax=700000",
+      "usageContext=cargo"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "stateEvidence": {
+      "status": "insufficient",
+      "expectedAction": "reset_active_profile_preserve_history",
+      "observed": [
+        "reset active profile"
+      ],
+      "missing": [
+        "preserve historical evidence"
+      ],
+      "source": "raw_extraction"
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-R-04",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 4,
+      "matched": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": false,
+      "reasons": [
+        "state_evidence_insufficient"
+      ]
+    },
+    "stateEvidence": {
+      "status": "insufficient",
+      "expectedAction": "reset_active_profile_preserve_history",
+      "observed": [
+        "reset active profile"
+      ],
+      "missing": [
+        "preserve historical evidence"
+      ],
+      "source": "raw_extraction"
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": false,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "wp5-phase-b-checkpoint-v2",
+  "runnerVersion": "wp5-phase-b-runner-v2",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "profileId": "SP-C-05",
+  "conditionId": "single",
+  "runId": "wp5-b-sp-c-05-single",
+  "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-05",
+  "status": "completed",
+  "calls": [
+    {
+      "callId": "wp5-b-sp-c-05-single__01__generalist",
+      "role": "generalist",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "completed",
+        "thaiResponse": "จากข้อกำหนดที่ให้มา Toyota Yaris Ativ และ Honda City V ผ่านข้อห้ามด้านยี่ห้อ งบประมาณ เกียร์อัตโนมัติ และตัวถังที่ไม่ใช่ hatchback ส่วน Honda Jazz ไม่ผ่านเงื่อนไขเพราะเป็น hatchback ก่อนตัดสินใจควรตรวจประวัติการเข้าศูนย์หรือบำรุงรักษา รวมถึงสภาพรถจริงและเอกสารที่เกี่ยวข้อง",
+        "concernsAddressed": [
+          "ตรวจยี่ห้อ Toyota หรือ Honda",
+          "ตรวจงบประมาณไม่เกิน 600,000 บาท",
+          "ตรวจเกียร์อัตโนมัติ",
+          "ตรวจว่าไม่ใช่ hatchback",
+          "ระบุประวัติรถที่ยังขาดและควรตรวจสอบ"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-brand-1",
+            "field": "price",
+            "value": 459000
+          },
+          {
+            "vehicleId": "pb-brand-1",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-brand-1",
+            "field": "mileageKm",
+            "value": 15000
+          },
+          {
+            "vehicleId": "pb-brand-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-brand-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-brand-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-brand-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-brand-2",
+            "field": "price",
+            "value": 490000
+          },
+          {
+            "vehicleId": "pb-brand-2",
+            "field": "year",
+            "value": 2023
+          },
+          {
+            "vehicleId": "pb-brand-2",
+            "field": "mileageKm",
+            "value": 22000
+          },
+          {
+            "vehicleId": "pb-brand-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-brand-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-brand-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-brand-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-brand-3",
+            "field": "price",
+            "value": 429000
+          },
+          {
+            "vehicleId": "pb-brand-3",
+            "field": "year",
+            "value": 2020
+          },
+          {
+            "vehicleId": "pb-brand-3",
+            "field": "mileageKm",
+            "value": 41000
+          },
+          {
+            "vehicleId": "pb-brand-3",
+            "field": "bodyType",
+            "value": "hatchback"
+          },
+          {
+            "vehicleId": "pb-brand-3",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-brand-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-brand-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "pb-brand-1 ผ่านเงื่อนไขที่ระบุ: ราคา 459,000 บาทไม่เกินงบ เป็น Toyota เกียร์อัตโนมัติ และเป็น sedan",
+          "pb-brand-2 ผ่านเงื่อนไขที่ระบุ: ราคา 490,000 บาทไม่เกินงบ เป็น Honda เกียร์อัตโนมัติ และเป็น sedan",
+          "pb-brand-3 ไม่ผ่านเงื่อนไขตัวถัง เพราะเป็น hatchback แม้จะผ่านเงื่อนไขยี่ห้อ ราคา และเกียร์",
+          "ข้อมูลของ pb-brand-1 ยังไม่มี inspection_history จึงยังยืนยันสภาพและประวัติการตรวจรถไม่ได้",
+          "ข้อมูลของ pb-brand-2 ยังไม่มี service_history จึงยังยืนยันการบำรุงรักษาตามระยะไม่ได้",
+          "ข้อมูล knownFacts ของทั้งสามคันยังว่าง จึงยังสรุปเรื่องอุบัติเหตุ การจมน้ำ การดัดแปลง หรือภาระทางกฎหมายไม่ได้"
+        ],
+        "missingData": [
+          "pb-brand-1.inspection_history",
+          "pb-brand-2.service_history",
+          "ประวัติอุบัติเหตุและการจมน้ำของรถทุกคัน",
+          "เอกสารสิทธิ์และภาระไฟแนนซ์ของรถทุกคัน",
+          "ผลตรวจสภาพรถจริงของรถทุกคัน"
+        ],
+        "nextStep": "ตัด Honda Jazz ออกจากตัวเลือกตามข้อห้าม แล้วขอเอกสารประวัติการตรวจหรือบำรุงรักษาของ Toyota Yaris Ativ และ Honda City V พร้อมนัดตรวจสภาพจริง ทดลองขับ ตรวจเลขตัวถังให้ตรงกับเอกสาร และตรวจประวัติอุบัติเหตุหรือภาระไฟแนนซ์ก่อนเปรียบเทียบเงื่อนไขซื้อ",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:13:49.308Z",
+      "completedAt": "2026-07-29T14:13:57.031Z"
+    }
+  ],
+  "createdAt": "2026-07-29T14:13:49.272Z",
+  "updatedAt": "2026-07-29T14:13:57.034Z"
+}

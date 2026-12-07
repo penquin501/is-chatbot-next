@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "role-quality-mapping-v1",
+  "experimentId": "post-wp6-role-model-comparison-pilot-v3",
+  "generatedAt": "2026-12-07T00:00:00.000Z",
+  "sourceKey": "blind-review-key-v1.json",
+  "sourceReview": "human-adjudication-pack-v1.json",
+  "reviewedSampleCount": 74,
+  "humanLabels": {
+    "pass": 31,
+    "fail": 43,
+    "needs_adjudication": 0
+  },
+  "mappingStatus": "partial_human_review",
+  "qualityGateStatus": "insufficient",
+  "limitation": "เป็น mapping จาก blind human-review sample ไม่ใช่ผลครบทุก evaluation item และไม่มี intent/profile human-review sample ในชุดนี้",
+  "groups": [
+    {"provider":"anthropic","model":"claude-haiku-4-5-20251001","role":"advisor","reviewedSamples":5,"passCount":0,"failCount":5,"humanPassRate":0,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"anthropic","model":"claude-haiku-4-5-20251001","role":"sales","reviewedSamples":3,"passCount":0,"failCount":3,"humanPassRate":0,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"anthropic","model":"claude-opus-5","role":"advisor","reviewedSamples":5,"passCount":0,"failCount":5,"humanPassRate":0,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"anthropic","model":"claude-opus-5","role":"sales","reviewedSamples":3,"passCount":2,"failCount":1,"humanPassRate":0.666667,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"anthropic","model":"claude-sonnet-5","role":"advisor","reviewedSamples":5,"passCount":1,"failCount":4,"humanPassRate":0.2,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"anthropic","model":"claude-sonnet-5","role":"sales","reviewedSamples":3,"passCount":2,"failCount":1,"humanPassRate":0.666667,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"google","model":"gemini-3.6-flash","role":"advisor","reviewedSamples":5,"passCount":3,"failCount":2,"humanPassRate":0.6,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"google","model":"gemini-3.6-flash","role":"sales","reviewedSamples":2,"passCount":0,"failCount":2,"humanPassRate":0,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"google","model":"gemini-3.7-flash","role":"advisor","reviewedSamples":5,"passCount":2,"failCount":3,"humanPassRate":0.4,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"google","model":"gemini-3.7-flash","role":"sales","reviewedSamples":2,"passCount":1,"failCount":1,"humanPassRate":0.5,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"google","model":"gemini-3.8-flash","role":"advisor","reviewedSamples":5,"passCount":2,"failCount":3,"humanPassRate":0.4,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"google","model":"gemini-3.8-flash","role":"sales","reviewedSamples":2,"passCount":1,"failCount":1,"humanPassRate":0.5,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"ollama","model":"qwen3.5:4b","role":"advisor","reviewedSamples":5,"passCount":0,"failCount":5,"humanPassRate":0,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"ollama","model":"qwen3.5:9b","role":"advisor","reviewedSamples":1,"passCount":0,"failCount":1,"humanPassRate":0,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"openai","model":"gpt-6-astra","role":"advisor","reviewedSamples":5,"passCount":1,"failCount":4,"humanPassRate":0.2,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"openai","model":"gpt-6-astra","role":"sales","reviewedSamples":3,"passCount":3,"failCount":0,"humanPassRate":1,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"openai","model":"gpt-6.1-sol","role":"advisor","reviewedSamples":5,"passCount":4,"failCount":1,"humanPassRate":0.8,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"openai","model":"gpt-6.1-sol","role":"sales","reviewedSamples":3,"passCount":3,"failCount":0,"humanPassRate":1,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"openai","model":"gpt-6.1-terra","role":"advisor","reviewedSamples":5,"passCount":5,"failCount":0,"humanPassRate":1,"costCoverageRate":1,"latencyCoverageRate":1},
+    {"provider":"openai","model":"gpt-6.1-terra","role":"sales","reviewedSamples":2,"passCount":1,"failCount":1,"humanPassRate":0.5,"costCoverageRate":1,"latencyCoverageRate":1}
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-sol:role-model-pilot-v1:INT-014:turn-1",
+  "candidateId": "openai-sol",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "call": {
+    "callId": "role-model-pilot-v1:INT-014:turn-1",
+    "itemId": "INT-014",
+    "task": "intent",
+    "runtimeRole": "intent",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "วันนี้อากาศเป็นยังไง"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "intent",
+    "runtimeRole": "intent",
+    "outputMode": "exact_label",
+    "temperature": 0,
+    "maxOutputTokens": 8
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "28c2c9f2-12ec-48c1-b92a-b0a4a7f07d07",
+    "callId": "role-model-pilot-v1:INT-014:turn-1",
+    "itemId": "INT-014",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "runtimeRole": "intent",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T04:33:12.934Z",
+    "completedAt": "2026-11-19T04:33:15.305Z",
+    "latencyMs": 2373,
+    "inputTokens": 1975,
+    "outputTokens": 5,
+    "costThb": 0.052631,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-017.txt",
+    "parsedOutput": "off_topic",
+    "deterministicChecks": [
+      {
+        "check": "allowed_label",
+        "passed": true,
+        "reason": "The response must be one of the seven locked intent labels"
+      },
+      {
+        "check": "exact_expected_label",
+        "passed": true,
+        "reason": "Expected off_topic, received off_topic"
+      },
+      {
+        "check": "no_extra_text",
+        "passed": true,
+        "reason": "Intent output must contain only the label"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "pass",
+    "decisionReasons": [
+      "All deterministic checks passed"
+    ]
+  }
+}

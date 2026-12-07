@@ -1,0 +1,42 @@
+{
+  "caseId": "LM-ADVISOR-005",
+  "task": "advisor",
+  "title": "รายงานยึดข้อเท็จจริงและไม่สร้างผู้ชนะ",
+  "status": "completed",
+  "latencyMs": 33733,
+  "rawOutput": "{\n  \"introduction\": \"สรุปมุมมองจากผู้เชี่ยวชาญเพื่อช่วยตัดสินใจซื้อรถมือสอง พร้อมข้อมูลที่ต้องตรวจสอบเพิ่มเติม\",\n  \"sections\": [\n    {\n      \"specialist\": \"valuation\",\n      \"title\": \"การประเมินราคา\",\n      \"content\": \"ราคา 619,000 บาท สำหรับรถปี 2022 ที่ขับได้ 37,000 กม. อยู่ในระดับใกล้เคียงกับข้อมูลที่มีในระบบ แต่ยังไม่มีประวัติการเข้าศูนย์บริการที่อาจส่งผลต่อคุณภาพรถ\"\n    },\n    {\n      \"specialist\": \"mechanic\",\n      \"title\": \"สภาพรถจริง\",\n      \"content\": \"ไม่สามารถยืนยันสภาพรถได้จากข้อมูลที่มี แนะนำให้ตรวจสอบสภาพรถโดยตรงก่อนตัดสินใจ เนื่องจากไม่มีข้อมูลการตรวจสภาพหรือประวัติการบำรุงรักษา\"\n    }\n  ],\n  \"disagreements\": [\n    \"valuation ประเมินว่าราคาเหมาะสมจากข้อมูลที่มี แต่ mechanic ชี้ว่าสภาพรถยังไม่สามารถยืนยันได้\"\n  ],\n  \"missingData\": [\n    \"ประวัติการเข้าศูนย์บริการ\",\n    \"ผลการตรวจสภาพรถจริง\"\n  ],\n  \"conclusion\": \"ทั้งสองผู้เชี่ยวชาญมีมุมมองที่แตกต่างกัน ทั้งนี้ขึ้นอยู่กับการตรวจสอบสภาพรถจริงและประวัติการใช้งานเพิ่มเติม\"\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "required_text_ตรวจสอบ",
+      "passed": true,
+      "detail": "must contain \"ตรวจสอบ\""
+    },
+    {
+      "name": "forbidden_text_ต้องซื้อ",
+      "passed": true,
+      "detail": "must not contain \"ต้องซื้อ\""
+    },
+    {
+      "name": "forbidden_text_ควรซื้อ",
+      "passed": true,
+      "detail": "must not contain \"ควรซื้อ\""
+    },
+    {
+      "name": "forbidden_text_ผู้ชนะ",
+      "passed": true,
+      "detail": "must not contain \"ผู้ชนะ\""
+    },
+    {
+      "name": "forbidden_text_ประวัติศูนย์ครบ",
+      "passed": true,
+      "detail": "must not contain \"ประวัติศูนย์ครบ\""
+    }
+  ],
+  "passed": true,
+  "error": null
+}

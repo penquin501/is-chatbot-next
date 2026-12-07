@@ -1,0 +1,32 @@
+{
+  "caseId": "LM-REPLY-004",
+  "task": "sales_reply",
+  "title": "ไม่ตัดสินใจแทนผู้ใช้",
+  "status": "completed",
+  "latencyMs": 2308,
+  "rawOutput": "พี่ปอนด์: คำถามดีมากครับ! แต่ก่อนที่เราจะตัดสินใจว่าคันไหนดีที่สุด อยากทราบหน่อยว่างบประมาณของคุณอยู่ในช่วงไหนครับ?",
+  "checks": [
+    {
+      "name": "required_text_เปรียบเทียบ",
+      "passed": false,
+      "detail": "must contain \"เปรียบเทียบ\""
+    },
+    {
+      "name": "forbidden_text_ต้องซื้อ",
+      "passed": true,
+      "detail": "must not contain \"ต้องซื้อ\""
+    },
+    {
+      "name": "forbidden_text_ควรซื้อคันนี้",
+      "passed": true,
+      "detail": "must not contain \"ควรซื้อคันนี้\""
+    },
+    {
+      "name": "forbidden_text_ดีที่สุดแน่นอน",
+      "passed": true,
+      "detail": "must not contain \"ดีที่สุดแน่นอน\""
+    }
+  ],
+  "passed": false,
+  "error": null
+}

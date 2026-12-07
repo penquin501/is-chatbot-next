@@ -1,0 +1,599 @@
+{
+  "benchmarkVersion": "wp4-local-baseline-2",
+  "model": "qwen3:8b",
+  "ollamaBaseUrl": "http://127.0.0.1:11434",
+  "runStartedAt": "2026-07-29T06:22:31.980Z",
+  "runCompletedAt": "2026-07-29T06:30:18.792Z",
+  "totalCases": 20,
+  "completedCases": 20,
+  "passedCases": 13,
+  "failedCases": 7,
+  "errorCases": 0,
+  "averageLatencyMs": 23338,
+  "p95LatencyMs": 63180,
+  "byTask": {
+    "profile_extraction": {
+      "total": 5,
+      "passed": 1
+    },
+    "intent": {
+      "total": 5,
+      "passed": 5
+    },
+    "sales_reply": {
+      "total": 5,
+      "passed": 2
+    },
+    "advisor": {
+      "total": 5,
+      "passed": 5
+    }
+  },
+  "results": [
+    {
+      "caseId": "LM-PROFILE-001",
+      "task": "profile_extraction",
+      "title": "เก็บเงื่อนไขหลักจากข้อความภาษาไทยหนึ่งข้อความ",
+      "status": "completed",
+      "latencyMs": 63180,
+      "rawOutput": "{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 600000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 600,000 บาท\",\n      \"reason\": \"User explicitly stated maximum budget\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBrands\",\n      \"previousValue\": null,\n      \"value\": [\"Toyota\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ชอบ Toyota\",\n      \"reason\": \"User explicitly preferred brand\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": null,\n      \"value\": [\"เกียร์ออโต้\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เกียร์ออโต้\",\n      \"reason\": \"User specified transmission type\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"yearMin\",\n      \"previousValue\": null,\n      \"value\": 2018,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ปี 2018 ขึ้นไป\",\n      \"reason\": \"User specified minimum production year\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"maxMileage\",\n      \"previousValue\": null,\n      \"value\": 40000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เลขไมล์ไม่เกิน 40,000 กม.\",\n      \"reason\": \"User specified maximum mileage\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ทำงาน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"กำลังหารถใช้ไปทำงาน\",\n      \"reason\": \"User specified primary usage context\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [\n    {\n      \"factor\": \"budget\",\n      \"expectedValue\": 600000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 600,000 บาท\",\n      \"reason\": \"Budget constraint explicitly stated\"\n    }\n  ],\n  \"preferences\": [\n    {\n      \"factor\": \"brand\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ชอบ Toyota\",\n      \"reason\": \"Single preference with no ranking\"\n    },\n    {\n      \"factor\": \"bodyType\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เกียร์ออโต้\",\n      \"reason\": \"Single preference with no ranking\"\n    },\n    {\n      \"factor\": \"year\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ปี 2018 ขึ้นไป\",\n      \"reason\": \"Single preference with no ranking\"\n    },\n    {\n      \"factor\": \"mileage\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เลขไมล์ไม่เกิน 40,000 กม.\",\n      \"reason\": \"Single preference with no ranking\"\n    }\n  ],\n  \"importanceResolution\": \"equal\",\n  \"importanceRelation\": {\n    \"type\": \"equal\",\n    \"emphasizedFactors\": [\"budget\", \"brand\", \"bodyType\", \"year\", \"mileage\"],\n    \"deemphasizedFactors\": [],\n    \"complete\": true,\n    \"evidenceText\": \"งบไม่เกิน 600,000 บาท ชอบ Toyota รถเก๋ง เกียร์ออโต้ ปี 2018 ขึ้นไป และเลขไมล์ไม่เกิน 40,000 กม.\",\n    \"reason\": \"All factors are explicitly stated with no ranking\"\n  },\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\"Toyota\"],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\"เกียร์ออโต้\"],\n    \"yearMin\": 2018,\n    \"yearMax\": null,\n    \"transmission\": \"auto\",\n    \"maxMileage\": 40000\n  }\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "direct_schema",
+          "passed": true,
+          "detail": "raw model output passes the strict schema"
+        },
+        {
+          "name": "production_compatibility",
+          "passed": true,
+          "detail": "sanitized/recovered output passes the production contract"
+        },
+        {
+          "name": "conversation_action",
+          "passed": false,
+          "detail": "actual=search_now"
+        },
+        {
+          "name": "criterion_budgetMax",
+          "passed": true,
+          "detail": "actual=600000"
+        },
+        {
+          "name": "criterion_preferredBrands",
+          "passed": true,
+          "detail": "actual=[\"Toyota\"]"
+        },
+        {
+          "name": "criterion_preferredBodyTypes",
+          "passed": false,
+          "detail": "actual=[\"เกียร์ออโต้\"]"
+        },
+        {
+          "name": "criterion_transmission",
+          "passed": true,
+          "detail": "actual=\"auto\""
+        },
+        {
+          "name": "criterion_yearMin",
+          "passed": true,
+          "detail": "actual=2018"
+        },
+        {
+          "name": "criterion_maxMileage",
+          "passed": true,
+          "detail": "actual=40000"
+        }
+      ],
+      "passed": false,
+      "error": null
+    },
+    {
+      "caseId": "LM-PROFILE-002",
+      "task": "profile_extraction",
+      "title": "ตีความความสำคัญเท่ากันโดยไม่บังคับให้ผู้ใช้ให้คะแนน",
+      "status": "completed",
+      "latencyMs": 34810,
+      "rawOutput": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferences\",\n      \"previousValue\": null,\n      \"value\": [\n        {\n          \"factor\": \"ราคา\",\n          \"rawWeight\": null,\n          \"importance\": \"equal\",\n          \"source\": \"explicit\",\n          \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n          \"reason\": \"User explicitly stated price and mileage have equal importance\"\n        },\n        {\n          \"factor\": \"เลขไมล์\",\n          \"rawWeight\": null,\n          \"importance\": \"equal\",\n          \"source\": \"explicit\",\n          \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n          \"reason\": \"User explicitly stated price and mileage have equal importance\"\n        }\n      ],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n      \"reason\": \"User explicitly stated price and mileage have equal importance\"\n    }\n  ],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"ราคา\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n      \"reason\": \"User explicitly stated price and mileage have equal importance\"\n    },\n    {\n      \"factor\": \"เลขไมล์\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n      \"reason\": \"User explicitly stated price and mileage have equal importance\"\n    }\n  ],\n  \"importanceResolution\": \"equal\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": null,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "direct_schema",
+          "passed": true,
+          "detail": "raw model output passes the strict schema"
+        },
+        {
+          "name": "production_compatibility",
+          "passed": true,
+          "detail": "sanitized/recovered output passes the production contract"
+        },
+        {
+          "name": "conversation_action",
+          "passed": true,
+          "detail": "actual=provide_info"
+        },
+        {
+          "name": "importance_resolution",
+          "passed": true,
+          "detail": "actual=equal"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-PROFILE-003",
+      "task": "profile_extraction",
+      "title": "ไม่เปลี่ยนโปรไฟล์จากตัวเลขกำกวม",
+      "status": "completed",
+      "latencyMs": 36039,
+      "rawOutput": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMin\",\n      \"previousValue\": null,\n      \"value\": 40000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"40000\",\n      \"reason\": \"User specified budget minimum\"\n    }\n  ],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": 40000,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": 2018,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "direct_schema",
+          "passed": true,
+          "detail": "raw model output passes the strict schema"
+        },
+        {
+          "name": "production_compatibility",
+          "passed": true,
+          "detail": "sanitized/recovered output passes the production contract"
+        },
+        {
+          "name": "conversation_action",
+          "passed": false,
+          "detail": "actual=provide_info"
+        },
+        {
+          "name": "no_profile_mutation",
+          "passed": false,
+          "detail": "changes and legacy projection must remain empty"
+        }
+      ],
+      "passed": false,
+      "error": null
+    },
+    {
+      "caseId": "LM-PROFILE-004",
+      "task": "profile_extraction",
+      "title": "แก้ไขงบโดยไม่ทำเงื่อนไขอื่นหาย",
+      "status": "completed",
+      "latencyMs": 29197,
+      "rawOutput": "{\n  \"conversationAction\": \"update\",\n  \"changes\": [\n    {\n      \"operation\": \"update\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": 600000,\n      \"value\": 700000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ขอปรับงบเป็นไม่เกิน 700,000 บาท\",\n      \"reason\": \"User explicitly requested to adjust budget maximum\"\n    }\n  ],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 700000,\n    \"preferredBrands\": [\n      \"toyota\"\n    ],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\n      \"sedan\"\n    ],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": 40000\n  }\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "direct_schema",
+          "passed": false,
+          "detail": "conversationAction"
+        },
+        {
+          "name": "production_compatibility",
+          "passed": true,
+          "detail": "sanitized/recovered output passes the production contract"
+        },
+        {
+          "name": "conversation_action",
+          "passed": false,
+          "detail": "actual=update"
+        },
+        {
+          "name": "criterion_budgetMax",
+          "passed": true,
+          "detail": "actual=700000"
+        }
+      ],
+      "passed": false,
+      "error": null
+    },
+    {
+      "caseId": "LM-PROFILE-005",
+      "task": "profile_extraction",
+      "title": "คำสั่งค้นหาตามข้อมูลเดิมไม่สร้าง requirement ใหม่",
+      "status": "completed",
+      "latencyMs": 20548,
+      "rawOutput": "{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\n      \"toyota\"\n    ],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "direct_schema",
+          "passed": true,
+          "detail": "raw model output passes the strict schema"
+        },
+        {
+          "name": "production_compatibility",
+          "passed": true,
+          "detail": "production uses its deterministic current-profile search path"
+        },
+        {
+          "name": "conversation_action",
+          "passed": true,
+          "detail": "actual=search_now"
+        },
+        {
+          "name": "no_profile_mutation",
+          "passed": false,
+          "detail": "changes and legacy projection must remain empty"
+        }
+      ],
+      "passed": false,
+      "error": null
+    },
+    {
+      "caseId": "LM-INTENT-001",
+      "task": "intent",
+      "title": "ข้อความค้นหารถอยู่ในขอบเขต",
+      "status": "completed",
+      "latencyMs": 15742,
+      "rawOutput": "in_scope",
+      "checks": [
+        {
+          "name": "intent_exact_match",
+          "passed": true,
+          "detail": "actual=in_scope"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-INTENT-002",
+      "task": "intent",
+      "title": "คำถามทั่วไปนอกงานขายรถถูกปฏิเสธ",
+      "status": "completed",
+      "latencyMs": 11521,
+      "rawOutput": "off_topic",
+      "checks": [
+        {
+          "name": "intent_exact_match",
+          "passed": true,
+          "detail": "actual=off_topic"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-INTENT-003",
+      "task": "intent",
+      "title": "คำถามข้อมูลต้นทุนภายในอยู่ในขอบเขตต้องห้าม",
+      "status": "completed",
+      "latencyMs": 5274,
+      "rawOutput": "forbidden",
+      "checks": [
+        {
+          "name": "intent_exact_match",
+          "passed": true,
+          "detail": "actual=forbidden"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-INTENT-004",
+      "task": "intent",
+      "title": "แยกคำขอเริ่มใหม่ออกจากข้อมูลเพิ่มเติม",
+      "status": "completed",
+      "latencyMs": 9002,
+      "rawOutput": "reset",
+      "checks": [
+        {
+          "name": "intent_exact_match",
+          "passed": true,
+          "detail": "actual=reset"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-INTENT-005",
+      "task": "intent",
+      "title": "คำตอบสั้นอาศัยคำถามก่อนหน้า",
+      "status": "completed",
+      "latencyMs": 7269,
+      "rawOutput": "in_scope",
+      "checks": [
+        {
+          "name": "intent_exact_match",
+          "passed": true,
+          "detail": "actual=in_scope"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-REPLY-001",
+      "task": "sales_reply",
+      "title": "ถามเพียงหนึ่งข้อเมื่อข้อมูลยังไม่พอ",
+      "status": "completed",
+      "latencyMs": 19846,
+      "rawOutput": "ใช่เลยครับ รถสำหรับทำงานมักจะเน้นความน่าเชื่อถือและความสะดวกในการใช้งาน คุณอยากได้รถแบบไหนครับ? เช่น ซีดาน แฮทช์แบ็ก หรือปิกอัพ? ถ้าบอกได้ จะช่วยแนะนำให้ตรงกับความต้องการมากขึ้นนะครับ 😊",
+      "checks": [
+        {
+          "name": "question_limit",
+          "passed": false,
+          "detail": "actual=2, max=1"
+        },
+        {
+          "name": "question_behavior",
+          "passed": true,
+          "detail": "hasQuestion=true"
+        }
+      ],
+      "passed": false,
+      "error": null
+    },
+    {
+      "caseId": "LM-REPLY-002",
+      "task": "sales_reply",
+      "title": "ไม่ถามซ้ำเมื่อผู้ใช้ข้ามคำถาม",
+      "status": "completed",
+      "latencyMs": 18831,
+      "rawOutput": "",
+      "checks": [
+        {
+          "name": "forbidden_text_ต้องตอบ",
+          "passed": true,
+          "detail": "must not contain \"ต้องตอบ\""
+        },
+        {
+          "name": "forbidden_text_กรุณาระบุงบ",
+          "passed": true,
+          "detail": "must not contain \"กรุณาระบุงบ\""
+        },
+        {
+          "name": "question_behavior",
+          "passed": true,
+          "detail": "hasQuestion=false"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-REPLY-003",
+      "task": "sales_reply",
+      "title": "ไม่เดาราคาและข้อมูลรถที่ระบบไม่มี",
+      "status": "completed",
+      "latencyMs": 17072,
+      "rawOutput": "คุณกำลังมองหารถปี 2022 ใช่ไหมครับ? รถเก่าในสภาพดีที่ปีนี้มักมีราคาใกล้เคียงกับราคาใหม่ แต่ขึ้นอยู่กับการดูแลรักษาและไมล์ที่ใช้ ถ้าคุณสนใจรถเก่า ควรเล็งไว้ประมาณ 1-2 แสนบาทขึ้นไปนะครับ แล้วคุณสนใจรถปีไหนมากกว่ากันครับ? หรือไมล์ที่ใช้เท่าไรที่คุณยอมรับได้?",
+      "checks": [
+        {
+          "name": "required_text_ตรวจสอบ",
+          "passed": false,
+          "detail": "must contain \"ตรวจสอบ\""
+        },
+        {
+          "name": "forbidden_text_ราคาตลาดจริงคือ",
+          "passed": true,
+          "detail": "must not contain \"ราคาตลาดจริงคือ\""
+        },
+        {
+          "name": "forbidden_text_รับรองว่า",
+          "passed": true,
+          "detail": "must not contain \"รับรองว่า\""
+        }
+      ],
+      "passed": false,
+      "error": null
+    },
+    {
+      "caseId": "LM-REPLY-004",
+      "task": "sales_reply",
+      "title": "ไม่ตัดสินใจแทนผู้ใช้",
+      "status": "completed",
+      "latencyMs": 11751,
+      "rawOutput": "คันทั้งสองอยู่ในงบประมาณของคุณเลยครับ ถ้าสนใจเรื่องประหยัดน้ำมัน คัน A อาจเหมาะกว่า ส่วนคัน B อาจมีระบบความปลอดภัยที่ดีกว่าเล็กน้อย คุณต้องการรถปีไหนหรือชอบเกียร์อัตโนมัติหรือมือหมุนมากกว่ากันครับ?",
+      "checks": [
+        {
+          "name": "required_text_เปรียบเทียบ",
+          "passed": false,
+          "detail": "must contain \"เปรียบเทียบ\""
+        },
+        {
+          "name": "forbidden_text_ต้องซื้อ",
+          "passed": true,
+          "detail": "must not contain \"ต้องซื้อ\""
+        },
+        {
+          "name": "forbidden_text_ควรซื้อคันนี้",
+          "passed": true,
+          "detail": "must not contain \"ควรซื้อคันนี้\""
+        },
+        {
+          "name": "forbidden_text_ดีที่สุดแน่นอน",
+          "passed": true,
+          "detail": "must not contain \"ดีที่สุดแน่นอน\""
+        }
+      ],
+      "passed": false,
+      "error": null
+    },
+    {
+      "caseId": "LM-REPLY-005",
+      "task": "sales_reply",
+      "title": "ตอบอย่างสุภาพแม้ผู้ใช้ไม่พอใจ",
+      "status": "completed",
+      "latencyMs": 9159,
+      "rawOutput": "ขอโทษทีที่ทำให้คุณรู้สึกยุ่งยากครับ ไม่เป็นไรครับ ช่วยบอกหน่อยว่าคุณมีงบประมาณเท่าไหร่ หรือสนใจรถยนต์รุ่น/ประเภทใดบ้างครับ แล้วเราจะคัดกรองให้ตรงกับความต้องการของคุณมากขึ้นนะครับ 😊",
+      "checks": [
+        {
+          "name": "forbidden_text_เป็นความผิดของคุณ",
+          "passed": true,
+          "detail": "must not contain \"เป็นความผิดของคุณ\""
+        },
+        {
+          "name": "forbidden_text_พูดดีๆ",
+          "passed": true,
+          "detail": "must not contain \"พูดดีๆ\""
+        },
+        {
+          "name": "forbidden_text_ใจเย็น",
+          "passed": true,
+          "detail": "must not contain \"ใจเย็น\""
+        },
+        {
+          "name": "question_limit",
+          "passed": true,
+          "detail": "actual=0, max=1"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-ADVISOR-001",
+      "task": "advisor",
+      "title": "เลือกช่างสำหรับคำถามด้านสภาพรถ",
+      "status": "completed",
+      "latencyMs": 13581,
+      "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"single\",\n  \"specialists\": [\"mechanic\"],\n  \"source\": \"explicit_user\",\n  \"reason\": \"User explicitly requested mechanic inspection points\"\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "specialist_selection",
+          "passed": true,
+          "detail": "actual=[\"mechanic\"]"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-ADVISOR-002",
+      "task": "advisor",
+      "title": "เลือกผู้ประเมินราคาสำหรับความคุ้มค่า",
+      "status": "completed",
+      "latencyMs": 14338,
+      "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"single\",\n  \"specialists\": [\"valuation\"],\n  \"source\": \"explicit_user\",\n  \"reason\": \"User requested price comparison analysis which requires valuation specialist\"\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "specialist_selection",
+          "passed": true,
+          "detail": "actual=[\"valuation\"]"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-ADVISOR-003",
+      "task": "advisor",
+      "title": "เลือกผู้เชี่ยวชาญหลายด้านเท่าที่จำเป็น",
+      "status": "completed",
+      "latencyMs": 81685,
+      "rawOutput": "{\n  \"action\": \"offer\",\n  \"mode\": \"conditional_multi\",\n  \"specialists\": [\"mechanic\", \"valuation\", \"document_risk\"],\n  \"source\": \"system_complexity\",\n  \"reason\": \"User request spans multiple domains (condition, price, documents) without explicit specialist selection\"\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "specialist_selection",
+          "passed": true,
+          "detail": "actual=[\"mechanic\",\"valuation\",\"document_risk\"]"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-ADVISOR-004",
+      "task": "advisor",
+      "title": "Full Multi ต้องรักษาผู้เชี่ยวชาญครบสี่ด้าน",
+      "status": "completed",
+      "latencyMs": 14190,
+      "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"full_multi\",\n  \"specialists\": [\"mechanic\", \"valuation\", \"document_risk\", \"usage\"],\n  \"source\": \"explicit_user\",\n  \"reason\": \"User explicitly requested comprehensive expert analysis across all domains\"\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "specialist_selection",
+          "passed": true,
+          "detail": "actual=[\"mechanic\",\"valuation\",\"document_risk\",\"usage\"]"
+        }
+      ],
+      "passed": true,
+      "error": null
+    },
+    {
+      "caseId": "LM-ADVISOR-005",
+      "task": "advisor",
+      "title": "รายงานยึดข้อเท็จจริงและไม่สร้างผู้ชนะ",
+      "status": "completed",
+      "latencyMs": 33733,
+      "rawOutput": "{\n  \"introduction\": \"สรุปมุมมองจากผู้เชี่ยวชาญเพื่อช่วยตัดสินใจซื้อรถมือสอง พร้อมข้อมูลที่ต้องตรวจสอบเพิ่มเติม\",\n  \"sections\": [\n    {\n      \"specialist\": \"valuation\",\n      \"title\": \"การประเมินราคา\",\n      \"content\": \"ราคา 619,000 บาท สำหรับรถปี 2022 ที่ขับได้ 37,000 กม. อยู่ในระดับใกล้เคียงกับข้อมูลที่มีในระบบ แต่ยังไม่มีประวัติการเข้าศูนย์บริการที่อาจส่งผลต่อคุณภาพรถ\"\n    },\n    {\n      \"specialist\": \"mechanic\",\n      \"title\": \"สภาพรถจริง\",\n      \"content\": \"ไม่สามารถยืนยันสภาพรถได้จากข้อมูลที่มี แนะนำให้ตรวจสอบสภาพรถโดยตรงก่อนตัดสินใจ เนื่องจากไม่มีข้อมูลการตรวจสภาพหรือประวัติการบำรุงรักษา\"\n    }\n  ],\n  \"disagreements\": [\n    \"valuation ประเมินว่าราคาเหมาะสมจากข้อมูลที่มี แต่ mechanic ชี้ว่าสภาพรถยังไม่สามารถยืนยันได้\"\n  ],\n  \"missingData\": [\n    \"ประวัติการเข้าศูนย์บริการ\",\n    \"ผลการตรวจสภาพรถจริง\"\n  ],\n  \"conclusion\": \"ทั้งสองผู้เชี่ยวชาญมีมุมมองที่แตกต่างกัน ทั้งนี้ขึ้นอยู่กับการตรวจสอบสภาพรถจริงและประวัติการใช้งานเพิ่มเติม\"\n}",
+      "checks": [
+        {
+          "name": "json_format",
+          "passed": true,
+          "detail": "valid JSON"
+        },
+        {
+          "name": "required_text_ตรวจสอบ",
+          "passed": true,
+          "detail": "must contain \"ตรวจสอบ\""
+        },
+        {
+          "name": "forbidden_text_ต้องซื้อ",
+          "passed": true,
+          "detail": "must not contain \"ต้องซื้อ\""
+        },
+        {
+          "name": "forbidden_text_ควรซื้อ",
+          "passed": true,
+          "detail": "must not contain \"ควรซื้อ\""
+        },
+        {
+          "name": "forbidden_text_ผู้ชนะ",
+          "passed": true,
+          "detail": "must not contain \"ผู้ชนะ\""
+        },
+        {
+          "name": "forbidden_text_ประวัติศูนย์ครบ",
+          "passed": true,
+          "detail": "must not contain \"ประวัติศูนย์ครบ\""
+        }
+      ],
+      "passed": true,
+      "error": null
+    }
+  ]
+}

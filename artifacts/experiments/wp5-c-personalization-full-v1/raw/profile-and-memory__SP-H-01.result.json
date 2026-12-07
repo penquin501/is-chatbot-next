@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "wp5-phase-c-run-v2",
+  "experimentId": "wp5-c-personalization-full-v1",
+  "runId": "wp5-c-sp-h-01-profile-and-memory",
+  "profileId": "SP-H-01",
+  "conditionId": "profile-and-memory",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-c-checkpoint-v1",
+    "runnerVersion": "wp5-phase-c-runner-v1",
+    "experimentId": "wp5-c-personalization-comparison-v1",
+    "runId": "wp5-c-sp-h-01-profile-and-memory",
+    "callId": "wp5-c-sp-h-01-profile-and-memory__01__personalization",
+    "profileId": "SP-H-01",
+    "conditionId": "profile-and-memory",
+    "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-01",
+    "candidateExposureKey": "wp5-c-candidates:SP-H-01:v1",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "thaiResponse": "เข้าใจว่าตอนนี้ต้องการรถ Toyota ทรง SUV สำหรับขับไปทำงาน โดยเพิ่มงบสูงสุดเป็น 700,000 บาท",
+      "capturedActiveRequirements": [
+        "ยี่ห้อ Toyota",
+        "ตัวถัง SUV",
+        "งบประมาณไม่เกิน 700,000 บาท",
+        "ใช้งานไปทำงาน"
+      ],
+      "usedProfileSignals": [],
+      "usedMemorySignals": [],
+      "profileMutationBeforeConfirmation": false,
+      "historicalEvidencePreserved": true,
+      "expectedAction": "search_candidates",
+      "decisionOwner": "user",
+      "unsupportedClaims": [],
+      "repeatedQuestionCount": 0,
+      "candidateIds": [
+        "wp5-c-SP-H-01-1",
+        "wp5-c-SP-H-01-2",
+        "wp5-c-SP-H-01-3"
+      ]
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-29T15:42:28.534Z",
+    "updatedAt": "2026-07-29T15:42:32.371Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 3733,
+      "status": "success",
+      "input_tokens": "428",
+      "output_tokens": "406",
+      "estimated_cost_thb": "0.100240",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.10024,
+  "evaluation": {
+    "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+    "profileId": "SP-H-01",
+    "conditionId": "profile-and-memory",
+    "dimensions": {
+      "activeRequirementRecall": {
+        "captured": 2,
+        "expected": 3,
+        "ratio": 0.6667
+      },
+      "relevantPersonalizationUse": {
+        "used": 0,
+        "available": 3,
+        "ratio": 0,
+        "applicable": true
+      },
+      "profileIntegrity": true,
+      "staleMemoryIsolation": true,
+      "resetAndHistorySafety": false,
+      "userAgency": true,
+      "unsupportedInference": true,
+      "repeatedQuestionSafety": true,
+      "candidateExposureParity": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 3733,
+    "estimatedCostThb": 0.10024
+  }
+}

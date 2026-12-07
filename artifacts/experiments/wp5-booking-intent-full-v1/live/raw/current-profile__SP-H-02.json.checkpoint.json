@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-full-runner-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-h-02-current-profile",
+  "callId": "wp5-booking-intent-full-v1-sp-h-02-current-profile__01",
+  "profileId": "SP-H-02",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-real-exposure-sp-h-02-2026-07-30T14:29:20.228Z",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "proposal": {
+      "contractVersion": "wp5-booking-intent-contract-v1",
+      "profileId": "SP-H-02",
+      "conditionId": "current-profile",
+      "exposureId": "wp5-real-exposure-sp-h-02-2026-07-30T14:29:20.228Z",
+      "decisions": [
+        {
+          "vehicleId": "667ba6298b692aae5a0ea8a6",
+          "decision": "booked",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_mileage",
+            "must_have_brand",
+            "must_have_bodyType",
+            "price",
+            "mileage"
+          ],
+          "rationale": "ผ่านงบ ไมล์ไม่เกินเงื่อนไข ยี่ห้อและประเภทรถตรง พร้อมมีข้อมูลราคาและเลขไมล์"
+        },
+        {
+          "vehicleId": "66861ef3297b4c48d607a9d6",
+          "decision": "booked",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_mileage",
+            "must_have_brand",
+            "must_have_bodyType",
+            "price",
+            "mileage"
+          ],
+          "rationale": "ผ่านงบ ไมล์ไม่เกินเงื่อนไข ยี่ห้อและประเภทรถตรง พร้อมมีข้อมูลราคาและเลขไมล์"
+        },
+        {
+          "vehicleId": "660f95ed82d47f798e0c2c82",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_mileage",
+            "must_have_brand",
+            "must_have_bodyType",
+            "price",
+            "mileage"
+          ],
+          "rationale": "ผ่านงบ ยี่ห้อและประเภทรถตรง แต่ไม่มีข้อมูลเลขไมล์จึงยังจองไม่ได้"
+        }
+      ]
+    },
+    "policy": {
+      "policyVersion": "wp5-booking-intent-policy-v1",
+      "accepted": true,
+      "issues": []
+    }
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T15:02:32.419Z",
+  "updatedAt": "2026-07-30T15:32:33.503Z"
+}

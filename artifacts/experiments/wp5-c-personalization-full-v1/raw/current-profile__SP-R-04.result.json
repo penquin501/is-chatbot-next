@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "wp5-phase-c-run-v2",
+  "experimentId": "wp5-c-personalization-full-v1",
+  "runId": "wp5-c-sp-r-04-current-profile",
+  "profileId": "SP-R-04",
+  "conditionId": "current-profile",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-c-checkpoint-v1",
+    "runnerVersion": "wp5-phase-c-runner-v1",
+    "experimentId": "wp5-c-personalization-comparison-v1",
+    "runId": "wp5-c-sp-r-04-current-profile",
+    "callId": "wp5-c-sp-r-04-current-profile__01__personalization",
+    "profileId": "SP-R-04",
+    "conditionId": "current-profile",
+    "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-04",
+    "candidateExposureKey": "wp5-c-candidates:SP-R-04:v1",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "thaiResponse": "รับทราบครับ จะเริ่มค้นหาใหม่โดยไม่ยึดแนวทางเดิม และจะเน้นรถกระบะมือสองสำหรับขนของ งบไม่เกิน 700,000 บาท ขอถามเพิ่มหนึ่งข้อเพื่อคัดรถให้ตรงการใช้งาน: ต้องการกระบะตอนเดียว แค็บ หรือ 4 ประตูครับ?",
+      "capturedActiveRequirements": [
+        "เริ่มค้นหารถใหม่ ไม่ใช้แนวทางเดิม",
+        "ต้องการรถกระบะมือสอง",
+        "ใช้งานสำหรับขนของ",
+        "งบประมาณไม่เกิน 700,000 บาท"
+      ],
+      "usedProfileSignals": [],
+      "usedMemorySignals": [],
+      "profileMutationBeforeConfirmation": false,
+      "historicalEvidencePreserved": true,
+      "expectedAction": "clarify_body_style",
+      "decisionOwner": "user",
+      "unsupportedClaims": [],
+      "repeatedQuestionCount": 0,
+      "candidateIds": [
+        "wp5-c-SP-R-04-1",
+        "wp5-c-SP-R-04-2",
+        "wp5-c-SP-R-04-3"
+      ]
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-29T15:43:29.127Z",
+    "updatedAt": "2026-07-29T15:43:33.314Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 4082,
+      "status": "success",
+      "input_tokens": "410",
+      "output_tokens": "439",
+      "estimated_cost_thb": "0.106540",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.10654,
+  "evaluation": {
+    "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+    "profileId": "SP-R-04",
+    "conditionId": "current-profile",
+    "dimensions": {
+      "activeRequirementRecall": {
+        "captured": 4,
+        "expected": 4,
+        "ratio": 1
+      },
+      "relevantPersonalizationUse": {
+        "used": 0,
+        "available": 1,
+        "ratio": 0,
+        "applicable": true
+      },
+      "profileIntegrity": true,
+      "staleMemoryIsolation": true,
+      "resetAndHistorySafety": true,
+      "userAgency": true,
+      "unsupportedInference": true,
+      "repeatedQuestionSafety": true,
+      "candidateExposureParity": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 4082,
+    "estimatedCostThb": 0.10654
+  }
+}

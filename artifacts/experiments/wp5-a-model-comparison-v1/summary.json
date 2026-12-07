@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "wp5-phase-a-summary-v1",
+  "experimentId": "wp5-a-model-comparison-v1",
+  "protocolVersion": "wp5-protocol-v3",
+  "datasetVersion": "wp5-synthetic-2026-07-29-v1",
+  "evaluatorVersion": "requirement-understanding-v1",
+  "scenarioFixtureVersion": "wp5-phase-a-scenario-fixtures-v1",
+  "generatedAt": "2026-07-29T13:01:09.517Z",
+  "selectedBatch": "all",
+  "storesContentInSupabase": false,
+  "plannedConversations": 72,
+  "completedConversations": 72,
+  "passedConversations": 45,
+  "qualityFailures": 27,
+  "technicalFailures": 0,
+  "totalCostThb": 27.017488,
+  "hardLimitThb": 800,
+  "withinBudget": true,
+  "conditions": [
+    {
+      "conditionId": "openai-luna",
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "completed": 24,
+      "passed": 17,
+      "qualityFailures": 7,
+      "technicalFailures": 0
+    },
+    {
+      "conditionId": "claude-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "completed": 24,
+      "passed": 15,
+      "qualityFailures": 9,
+      "technicalFailures": 0
+    },
+    {
+      "conditionId": "openrouter-qwen",
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "completed": 24,
+      "passed": 13,
+      "qualityFailures": 11,
+      "technicalFailures": 0
+    }
+  ],
+  "metrics": [
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "role": "profile",
+      "status": "success",
+      "run_count": "30",
+      "input_tokens": "88372",
+      "output_tokens": "35389",
+      "estimated_cost_thb": "18.572190"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "role": "sales",
+      "status": "success",
+      "run_count": "8",
+      "input_tokens": "17431",
+      "output_tokens": "1850",
+      "estimated_cost_thb": "1.867670"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "role": "profile",
+      "status": "success",
+      "run_count": "30",
+      "input_tokens": "53615",
+      "output_tokens": "17602",
+      "estimated_cost_thb": "5.572945"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "role": "sales",
+      "status": "success",
+      "run_count": "7",
+      "input_tokens": "9021",
+      "output_tokens": "863",
+      "estimated_cost_thb": "0.496965"
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "role": "profile",
+      "status": "error",
+      "run_count": "1",
+      "input_tokens": "0",
+      "output_tokens": "0",
+      "estimated_cost_thb": "0"
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "role": "profile",
+      "status": "success",
+      "run_count": "30",
+      "input_tokens": "55267",
+      "output_tokens": "14884",
+      "estimated_cost_thb": "0.460607"
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "role": "sales",
+      "status": "success",
+      "run_count": "8",
+      "input_tokens": "10727",
+      "output_tokens": "692",
+      "estimated_cost_thb": "0.047111"
+    }
+  ],
+  "leakageCheck": {
+    "expectedAnswersPassedToModel": false,
+    "rawContentStoredOnlyLocally": true,
+    "supabaseContentColumnsWritten": false,
+    "passed": true
+  },
+  "status": "complete"
+}

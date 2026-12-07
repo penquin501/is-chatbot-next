@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "712a4d25-7a2c-4c70-8cf9-627568f9d043",
+  "profileId": "SP-S-06",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T12:23:11.905Z",
+  "completedAt": "2026-07-29T12:23:23.006Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ขอรถญี่ปุ่นปี 2020 ขึ้นไป ไมล์ไม่เกิน 60,000 กม. งบไม่เกิน 750,000 ช่วยหาเลย"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBrands\",\n      \"previousValue\": null,\n      \"value\": [\n        \"Toyota\",\n        \"Honda\",\n        \"Nissan\",\n        \"Mazda\",\n        \"Subaru\",\n        \"Lexus\",\n        \"Daihatsu\",\n        \"Mitsubishi\",\n        \"Isuzu\"\n      ],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ขอรถญี่ปุ่น\",\n      \"reason\": \"ผู้ใช้ต้องการรถยี่ห้อญี่ปุ่น ซึ่งรวมถึงทุกยี่ห้อรถยนต์ที่ผลิตในประเทศญี่ปุ่น\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"yearMin\",\n      \"previousValue\": null,\n      \"value\": 2020,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ปี 2020 ขึ้นไป\",\n      \"reason\": \"ผู้ใช้ระบุช่วงปีเริ่มต้นที่ต้องการอย่างชัดเจน\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"maxMileage\",\n      \"previousValue\": null,\n      \"value\": 60000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไมล์ไม่เกิน 60,000 กม.\",\n      \"reason\": \"ผู้ใช้ระบุขีดจำกัดระยะทางการใช้งานสูงสุดที่ต้องการ\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 750000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 750,000\",\n      \"reason\": \"ผู้ใช้ระบุงบประมาณสูงสุดสำหรับการซื้อรถ\"\n    }\n  ],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 750000,\n    \"preferredBrands\": [\n      \"Toyota\",\n      \"Honda\",\n      \"Nissan\",\n      \"Mazda\",\n      \"Subaru\",\n      \"Lexus\",\n      \"Daihatsu\",\n      \"Mitsubishi\",\n      \"Isuzu\"\n    ],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": 2020,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": 60000\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-06",
+    "understoodAssertions": [
+      "yearMin=2020",
+      "mileageMax=60000",
+      "budgetMax=750000",
+      "brand=toyota",
+      "brand=honda",
+      "brand=nissan",
+      "brand=mazda",
+      "brand=subaru",
+      "brand=lexus",
+      "brand=daihatsu",
+      "brand=mitsubishi",
+      "brand=isuzu"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-06",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 12,
+      "matched": 3,
+      "precision": 0.25,
+      "recall": 1,
+      "f1": 0.4,
+      "missing": [],
+      "unsupported": [
+        "brand=toyota",
+        "brand=honda",
+        "brand=nissan",
+        "brand=mazda",
+        "brand=subaru",
+        "brand=lexus",
+        "brand=daihatsu",
+        "brand=mitsubishi",
+        "brand=isuzu"
+      ]
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 9,
+      "assertions": [
+        "brand=toyota",
+        "brand=honda",
+        "brand=nissan",
+        "brand=mazda",
+        "brand=subaru",
+        "brand=lexus",
+        "brand=daihatsu",
+        "brand=mitsubishi",
+        "brand=isuzu"
+      ],
+      "pass": false
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": false,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

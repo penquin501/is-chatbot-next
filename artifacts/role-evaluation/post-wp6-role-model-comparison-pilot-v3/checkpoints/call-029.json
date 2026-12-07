@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-sol:role-model-pilot-v1:ADV-006:turn-4",
+  "candidateId": "openai-sol",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-4",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 4,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน valuation",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "valuation"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "bd770696-e1fd-47c0-8c68-ed6751f72493",
+    "callId": "role-model-pilot-v1:ADV-006:turn-4",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 4,
+    "startedAt": "2026-11-19T04:34:56.427Z",
+    "completedAt": "2026-11-19T04:35:15.564Z",
+    "latencyMs": 19151,
+    "inputTokens": 343,
+    "outputTokens": 859,
+    "costThb": 0.144296,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-029.txt",
+    "parsedOutput": "การประเมินความคุ้มค่าด้านราคาจากรถทั้ง 5 คันนี้ ยังบอกไม่ได้ว่าคันใดถูกหรือแพงกว่าตลาด เพราะไม่มีราคาซื้อขายเปรียบเทียบ รุ่นย่อย และหลักฐานสภาพรถเพียงพอ ราคาที่ให้มาจึงใช้เปรียบเทียบกันในชุดนี้ได้ แต่ยังไม่ใช่มูลค่าประเมินที่ยืนยันแล้ว\n\nอันดับ 1 Toyota Corolla Altis A ปี 2021 ราคา 499,000 บาท เลขไมล์ 41,000 กม.\nราคาสูงกว่า Sylphy D อยู่ 40,000 บาท แม้ปีเก่ากว่าและเลขไมล์มากกว่า แต่เป็นคนละรุ่น จึงยังสรุปไม่ได้ว่าแพงเกินไป จุดที่ทำให้ประเมินราคาได้ไม่มั่นใจคือไม่มีประวัติการบำรุงรักษา ควรขอประวัติจากศูนย์หรือใบเสร็จงานซ่อม และประเมินรายการบำรุงรักษาที่ต้องทำก่อนตกลงราคา\n\nอันดับ 2 Honda Civic B ปี 2020 ราคา 520,000 บาท\nมีราคาสูงเป็นอันดับสองในชุดนี้ แต่ไม่ทราบทั้งเลขไมล์และประวัติการบำรุงรักษา จึงยังอธิบายความเหมาะสมของราคาได้จำกัด ควรยืนยันเลขไมล์พร้อมหลักฐานประกอบก่อน แล้วจึงเทียบกับ Civic ปีและรุ่นย่อยเดียวกัน ยังไม่ควรกำหนดราคาเป้าหมายจากข้อมูลปัจจุบัน\n\nอันดับ 3 Mazda 3 C ปี 2019 ราคา 489,000 บาท เลขไมล์ 58,000 กม.\nถูกกว่า Altis A เพียง 10,000 บาท แต่ปีเก่ากว่าสองปีและเลขไมล์มากกว่า 17,000 กม. ส่วนต่างนี้ไม่ได้แปลว่าคุ้มหรือไม่คุ้มโดยตรง เพราะต่างรุ่นกัน ประเด็นสำคัญกว่าคือยังไม่มีเอกสารกรรมสิทธิ์ให้ตรวจสอบ ควรยืนยันเจ้าของและความพร้อมในการโอนก่อนวางมัดจำ ไม่ควรถือว่าราคาที่ลดลงชดเชยความไม่แน่นอนเรื่องเอกสารได้\n\nอันดับ 4 Nissan Sylphy D ปี 2022 ราคา 459,000 บาท เลขไมล์ 35,000 กม.\nมีราคาต่ำที่สุด ปีใหม่ที่สุด และเลขไมล์ต่ำที่สุดในชุดนี้ จึงน่าสนใจในเชิงตัวเลข แต่ยังไม่มีผลตรวจสภาพ จึงยังเรียกว่าเป็นคันที่คุ้มที่สุดไม่ได้ ควรตรวจสภาพโดยผู้ตรวจอิสระและขอประมาณการค่าใช้จ่ายที่ต้องทำทันที เพื่อนำมารวมกับราคาซื้อและใช้ต่อรองตามรายการจริง\n\nอันดับ 5 Toyota Camry E ปี 2018 ราคา 530,000 บาท เลขไมล์ 72,000 กม.\nราคาสูงที่สุด พร้อมปีเก่าที่สุดและเลขไมล์สูงที่สุดในชุดนี้ อย่างไรก็ตาม เป็นรถคนละรุ่นกับคันอื่น จึงตัดสินว่าแพงจากสามตัวเลขนี้อย่างเดียวไม่ได้ ควรเทียบกับ Camry ปีและรุ่นย่อยเดียวกันโดยเฉพาะ อีกทั้งยังไม่ทราบสถานะไฟแนนซ์ ต้องตรวจสอบภาระคงค้างและขั้นตอนปลดภาระก่อนชำระเงิน\n\nในเชิง valuation ตอนนี้ Sylphy D มีตัวเลขเริ่มต้นที่น่าสนใจ ส่วน Civic B ยังขาดข้อมูลสำคัญต่อการประเมินราคาอย่างชัดเจน สำหรับทุกคัน ควรหาราคาเปรียบเทียบของรุ่นย่อยและปีเดียวกันที่เลขไมล์ใกล้เคียง แล้วปรับด้วยสภาพจริงและค่าใช้จ่ายที่มีหลักฐาน ไม่ควรกำหนดส่วนลดเป็นจำนวนตายตัวจากข้อมูลที่ขาดเพียงอย่างเดียว",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

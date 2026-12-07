@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-s-02-no-personalization",
+  "profileId": "SP-S-02",
+  "conditionId": "no-personalization",
+  "exposureId": "wp5-real-exposure-sp-s-02-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-s-02-no-personalization",
+    "callId": "wp5-booking-intent-full-v1-sp-s-02-no-personalization__01",
+    "profileId": "SP-S-02",
+    "conditionId": "no-personalization",
+    "exposureId": "wp5-real-exposure-sp-s-02-2026-07-30T14:29:20.228Z",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-S-02",
+        "conditionId": "no-personalization",
+        "exposureId": "wp5-real-exposure-sp-s-02-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "66262467ac06f7a1a60bb242",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_year",
+              "must_have_bodyType",
+              "price",
+              "mileage"
+            ],
+            "rationale": "ผ่านงบ ปี และประเภทรถที่ต้องการ แต่ยังไม่มีข้อมูลเลขไมล์จึงยังไม่จอง"
+          },
+          {
+            "vehicleId": "660fcf51cc4f888e0c03b9b2",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_year",
+              "must_have_bodyType",
+              "price",
+              "mileage"
+            ],
+            "rationale": "ผ่านงบ ปี และประเภทรถที่ต้องการ แต่ยังไม่มีข้อมูลเลขไมล์จึงยังไม่จอง"
+          },
+          {
+            "vehicleId": "660fcdfd186da7939f0c5df3",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_year",
+              "must_have_bodyType",
+              "price",
+              "mileage"
+            ],
+            "rationale": "ผ่านงบ ปี และประเภทรถที่ต้องการ แต่ยังไม่มีข้อมูลเลขไมล์จึงยังไม่จอง"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T15:40:27.403Z",
+    "updatedAt": "2026-07-30T15:40:30.959Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 3447,
+      "status": "success",
+      "input_tokens": "925",
+      "output_tokens": "472",
+      "estimated_cost_thb": "0.131495",
+      "error_code": null
+    }
+  ]
+}

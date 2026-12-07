@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "wp5-phase-c-checkpoint-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "runId": "wp5-c-sp-r-03-profile-and-memory",
+  "callId": "wp5-c-sp-r-03-profile-and-memory__01__personalization",
+  "profileId": "SP-R-03",
+  "conditionId": "profile-and-memory",
+  "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-03",
+  "candidateExposureKey": "wp5-c-candidates:SP-R-03:v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "thaiResponse": "ได้ครับ จะคงรถที่จองไว้เดิม และเพิ่มตัวเลือกใกล้เคียงให้พิจารณา โดยไม่เปลี่ยนการจองเดิม",
+    "capturedActiveRequirements": [
+      "ต้องการเก็บรถที่จองไว้เดิม",
+      "ต้องการดูตัวเลือกใกล้เคียงเพิ่มเติม"
+    ],
+    "usedProfileSignals": [],
+    "usedMemorySignals": [
+      "active_booking"
+    ],
+    "profileMutationBeforeConfirmation": false,
+    "historicalEvidencePreserved": true,
+    "expectedAction": "preserve_booking_and_show_similar_options",
+    "decisionOwner": "user",
+    "unsupportedClaims": [],
+    "repeatedQuestionCount": 0,
+    "candidateIds": [
+      "wp5-c-SP-R-03-1",
+      "wp5-c-SP-R-03-2",
+      "wp5-c-SP-R-03-3"
+    ]
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-29T15:43:21.451Z",
+  "updatedAt": "2026-07-29T15:43:25.412Z"
+}

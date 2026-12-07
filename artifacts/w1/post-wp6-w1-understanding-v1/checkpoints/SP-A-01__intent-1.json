@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-A-01",
+  "turnIndex": 1,
+  "input": "40000",
+  "expected": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-terra:role-model-pilot-v1:SALE-Q-002:turn-1",
+  "candidateId": "openai-terra",
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "call": {
+    "callId": "role-model-pilot-v1:SALE-Q-002:turn-1",
+    "itemId": "SALE-Q-002",
+    "task": "sales_questioning",
+    "runtimeRole": "sales",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "ยังไม่อยากระบุตอนนี้ ช่วยดูจากข้อมูลที่มีก่อน",
+      "previousAssistantMessage": "มีงบประมาณไว้ประมาณเท่าไร",
+      "currentState": {
+        "usageContext": [
+          "ใช้เดินทางไปทำงาน"
+        ],
+        "preferredBodyTypes": [
+          "sedan"
+        ],
+        "missingFields": [
+          "budget",
+          "year"
+        ],
+        "skippedQuestionKey": "budget"
+      }
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "sales_questioning",
+    "runtimeRole": "sales",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "provider_failure",
+      "errorCode": "unsupported_value",
+      "errorStatus": 400
+    },
+    {
+      "attempt": 2,
+      "status": "provider_failure",
+      "errorCode": "unsupported_value",
+      "errorStatus": 400
+    }
+  ],
+  "result": {
+    "runId": "0aafc575-0b97-4fa6-93c1-ffd626b297fa",
+    "callId": "role-model-pilot-v1:SALE-Q-002:turn-1",
+    "itemId": "SALE-Q-002",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "runtimeRole": "sales",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-18T14:32:19.559Z",
+    "completedAt": "2026-11-18T14:32:20.292Z",
+    "latencyMs": 388,
+    "inputTokens": null,
+    "outputTokens": null,
+    "costThb": null,
+    "technicalStatus": "transport_failure",
+    "rawOutputRef": null,
+    "parsedOutput": null,
+    "deterministicChecks": [],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "technical_failure",
+    "decisionReasons": [
+      "transport_failure: unsupported_value"
+    ]
+  }
+}

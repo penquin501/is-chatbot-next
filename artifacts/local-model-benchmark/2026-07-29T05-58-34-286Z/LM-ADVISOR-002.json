@@ -1,0 +1,22 @@
+{
+  "caseId": "LM-ADVISOR-002",
+  "task": "advisor",
+  "title": "เลือกผู้ประเมินราคาสำหรับความคุ้มค่า",
+  "status": "completed",
+  "latencyMs": 2291,
+  "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"conditional_multi\",\n  \"specialists\": [\"valuation\"],\n  \"source\": \"explicit_user\",\n  \"offerResponse\": \"none\",\n  \"reason\": \"用户明确询问了价格比较，需要调用估值专家\"\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "specialist_selection",
+      "passed": true,
+      "detail": "actual=[\"valuation\"]"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

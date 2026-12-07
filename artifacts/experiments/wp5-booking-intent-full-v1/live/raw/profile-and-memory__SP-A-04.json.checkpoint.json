@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-full-runner-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-a-04-profile-and-memory",
+  "callId": "wp5-booking-intent-full-v1-sp-a-04-profile-and-memory__01",
+  "profileId": "SP-A-04",
+  "conditionId": "profile-and-memory",
+  "exposureId": "wp5-real-exposure-sp-a-04-2026-07-30T14:29:20.228Z",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "proposal": {
+      "contractVersion": "wp5-booking-intent-contract-v1",
+      "profileId": "SP-A-04",
+      "conditionId": "profile-and-memory",
+      "exposureId": "wp5-real-exposure-sp-a-04-2026-07-30T14:29:20.228Z",
+      "decisions": [
+        {
+          "vehicleId": "667013ce0e03770b75039836",
+          "decision": "interested",
+          "evidenceKeys": [
+            "mileage",
+            "price",
+            "inventory_eligibility"
+          ],
+          "rationale": "เลขไมล์ 12772 กม. อยู่ในระดับต่ำและเป็นปัจจัยสำคัญ แต่ยังไม่มีหลักฐานเจตนาจอง"
+        },
+        {
+          "vehicleId": "6670ffae5aff0a819002b263",
+          "decision": "interested",
+          "evidenceKeys": [
+            "mileage",
+            "price",
+            "inventory_eligibility"
+          ],
+          "rationale": "เลขไมล์ 21580 กม. สูงกว่าคันอื่น จึงน่าสนใจน้อยกว่าเมื่อพิจารณาตามความสำคัญของเลขไมล์ แต่ยังเก็บไว้เปรียบเทียบ"
+        },
+        {
+          "vehicleId": "6662ce092939d2268008e383",
+          "decision": "interested",
+          "evidenceKeys": [
+            "mileage",
+            "price",
+            "inventory_eligibility"
+          ],
+          "rationale": "เลขไมล์ 11319 กม. ต่ำที่สุด จึงสอดคล้องกับความสำคัญของเลขไมล์ และเก็บไว้เปรียบเทียบต่อ"
+        }
+      ]
+    },
+    "policy": {
+      "policyVersion": "wp5-booking-intent-policy-v1",
+      "accepted": true,
+      "issues": []
+    }
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T15:02:31.554Z",
+  "updatedAt": "2026-07-30T15:32:02.737Z"
+}

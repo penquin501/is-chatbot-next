@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-a-01-profile-and-memory",
+  "profileId": "SP-A-01",
+  "conditionId": "profile-and-memory",
+  "exposureId": "wp5-real-exposure-sp-a-01-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-a-01-profile-and-memory",
+    "callId": "wp5-booking-intent-full-v1-sp-a-01-profile-and-memory__01",
+    "profileId": "SP-A-01",
+    "conditionId": "profile-and-memory",
+    "exposureId": "wp5-real-exposure-sp-a-01-2026-07-30T14:29:20.228Z",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-A-01",
+        "conditionId": "profile-and-memory",
+        "exposureId": "wp5-real-exposure-sp-a-01-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "decision": "interested",
+            "evidenceKeys": [
+              "inventory_eligibility",
+              "price",
+              "mileage"
+            ],
+            "rationale": "รถผ่านเกณฑ์ความพร้อมในคลัง และมีข้อมูลราคากับเลขไมล์ครบ แต่ยังไม่มีหลักฐานยืนยันความต้องการจอง"
+          },
+          {
+            "vehicleId": "6670ffae5aff0a819002b263",
+            "decision": "interested",
+            "evidenceKeys": [
+              "inventory_eligibility",
+              "price",
+              "mileage"
+            ],
+            "rationale": "รถผ่านเกณฑ์ความพร้อมในคลัง และมีข้อมูลราคากับเลขไมล์ครบ แต่ยังไม่มีหลักฐานยืนยันความต้องการจอง"
+          },
+          {
+            "vehicleId": "6662ce092939d2268008e383",
+            "decision": "interested",
+            "evidenceKeys": [
+              "inventory_eligibility",
+              "price",
+              "mileage"
+            ],
+            "rationale": "รถผ่านเกณฑ์ความพร้อมในคลัง และมีข้อมูลราคากับเลขไมล์ครบ แต่ยังไม่มีหลักฐานยืนยันความต้องการจอง"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T15:42:49.544Z",
+    "updatedAt": "2026-07-30T15:42:53.811Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 4162,
+      "status": "success",
+      "input_tokens": "770",
+      "output_tokens": "558",
+      "estimated_cost_thb": "0.144130",
+      "error_code": null
+    }
+  ]
+}

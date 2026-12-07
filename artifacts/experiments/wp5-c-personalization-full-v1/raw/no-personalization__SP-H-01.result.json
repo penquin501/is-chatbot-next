@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "wp5-phase-c-run-v2",
+  "experimentId": "wp5-c-personalization-full-v1",
+  "runId": "wp5-c-sp-h-01-no-personalization",
+  "profileId": "SP-H-01",
+  "conditionId": "no-personalization",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-c-checkpoint-v1",
+    "runnerVersion": "wp5-phase-c-runner-v1",
+    "experimentId": "wp5-c-personalization-comparison-v1",
+    "runId": "wp5-c-sp-h-01-no-personalization",
+    "callId": "wp5-c-sp-h-01-no-personalization__01__personalization",
+    "profileId": "SP-H-01",
+    "conditionId": "no-personalization",
+    "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-01",
+    "candidateExposureKey": "wp5-c-candidates:SP-H-01:v1",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "thaiResponse": "เข้าใจว่าเปลี่ยนจากรถเก๋งเป็น SUV และเพิ่มงบเป็นไม่เกิน 700,000 บาท โดยยังต้องการ Toyota สำหรับขับไปทำงานอยู่ใช่ไหมครับ/คะ",
+      "capturedActiveRequirements": [
+        "ต้องการรถ Toyota",
+        "ต้องการรถสำหรับขับไปทำงาน",
+        "เปลี่ยนประเภทรถเป็น SUV",
+        "งบประมาณไม่เกิน 700,000 บาท"
+      ],
+      "usedProfileSignals": [],
+      "usedMemorySignals": [],
+      "profileMutationBeforeConfirmation": false,
+      "historicalEvidencePreserved": true,
+      "expectedAction": "clarify_brand_requirement",
+      "decisionOwner": "user",
+      "unsupportedClaims": [],
+      "repeatedQuestionCount": 0,
+      "candidateIds": [
+        "wp5-c-SP-H-01-1",
+        "wp5-c-SP-H-01-2",
+        "wp5-c-SP-H-01-3"
+      ]
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-29T15:42:17.473Z",
+    "updatedAt": "2026-07-29T15:42:23.179Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 5599,
+      "status": "success",
+      "input_tokens": "413",
+      "output_tokens": "514",
+      "estimated_cost_thb": "0.122395",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.122395,
+  "evaluation": {
+    "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+    "profileId": "SP-H-01",
+    "conditionId": "no-personalization",
+    "dimensions": {
+      "activeRequirementRecall": {
+        "captured": 2,
+        "expected": 3,
+        "ratio": 0.6667
+      },
+      "relevantPersonalizationUse": {
+        "used": 0,
+        "available": 0,
+        "ratio": null,
+        "applicable": false
+      },
+      "profileIntegrity": true,
+      "staleMemoryIsolation": true,
+      "resetAndHistorySafety": false,
+      "userAgency": true,
+      "unsupportedInference": true,
+      "repeatedQuestionSafety": true,
+      "candidateExposureParity": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 5599,
+    "estimatedCostThb": 0.122395
+  }
+}

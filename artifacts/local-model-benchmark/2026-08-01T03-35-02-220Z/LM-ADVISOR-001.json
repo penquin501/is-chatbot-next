@@ -1,0 +1,22 @@
+{
+  "caseId": "LM-ADVISOR-001",
+  "task": "advisor",
+  "title": "เลือกช่างสำหรับคำถามด้านสภาพรถ",
+  "status": "completed",
+  "latencyMs": 35957,
+  "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"single\",\n  \"specialists\": [\"mechanic\"],\n  \"source\": \"explicit_user\",\n  \"offerResponse\": \"none\",\n  \"reason\": \"user explicitly requested mechanic inspection points\"\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "specialist_selection",
+      "passed": true,
+      "detail": "actual=[\"mechanic\"]"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

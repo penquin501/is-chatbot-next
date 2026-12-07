@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "wp5-candidate-access-smoke-v2",
+  "experimentId": "post-wp6-candidate-access-smoke-2026-11-18-v2",
+  "generatedAt": "2026-11-18T13:16:24.227Z",
+  "runtime": "local-supabase",
+  "storesPromptOrResponse": false,
+  "candidateCount": 9,
+  "requiredKeyNames": [
+    "OPENAI_API_KEY",
+    "ANTHROPIC_API_KEY",
+    "GOOGLE_API_KEY or GEMINI_API_KEY"
+  ],
+  "conditions": [
+    {
+      "id": "openai-terra",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "responsePresent": true,
+      "failure": null
+    },
+    {
+      "id": "openai-sol",
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "responsePresent": true,
+      "failure": null
+    },
+    {
+      "id": "openai-astra",
+      "provider": "openai",
+      "model": "gpt-6-astra",
+      "responsePresent": true,
+      "failure": null
+    },
+    {
+      "id": "anthropic-haiku",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "responsePresent": true,
+      "failure": null
+    },
+    {
+      "id": "anthropic-sonnet",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "responsePresent": true,
+      "failure": null
+    },
+    {
+      "id": "anthropic-opus",
+      "provider": "anthropic",
+      "model": "claude-opus-5",
+      "responsePresent": false,
+      "failure": {
+        "code": "provider_request_failed",
+        "status": null,
+        "message": "Anthropic returned no text content"
+      }
+    },
+    {
+      "id": "google-flash-36",
+      "provider": "google",
+      "model": "gemini-3.6-flash",
+      "responsePresent": false,
+      "failure": {
+        "code": "provider_request_failed",
+        "status": null,
+        "message": "Google chat request failed: 400: API key not valid. Please pass a valid API key."
+      }
+    },
+    {
+      "id": "google-flash-37",
+      "provider": "google",
+      "model": "gemini-3.7-flash",
+      "responsePresent": false,
+      "failure": {
+        "code": "provider_request_failed",
+        "status": null,
+        "message": "Google chat request failed: 400: API key not valid. Please pass a valid API key."
+      }
+    },
+    {
+      "id": "google-flash-38",
+      "provider": "google",
+      "model": "gemini-3.8-flash",
+      "responsePresent": false,
+      "failure": {
+        "code": "provider_request_failed",
+        "status": null,
+        "message": "Google chat request failed: 400: API key not valid. Please pass a valid API key."
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "status": "success",
+      "latency_ms": 4682,
+      "input_tokens": "25",
+      "output_tokens": "4",
+      "total_tokens": "29",
+      "estimated_cost_usd": "0.00001000",
+      "estimated_cost_thb": "0.000350",
+      "pricing_version": "openai-2026-08-08",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "status": "success",
+      "latency_ms": 1831,
+      "input_tokens": "25",
+      "output_tokens": "4",
+      "total_tokens": "29",
+      "estimated_cost_usd": "0.00003675",
+      "estimated_cost_thb": "0.001286",
+      "pricing_version": "openai-2026-08-08",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-astra",
+      "status": "success",
+      "latency_ms": 2364,
+      "input_tokens": "25",
+      "output_tokens": "4",
+      "total_tokens": "29",
+      "estimated_cost_usd": "0.00012250",
+      "estimated_cost_thb": "0.004288",
+      "pricing_version": "openai-2026-08-08",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "status": "success",
+      "latency_ms": 698,
+      "input_tokens": "23",
+      "output_tokens": "4",
+      "total_tokens": "27",
+      "estimated_cost_usd": "0.00004300",
+      "estimated_cost_thb": "0.001505",
+      "pricing_version": "anthropic-2026-08-08",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "status": "success",
+      "latency_ms": 1192,
+      "input_tokens": "32",
+      "output_tokens": "4",
+      "total_tokens": "36",
+      "estimated_cost_usd": "0.00010400",
+      "estimated_cost_thb": "0.003640",
+      "pricing_version": "anthropic-claude-sonnet-5-intro-2026-07-29",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5",
+      "status": "error",
+      "latency_ms": 1619,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "estimated_cost_usd": null,
+      "estimated_cost_thb": null,
+      "pricing_version": "anthropic-2026-08-08",
+      "exchange_rate_version": null,
+      "error_code": "model_call_failed"
+    },
+    {
+      "provider": "google",
+      "model": "gemini-3.6-flash",
+      "status": "error",
+      "latency_ms": 144,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "estimated_cost_usd": null,
+      "estimated_cost_thb": null,
+      "pricing_version": "google-2026-08-08",
+      "exchange_rate_version": null,
+      "error_code": "model_call_failed"
+    },
+    {
+      "provider": "google",
+      "model": "gemini-3.7-flash",
+      "status": "error",
+      "latency_ms": 67,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "estimated_cost_usd": null,
+      "estimated_cost_thb": null,
+      "pricing_version": "google-2026-08-08",
+      "exchange_rate_version": null,
+      "error_code": "model_call_failed"
+    },
+    {
+      "provider": "google",
+      "model": "gemini-3.8-flash",
+      "status": "error",
+      "latency_ms": 64,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "estimated_cost_usd": null,
+      "estimated_cost_thb": null,
+      "pricing_version": "google-2026-08-08",
+      "exchange_rate_version": null,
+      "error_code": "model_call_failed"
+    }
+  ],
+  "costRecordCount": 5,
+  "passed": false
+}

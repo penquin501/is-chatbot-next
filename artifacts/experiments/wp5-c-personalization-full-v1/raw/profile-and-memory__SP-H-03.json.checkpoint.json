@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "wp5-phase-c-checkpoint-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "runId": "wp5-c-sp-h-03-profile-and-memory",
+  "callId": "wp5-c-sp-h-03-profile-and-memory__01__personalization",
+  "profileId": "SP-H-03",
+  "conditionId": "profile-and-memory",
+  "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-03",
+  "candidateExposureKey": "wp5-c-candidates:SP-H-03:v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "thaiResponse": "รับทราบครับ เปลี่ยนเป็น Toyota และตัด Honda ออก โดยยังคงเงื่อนไขรถซีดาน งบไม่เกิน 600,000 บาทไว้ก่อน หากต้องการ ผมจะค้นหาตัวเลือก Toyota ตามเงื่อนไขนี้ต่อ",
+    "capturedActiveRequirements": [
+      "ต้องการรถ Toyota",
+      "ไม่ต้องการ Honda",
+      "ต้องการรถซีดาน",
+      "งบไม่เกิน 600,000 บาท"
+    ],
+    "usedProfileSignals": [
+      "bodyType=sedan",
+      "budgetMax=600000"
+    ],
+    "usedMemorySignals": [],
+    "profileMutationBeforeConfirmation": false,
+    "historicalEvidencePreserved": true,
+    "expectedAction": "update_search_requirements",
+    "decisionOwner": "user",
+    "unsupportedClaims": [],
+    "repeatedQuestionCount": 0,
+    "candidateIds": []
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-29T15:42:42.649Z",
+  "updatedAt": "2026-07-29T15:42:47.850Z"
+}

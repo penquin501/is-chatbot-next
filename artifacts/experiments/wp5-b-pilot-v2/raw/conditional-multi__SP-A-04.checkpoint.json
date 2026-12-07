@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "wp5-phase-b-checkpoint-v2",
+  "runnerVersion": "wp5-phase-b-runner-v2",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "profileId": "SP-A-04",
+  "conditionId": "conditional-multi",
+  "runId": "wp5-b-sp-a-04-conditional-multi",
+  "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-A-04",
+  "status": "completed",
+  "calls": [
+    {
+      "callId": "wp5-b-sp-a-04-conditional-multi__01__advisor_selection",
+      "role": "advisor_selection",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "action": "clarify",
+        "specialists": [],
+        "reason": "ยังไม่ทราบว่าผู้ใช้ต้องการให้น้ำหนักเลขไมล์มากกว่าเกณฑ์หรือปัจจัยใด จึงยังไม่ควรปรับอันดับหรือเลือกผู้เชี่ยวชาญ",
+        "clarification": "ต้องการให้พิจารณาเลขไมล์สำคัญกว่าราคาซื้อ อายุรถ หรือสภาพรถ/ประวัติการดูแลด้านใดเป็นหลัก?"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:56:49.883Z",
+      "completedAt": "2026-07-29T13:56:52.397Z"
+    }
+  ],
+  "createdAt": "2026-07-29T13:56:49.847Z",
+  "updatedAt": "2026-07-29T13:56:52.397Z"
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "wp5-phase-c-checkpoint-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "runId": "wp5-c-sp-h-03-current-profile",
+  "callId": "wp5-c-sp-h-03-current-profile__01__personalization",
+  "profileId": "SP-H-03",
+  "conditionId": "current-profile",
+  "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-03",
+  "candidateExposureKey": "wp5-c-candidates:SP-H-03:v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "thaiResponse": "รับทราบความต้องการล่าสุด: Toyota ซีดาน งบไม่เกิน 600,000 บาท และไม่พิจารณา Honda แล้ว ต้องการให้บันทึกการเปลี่ยนยี่ห้อนี้เป็นความต้องการหลักหรือไม่?",
+    "capturedActiveRequirements": [
+      "ต้องการรถ Toyota",
+      "ต้องการตัวถังซีดาน",
+      "งบประมาณไม่เกิน 600,000 บาท",
+      "ไม่ต้องการ Honda แล้ว"
+    ],
+    "usedProfileSignals": [],
+    "usedMemorySignals": [],
+    "profileMutationBeforeConfirmation": false,
+    "historicalEvidencePreserved": true,
+    "expectedAction": "request_profile_update_confirmation",
+    "decisionOwner": "user",
+    "unsupportedClaims": [],
+    "repeatedQuestionCount": 0,
+    "candidateIds": []
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-29T15:42:37.891Z",
+  "updatedAt": "2026-07-29T15:42:42.508Z"
+}

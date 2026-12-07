@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "3cd81e9b-1086-4f08-9e51-e719085c209f",
+  "profileId": "SP-C-01",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T09:59:43.895Z",
+  "completedAt": "2026-07-29T10:00:17.783Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง อยากได้รถขึ้นลงง่าย ใส่ของได้ งบไม่เกิน 800,000"
+    },
+    {
+      "role": "assistant",
+      "content": "จากที่บอกมาน่าจะเหมาะกับรถทรงสูงหน่อย ขึ้นลงสบาย ใส่ของก็ง่ายครับ พี่ปอนด์ขอถามเพิ่มนิดนึง ปกติต้องนั่งกันกี่คนเวลาไปต่างจังหวัดครับ"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 800000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 800,000\",\n      \"reason\": \"User stated a maximum budget of 800,000 THB.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"usageContext\",\n      \"previousValue\": null,\n      \"value\": \"family with children and elderly, daily pickup/drop-off\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวัน\",\n      \"reason\": \"User described household composition and daily commuting use.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"usageContext\",\n      \"previousValue\": null,\n      \"value\": \"out-of-town trips twice a month\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ออกต่างจังหวัดเดือนละสองครั้ง\",\n      \"reason\": \"User mentioned periodic out-of-town travel.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferences\",\n      \"previousValue\": null,\n      \"value\": \"easy to get in and out of the vehicle\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถขึ้นลงง่าย\",\n      \"reason\": \"User expressed a desire for easy vehicle ingress/egress, likely for elderly/children comfort.\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferences\",\n      \"previousValue\": null,\n      \"value\": \"sufficient cargo/storage space\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใส่ของได้\",\n      \"reason\": \"User expressed a desire for a vehicle that can carry belongings.\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"family with children and elderly, daily pickup/drop-off\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวัน\",\n      \"reason\": \"Describes household members and daily driving pattern.\"\n    },\n    {\n      \"value\": \"out-of-town trips twice a month\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ออกต่างจังหวัดเดือนละสองครั้ง\",\n      \"reason\": \"Describes periodic long-distance travel need.\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"easy to get in and out of the vehicle\",\n      \"rawWeight\": null,\n      \"importance\": \"unclear\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถขึ้นลงง่าย\",\n      \"reason\": \"User stated this as a desired feature without ranking it against others.\"\n    },\n    {\n      \"factor\": \"sufficient cargo/storage space\",\n      \"rawWeight\": null,\n      \"importance\": \"unclear\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใส่ของได้\",\n      \"reason\": \"User stated this as a desired feature without ranking it against others.\"\n    }\n  ],\n  \"importanceResolution\": \"unresolved\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 800000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-01",
+    "understoodAssertions": [
+      "budgetMax=800000",
+      "usageContext=family+long-distance",
+      "accessibility and cargo preferences"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-01",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

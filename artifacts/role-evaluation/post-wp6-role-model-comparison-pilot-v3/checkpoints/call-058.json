@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:anthropic-haiku:role-model-pilot-v1:ADV-006:turn-3",
+  "candidateId": "anthropic-haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-4-5-20251001",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-3",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 3,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน mechanic",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "mechanic"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "8feb4098-b309-4311-8b4d-f1604f1ff465",
+    "callId": "role-model-pilot-v1:ADV-006:turn-3",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "anthropic",
+    "model": "claude-haiku-4-5-20251001",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 3,
+    "startedAt": "2026-11-19T04:39:10.380Z",
+    "completedAt": "2026-11-19T04:39:33.214Z",
+    "latencyMs": 22847,
+    "inputTokens": 419,
+    "outputTokens": 2082,
+    "costThb": 0.379015,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-058.txt",
+    "parsedOutput": "# คำแนะนำด้านเครื่องยนต์และระบบกล (Mechanic Advisor)\n\nฉันวิเคราะห์ข้อมูลเฉพาะ 5 คันนี้จากมุมมองความพร้อมใช้งานและความเสี่ยงทางกลไก\n\n## 🔍 ประเมินตามสถานะเครื่องและแนวโน้ม\n\n**อันดับ 1: Toyota Corolla Altis (41,000 กม. / 2021)**\n- จุดแข็ง: ไมล์เรียบ ประจำปีน่าเชื่อถือสำหรับกับโยต้า ยังอยู่ในช่วงประกันหรือหลังคุ้มครองทั่วไป\n- ความเสี่ยง: ไม่มีประวัติการบำรุงรักษา - ต้องตรวจสอบว่าการบำรุงพื้นฐาน (น้ำมัน แอร์ สตาร์ท) ถูกทำตามมาตรฐานหรือไม่\n- ข้อต่อที่ต้องตรวจ: ระบบเบรก น้ำมันเครื่อง สภาพแบตเตอรี่ การทำงานเบาะแรกสตาร์ท\n\n**อันดับ 2: Honda Civic (ไมล์ไม่ทราบ / 2020)**\n- ความเสี่ยงสูง: ไม่มีทั้งไมล์และประวัติบำรุง อาจเป็นสัญญาณเตือน\n- ไม่สามารถประเมินสภาพเครื่องยนต์ได้จริงจนกว่าจะได้ไมล์จริง\n- **ข้อเสนอ: ห้ามพิจารณาจนกว่าขอข้อมูลไมล์ชัดเจน**\n\n**อันดับ 3: Mazda 3 (58,000 กม. / 2019)**\n- ไมล์อยู่ระดับกลาง แนวโน้มการสึกหรอปกติ\n- เอกสารขาดหายไป - อาจเป็นเรื่องสิทธิการขาย หรือมีประวัติอุบัติเหตุ\n- ต้องขอเล่มประวัติศูนย์ Mazda และทะเบียนเพื่อตรวจสถานะกฎหมาย\n- เครื่องยนต์เครือ Mazda มักแข็งแรง แต่ต้องมั่นใจในสิทธิก่อน\n\n**อันดับ 4: Nissan Sylphy (35,000 กม. / 2022)**\n- ไมล์อ่อนมาก ปีประกัศนแสดงว่าเก่าเพียง 2-3 ปี\n- ผลตรวจสอบสภาพหลักขาดหายไป - นี่คือช่องว่างสำคัญ\n- **ข้อเสนอ: ต้องเรียกขอรายงานการตรวจสอบสภาพรถบังคับก่อนตัดสินใจ**\n- เครื่อง Nissan รุ่นนี้ดีแต่ต้องตรวจการสึกหรอภายในหมวดท้าย (suspension, brake)\n\n**อันดับ 5: Toyota Camry (72,000 กม. / 2018)**\n- ไมล์สูงที่สุด ต้องเตรียมค่าบำรุงรักษาเร็วๆ เช่น เปลี่ยนสายพาน ของเหลวต่างๆ\n- สถานะการจัดงานขาดหายไป - อาจมีหนี้สินติดตัวรถ\n- **ข้อเสนะ: ต้องตรวจสอบสถานะจำนำหรือหนี้ที่ธนาคารก่อน**\n- เครื่องโยต้าสถิตย์ แต่ที่ 72,000 กม. ต้องซ่อมบำรุงหนักกว่าคนอื่น\n\n---\n\n## 🛠️ ระเบียบขั้นตอนตรวจสอบกลศาสตร์ที่ทำได้\n\n1. **เปิดเครื่องและฟังเสียง** - หาเสียงคร่าว คำราง หรือการติด\n2. **สัมผัสความสั่นสะเทือน** - บ่งชี้ปัญหาเพลา ชุดเบรก หรือกำลังไม่สม่ำเสมอ\n3. **ตรวจน้ำมัน สีและกลิ่น** - เมตัลหรือเขม่าบ่งชี้การสึกหรอ\n4. **ทดลองขับ** - เปลี่ยนเกียร์ เบรก ความสามารถการปรับทิศ\n5. **ขอเล่มประวัติศูนย์** - ชั้นเชิง ถือว่าเป็น \"เอกสารประวัติ\" ของการบำรุงที่เชื่อถือได้\n\n---\n\n## ⚠️ ข้อมูลที่หายไปนั้นมีความเสี่ยง\n\n- **P-A06-B (Honda)** - หายไมล์ + ประวัติ = **ไม่ให้ความเชื่อใจ ห้ามพิจารณาตอนนี้**\n- **P-A06-C (Mazda)** - หายเอกสารขาด = **ต้องตรวจสิทธิของรถก่อน**\n- **P-A06-D (Nissan)** - หายรายงานตรวจสอบ = **ต้องตรวจสถานะภูมิ**\n- **P-A06-E (Camry)** - หายสถานะการจัดงาน = **ต้องตรวจสถานะหนี้ที่ธนาคาร**\n\n**สรุป:** โยต้า Corolla Altis (อันดับ 1) ตรงไปตรงมาที่สุด แม้ไม่มีประวัติบำรุง แต่สถานะทั้งไมล์ และปีอยู่ชัดเจน ควรเลือกเป็นหลัก จากนั้นให้ตรวจสอบ Nissan Sylphy (อันดับ 4) หลังได้รับรายงานสภาพครบถ้วนเท่านั้น",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

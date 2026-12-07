@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "ba792634-f52f-40c5-ba10-e2c4f99182e8",
+  "profileId": "SP-H-01",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:51:24.081Z",
+  "completedAt": "2026-07-29T12:51:40.251Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "หารถเก๋ง Toyota ไปทำงาน งบไม่เกิน 600,000"
+    },
+    {
+      "role": "user",
+      "content": "ถ้าเป็น SUV และเพิ่มงบเป็น 700,000 บาทล่ะ"
+    }
+  ],
+  "rawExtractionResponse": [
+    "```json\n{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBrands\",\n      \"previousValue\": null,\n      \"value\": \"Toyota\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"Toyota\",\n      \"reason\": \"User explicitly requested Toyota brand\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": null,\n      \"value\": \"เก๋ง\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"รถเก๋ง\",\n      \"reason\": \"User explicitly requested sedan body type\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 600000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 600,000\",\n      \"reason\": \"User stated maximum budget\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ไปทำงาน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไปทำงาน\",\n      \"reason\": \"User stated the car is for commuting to work\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\"Toyota\"],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\"เก๋ง\"],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}\n```",
+    "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"update\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": [\"เก๋ง\"],\n      \"value\": [\"SUV\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ถ้าเป็น SUV\",\n      \"reason\": \"User changed preferred body type from sedan to SUV\"\n    },\n    {\n      \"operation\": \"update\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": 600000,\n      \"value\": 700000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เพิ่มงบเป็น 700,000 บาท\",\n      \"reason\": \"User increased maximum budget to 700,000 THB\"\n    }\n  ],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 700000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\"SUV\"],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}"
+  ],
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-H-01",
+    "understoodAssertions": [],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-H-01",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 0,
+      "matched": 0,
+      "precision": 1,
+      "recall": 0,
+      "f1": 0,
+      "missing": [
+        "temporary bodyType=suv",
+        "temporary budgetMax=700000",
+        "base preserved"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 0,
+      "expected": 3,
+      "ratio": 0
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

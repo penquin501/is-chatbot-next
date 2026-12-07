@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:anthropic-sonnet:role-model-pilot-v1:ADV-006:turn-2",
+  "candidateId": "anthropic-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-2",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 2,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน usage",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "usage"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "ab6906db-7051-4139-8105-3b7fd480c1e0",
+    "callId": "role-model-pilot-v1:ADV-006:turn-2",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "anthropic",
+    "model": "claude-sonnet-5",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 2,
+    "startedAt": "2026-11-19T04:41:16.551Z",
+    "completedAt": "2026-11-19T04:41:46.656Z",
+    "latencyMs": 30115,
+    "inputTokens": 578,
+    "outputTokens": 2310,
+    "costThb": 0.84896,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-072.txt",
+    "parsedOutput": "ขอชี้แจงก่อนว่าข้อมูลที่มีอยู่เป็นเพียงสแน็ปช็อตอันดับ Top-5 ตามเกณฑ์เดิม ไม่ใช่ผลตรวจสภาพจริง และผมจะวิเคราะห์เฉพาะมุม \"การใช้งาน\" จากข้อมูลที่ให้มาเท่านั้น โดยไม่ฟันธงว่าคันไหนดีที่สุด เพราะยังมีข้อมูลขาดหายในแต่ละคัน\n\nพิจารณาจากปี ไมล์สะสม และลักษณะการใช้งานที่เหมาะสมดังนี้\n\nอันดับ 1 Toyota Corolla Altis A (ปี 2021, ไมล์ 41,000 กม.) ไมล์เฉลี่ยต่อปีประมาณ 13,000-14,000 กม. ถือว่าอยู่ในเกณฑ์ปกติของการใช้งานทั่วไปในเมือง ไม่หนักจนน่ากังวล อย่างไรก็ตามไม่มีประวัติศูนย์บริการ จึงไม่สามารถยืนยันได้ว่าไมล์ที่แสดงตรงกับการบำรุงรักษาจริงหรือไม่ เหมาะกับผู้ใช้ที่เน้นความประหยัดและการเดินทางในเมืองเป็นหลัก แต่ควรตรวจสอบประวัติซ่อมบำรุงเพิ่มเติมก่อนตัดสินใจ\n\nอันดับ 2 Honda Civic B (ปี 2020) ไม่มีข้อมูลไมล์สะสมเลย ทำให้ไม่สามารถประเมินลักษณะการใช้งานที่ผ่านมาได้เลยว่าใช้งานหนักเบาแค่ไหน ประกอบกับไม่มีประวัติศูนย์บริการด้วย จึงมีความไม่แน่นอนสูงในมิตินี้ หากสนใจคันนี้ จำเป็นต้องขอเลขไมล์จริงพร้อมหลักฐานยืนยันก่อนเป็นอันดับแรก\n\nอันดับ 3 Mazda 3 C (ปี 2019, ไมล์ 58,000 กม.) ไมล์เฉลี่ยต่อปีประมาณ 11,000-12,000 กม. ถือว่าต่ำกว่าค่าเฉลี่ยทั่วไปเล็กน้อย อาจบ่งชี้การใช้งานไม่หนักมาก แต่ประเด็นที่ต้องระวังคือเอกสารการโอนกรรมสิทธิ์ยังขาดหาย ซึ่งไม่เกี่ยวกับการใช้งานโดยตรงแต่ส่งผลต่อความพร้อมในการซื้อขายจริง\n\nอันดับ 4 Nissan Sylphy D (ปี 2022, ไมล์ 35,000 กม.) ไมล์เฉลี่ยต่อปีสูงกว่าคันอื่นเล็กน้อยที่ประมาณ 17,000-18,000 กม. ต่อปี เนื่องจากเป็นรถปีใหม่สุดในกลุ่มแต่มีไมล์สะสมพอสมควร อาจสะท้อนการใช้งานเดินทางไกลหรือใช้งานถี่กว่าคันอื่น ซึ่งไม่ได้แปลว่าสภาพแย่ลงเสมอไป แต่ควรพิจารณาร่วมกับผลตรวจสภาพ ซึ่งในที่นี้ยังขาดหายไป จึงไม่มีข้อมูลยืนยันสภาพเครื่องยนต์หรือช่วงล่างรองรับไมล์ที่ใช้งานมา\n\nอันดับ 5 Toyota Camry E (ปี 2018, ไมล์ 72,000 กม.) ไมล์เฉลี่ยต่อปีประมาณ 12,000 กม. ใกล้เคียงค่าเฉลี่ยทั่วไป เป็นรถที่มีอายุการใช้งานมากที่สุดในกลุ่มและไมล์สะสมสูงที่สุด เหมาะกับผู้ที่มองหารถขนาดใหญ่สำหรับใช้งานทางไกลหรือครอบครัว แต่ด้วยอายุและไมล์ที่มากกว่าคันอื่น ควรให้ความสำคัญกับการตรวจสอบสถานะไฟแนนซ์ที่ยังขาดอยู่ ก่อนตัดสินใจ\n\nโดยสรุปในมิติการใช้งาน หากเน้นไมล์สะสมที่ดูสมเหตุสมผลกับอายุรถ อันดับ 1 และอันดับ 3 มีตัวเลขที่ดูสอดคล้องกับการใช้งานปกติมากกว่า ส่วนอันดับ 4 มีอัตราไมล์ต่อปีที่สูงกว่าเพื่อนเล็กน้อยซึ่งควรสอบถามลักษณะการใช้งานเพิ่มเติมจากผู้ขาย และอันดับ 2 ยังประเมินไม่ได้เลยเนื่องจากไม่มีเลขไมล์\n\nข้อควรทำก่อนตัดสินใจทุกคัน คือขอประวัติการเข้าศูนย์บริการหรือใบเซอร์วิสเพื่อยืนยันรูปแบบการใช้งานจริง ขอผลตรวจสภาพจากศูนย์ตรวจที่เชื่อถือได้ โดยเฉพาะคันที่ยังไม่มีผลตรวจ และตรวจสอบเอกสารกรรมสิทธิ์และสถานะไฟแนนซ์ให้ครบถ้วนในคันที่เกี่ยวข้อง เนื่องจากข้อมูลที่ได้รับมาทั้งหมดเป็นข้อมูลอ้างอิงจากประกาศเท่านั้น ยังไม่มีการยืนยันด้วยการตรวจสภาพจริงหรือเอกสารยืนยันในหลายคัน จึงควรใช้ประกอบการพิจารณาร่วมกับการตรวจสอบเพิ่มเติมก่อนตัดสินใจซื้อครับ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

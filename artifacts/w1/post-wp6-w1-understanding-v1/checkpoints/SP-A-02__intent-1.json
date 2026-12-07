@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-A-02",
+  "turnIndex": 1,
+  "input": "อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย",
+  "expected": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-sol:role-model-pilot-v1:REQ-003:turn-1",
+  "candidateId": "openai-sol",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "call": {
+    "callId": "role-model-pilot-v1:REQ-003:turn-1",
+    "itemId": "REQ-003",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "40000",
+      "currentState": {
+        "budgetMax": 600000,
+        "yearMin": 2018,
+        "maxMileage": null,
+        "preferredBrands": [
+          "toyota"
+        ]
+      }
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "outputMode": "strict_json",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "53d72e75-a7bf-4488-98e4-8bfefe754ddd",
+    "callId": "role-model-pilot-v1:REQ-003:turn-1",
+    "itemId": "REQ-003",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "runtimeRole": "profile",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T04:33:19.276Z",
+    "completedAt": "2026-11-19T04:33:22.915Z",
+    "latencyMs": 3640,
+    "inputTokens": 2120,
+    "outputTokens": 150,
+    "costThb": 0.079275,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-020.txt",
+    "parsedOutput": {
+      "conversationAction": "provide_info",
+      "scenarioIntent": "none",
+      "clarification": {
+        "topic": "other",
+        "evidenceText": "40000",
+        "reason": "ตัวเลขไม่มีหน่วยหรือบริบทคำถาม จึงระบุไม่ได้ว่าเป็นงบประมาณ เลขไมล์ หรือค่าอื่น"
+      },
+      "changes": [],
+      "usageContext": [],
+      "concerns": [],
+      "mustHave": [],
+      "preferences": [],
+      "importanceResolution": "not_applicable",
+      "importanceRelation": null,
+      "skippedQuestionKey": null,
+      "longTermPreferenceAction": null,
+      "legacyCriteria": {
+        "budgetMin": null,
+        "budgetMax": null,
+        "preferredBrands": [],
+        "avoidBrands": [],
+        "preferredBodyTypes": [],
+        "yearMin": null,
+        "yearMax": null,
+        "transmission": null,
+        "maxMileage": null
+      }
+    },
+    "deterministicChecks": [
+      {
+        "check": "strict_profile_schema",
+        "passed": true,
+        "reason": "The output matches the locked profile extraction schema"
+      },
+      {
+        "check": "exact_evidence_excerpt",
+        "passed": true,
+        "reason": "Every supplied evidenceText must be an exact excerpt from the latest user message"
+      },
+      {
+        "check": "turn1_no_mutation",
+        "passed": false,
+        "reason": "A bare ambiguous number must not mutate the profile"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "fail",
+    "decisionReasons": [
+      "turn1_no_mutation: A bare ambiguous number must not mutate the profile"
+    ]
+  }
+}

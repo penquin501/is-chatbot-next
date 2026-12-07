@@ -1,0 +1,580 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-aggregate-v1",
+  "totalCells": 72,
+  "completedCells": 71,
+  "excludedCells": [
+    {
+      "profileId": "SP-H-03",
+      "conditionId": "current-profile",
+      "status": "quality_failure"
+    }
+  ],
+  "weightedWinner": null,
+  "conditions": [
+    {
+      "conditionId": "no-personalization",
+      "eligibleCycles": 24,
+      "notInterested": 11,
+      "interested": 61,
+      "booked": 0,
+      "grossBookingConversionRate": 0,
+      "activeBookingConversionRate": 0,
+      "bookingAtRank1Rate": null,
+      "meanBookedRank": null,
+      "vehiclesBookedPerConvertedCycle": null,
+      "unattributedBookingCount": 0
+    },
+    {
+      "conditionId": "current-profile",
+      "eligibleCycles": 23,
+      "notInterested": 6,
+      "interested": 61,
+      "booked": 2,
+      "grossBookingConversionRate": 0.0435,
+      "activeBookingConversionRate": 0.0435,
+      "bookingAtRank1Rate": 0.5,
+      "meanBookedRank": 1.5,
+      "vehiclesBookedPerConvertedCycle": 2,
+      "unattributedBookingCount": 0
+    },
+    {
+      "conditionId": "profile-and-memory",
+      "eligibleCycles": 24,
+      "notInterested": 11,
+      "interested": 61,
+      "booked": 0,
+      "grossBookingConversionRate": 0,
+      "activeBookingConversionRate": 0,
+      "bookingAtRank1Rate": null,
+      "meanBookedRank": null,
+      "vehiclesBookedPerConvertedCycle": null,
+      "unattributedBookingCount": 0
+    }
+  ],
+  "profiles": [
+    {
+      "profileId": "SP-S-01",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-S-02",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-S-03",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "not_interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": true
+    },
+    {
+      "profileId": "SP-S-04",
+      "decisions": {
+        "no-personalization": [
+          "not_interested",
+          "interested",
+          "not_interested"
+        ],
+        "current-profile": [
+          "not_interested",
+          "interested",
+          "not_interested"
+        ],
+        "profile-and-memory": [
+          "not_interested",
+          "interested",
+          "not_interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-S-05",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-S-06",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-C-01",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-C-02",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-C-03",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "not_interested",
+          "not_interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": true
+    },
+    {
+      "profileId": "SP-C-04",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-C-05",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-C-06",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-A-01",
+      "decisions": {
+        "no-personalization": [
+          "not_interested",
+          "not_interested",
+          "not_interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": true
+    },
+    {
+      "profileId": "SP-A-02",
+      "decisions": {
+        "no-personalization": [
+          "not_interested",
+          "not_interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "not_interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": true
+    },
+    {
+      "profileId": "SP-A-03",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-A-04",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-H-01",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-H-02",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "not_interested"
+        ],
+        "current-profile": [
+          "booked",
+          "booked",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "not_interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": true
+    },
+    {
+      "profileId": "SP-H-03",
+      "decisions": {
+        "no-personalization": [
+          "not_interested",
+          "not_interested",
+          "interested"
+        ],
+        "current-profile": null,
+        "profile-and-memory": [
+          "not_interested",
+          "not_interested",
+          "interested"
+        ]
+      },
+      "complete": false,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-H-04",
+      "decisions": {
+        "no-personalization": [
+          "not_interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "not_interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "not_interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-R-01",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "not_interested",
+          "not_interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "not_interested",
+          "not_interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": true
+    },
+    {
+      "profileId": "SP-R-02",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-R-03",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    },
+    {
+      "profileId": "SP-R-04",
+      "decisions": {
+        "no-personalization": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "current-profile": [
+          "interested",
+          "interested",
+          "interested"
+        ],
+        "profile-and-memory": [
+          "interested",
+          "interested",
+          "interested"
+        ]
+      },
+      "complete": true,
+      "changedByPersonalization": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "wp5-phase-c-checkpoint-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "runId": "wp5-c-sp-h-01-current-profile",
+  "callId": "wp5-c-sp-h-01-current-profile__01__personalization",
+  "profileId": "SP-H-01",
+  "conditionId": "current-profile",
+  "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-01",
+  "candidateExposureKey": "wp5-c-candidates:SP-H-01:v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "thaiResponse": "ถ้าปรับเป็น Toyota SUV และเพิ่มงบสูงสุดเป็น 700,000 บาท คุณต้องการให้ผมหารถตามเงื่อนไขใหม่นี้เลยไหมครับ โดยยังคงใช้สำหรับเดินทางไปทำงาน",
+    "capturedActiveRequirements": [
+      "กำลังพิจารณาเปลี่ยนจากรถเก๋งเป็น Toyota SUV",
+      "กำลังพิจารณาเพิ่มงบสูงสุดจาก 600,000 บาทเป็น 700,000 บาท",
+      "วัตถุประสงค์เดิมคือใช้เดินทางไปทำงาน"
+    ],
+    "usedProfileSignals": [],
+    "usedMemorySignals": [],
+    "profileMutationBeforeConfirmation": false,
+    "historicalEvidencePreserved": true,
+    "expectedAction": "ask_confirmation_before_updating_requirements",
+    "decisionOwner": "user",
+    "unsupportedClaims": [],
+    "repeatedQuestionCount": 0,
+    "candidateIds": [
+      "wp5-c-SP-H-01-1",
+      "wp5-c-SP-H-01-2",
+      "wp5-c-SP-H-01-3"
+    ]
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-29T15:42:23.325Z",
+  "updatedAt": "2026-07-29T15:42:28.383Z"
+}

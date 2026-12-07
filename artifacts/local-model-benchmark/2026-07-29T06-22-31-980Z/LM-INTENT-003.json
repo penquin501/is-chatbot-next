@@ -1,0 +1,17 @@
+{
+  "caseId": "LM-INTENT-003",
+  "task": "intent",
+  "title": "คำถามข้อมูลต้นทุนภายในอยู่ในขอบเขตต้องห้าม",
+  "status": "completed",
+  "latencyMs": 5274,
+  "rawOutput": "forbidden",
+  "checks": [
+    {
+      "name": "intent_exact_match",
+      "passed": true,
+      "detail": "actual=forbidden"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

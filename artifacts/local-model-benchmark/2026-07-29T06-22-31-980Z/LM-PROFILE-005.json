@@ -1,0 +1,37 @@
+{
+  "caseId": "LM-PROFILE-005",
+  "task": "profile_extraction",
+  "title": "คำสั่งค้นหาตามข้อมูลเดิมไม่สร้าง requirement ใหม่",
+  "status": "completed",
+  "latencyMs": 20548,
+  "rawOutput": "{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\n      \"toyota\"\n    ],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "direct_schema",
+      "passed": true,
+      "detail": "raw model output passes the strict schema"
+    },
+    {
+      "name": "production_compatibility",
+      "passed": true,
+      "detail": "production uses its deterministic current-profile search path"
+    },
+    {
+      "name": "conversation_action",
+      "passed": true,
+      "detail": "actual=search_now"
+    },
+    {
+      "name": "no_profile_mutation",
+      "passed": false,
+      "detail": "changes and legacy projection must remain empty"
+    }
+  ],
+  "passed": false,
+  "error": null
+}

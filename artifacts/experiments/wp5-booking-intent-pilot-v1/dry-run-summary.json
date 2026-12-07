@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "wp5-booking-intent-dry-run-summary-v1",
+  "checkpointVersion": "wp5-booking-intent-checkpoint-v1",
+  "experimentId": "wp5-booking-intent-pilot-v1",
+  "mode": "dry-run",
+  "generatedAt": "2026-07-30T04:42:07.000Z",
+  "providerCalled": false,
+  "budgetSpentThb": 0,
+  "plannedConversations": 18,
+  "completedConversations": 18,
+  "executedCalls": 0,
+  "resumedCalls": 18,
+  "accessIsolationPassed": true,
+  "candidateExposureParityPassed": true,
+  "status": "complete"
+}

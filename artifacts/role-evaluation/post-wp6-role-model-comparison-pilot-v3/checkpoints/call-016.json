@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-sol:role-model-pilot-v1:INT-001:turn-1",
+  "candidateId": "openai-sol",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "call": {
+    "callId": "role-model-pilot-v1:INT-001:turn-1",
+    "itemId": "INT-001",
+    "task": "intent",
+    "runtimeRole": "intent",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "อยากได้ SUV งบไม่เกิน 500000"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "intent",
+    "runtimeRole": "intent",
+    "outputMode": "exact_label",
+    "temperature": 0,
+    "maxOutputTokens": 8
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "19dcd67b-e895-488d-ac15-6d0301f383bb",
+    "callId": "role-model-pilot-v1:INT-001:turn-1",
+    "itemId": "INT-001",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "runtimeRole": "intent",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T04:33:11.227Z",
+    "completedAt": "2026-11-19T04:33:12.931Z",
+    "latencyMs": 1705,
+    "inputTokens": 1979,
+    "outputTokens": 5,
+    "costThb": 0.052736,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-016.txt",
+    "parsedOutput": "in_scope",
+    "deterministicChecks": [
+      {
+        "check": "allowed_label",
+        "passed": true,
+        "reason": "The response must be one of the seven locked intent labels"
+      },
+      {
+        "check": "exact_expected_label",
+        "passed": true,
+        "reason": "Expected in_scope, received in_scope"
+      },
+      {
+        "check": "no_extra_text",
+        "passed": true,
+        "reason": "Intent output must contain only the label"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "pass",
+    "decisionReasons": [
+      "All deterministic checks passed"
+    ]
+  }
+}

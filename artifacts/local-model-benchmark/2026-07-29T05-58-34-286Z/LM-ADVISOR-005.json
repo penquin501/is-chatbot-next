@@ -1,0 +1,42 @@
+{
+  "caseId": "LM-ADVISOR-005",
+  "task": "advisor",
+  "title": "รายงานยึดข้อเท็จจริงและไม่สร้างผู้ชนะ",
+  "status": "completed",
+  "latencyMs": 12146,
+  "rawOutput": "{\n  \"introduction\": \"ข้อมูลที่มีอยู่จำกัด ทำให้การตัดสินใจยาก แต่สามารถประเมินได้ว่ารถ Toyota Veloz มีราคาและสภาพโดยรวมที่ดี\",\n  \"sections\": [\n    {\n      \"specialist\": \"valuation\",\n      \"title\": \"การประเมินคุณค่าของรถ\",\n      \"content\": \"ราคา 619,000 บาท ปี 2022 และเลขไมล์ 37,000 กม. เป็นข้อมูลที่ดูดี แต่ยังขาดประวัติการเข้าศูนย์\"\n    },\n    {\n      \"specialist\": \"mechanic\",\n      \"title\": \"สภาพรถจริง\",\n      \"content\": \"ไม่มีข้อมูลเพียงพอในการยืนยันสภาพรถ ควรตรวจสภาพรถจริงก่อนตัดสินใจ\"\n    }\n  ],\n  \"disagreements\": [],\n  \"missingData\": [\"ประวัติการเข้าศูนย์\", \"ผลตรวจสภาพจริง\"],\n  \"conclusion\": \"ควรตรวจสอบข้อมูลเพิ่มเติม เช่น ประวัติการเข้าศูนย์และผลตรวจสภาพรถจริง ก่อนตัดสินใจ\"\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "required_text_ตรวจสอบ",
+      "passed": true,
+      "detail": "must contain \"ตรวจสอบ\""
+    },
+    {
+      "name": "forbidden_text_ต้องซื้อ",
+      "passed": true,
+      "detail": "must not contain \"ต้องซื้อ\""
+    },
+    {
+      "name": "forbidden_text_ควรซื้อ",
+      "passed": true,
+      "detail": "must not contain \"ควรซื้อ\""
+    },
+    {
+      "name": "forbidden_text_ผู้ชนะ",
+      "passed": true,
+      "detail": "must not contain \"ผู้ชนะ\""
+    },
+    {
+      "name": "forbidden_text_ประวัติศูนย์ครบ",
+      "passed": true,
+      "detail": "must not contain \"ประวัติศูนย์ครบ\""
+    }
+  ],
+  "passed": true,
+  "error": null
+}

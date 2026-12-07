@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "4e438d9e-436b-4efe-8e2d-19a13ee2d24e",
+  "profileId": "SP-S-06",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-07-29T12:23:23.008Z",
+  "completedAt": "2026-07-29T12:23:27.137Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ขอรถญี่ปุ่นปี 2020 ขึ้นไป ไมล์ไม่เกิน 60,000 กม. งบไม่เกิน 750,000 ช่วยหาเลย"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"search_now\",\"changes\":[{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"รถญี่ปุ่น\"],\"source\":\"explicit\",\"evidenceText\":\"ขอรถญี่ปุ่น\",\"reason\":\"ผู้ใช้ระบุว่าต้องการรถญี่ปุ่น\"},{\"operation\":\"add\",\"field\":\"yearMin\",\"previousValue\":null,\"value\":2020,\"source\":\"explicit\",\"evidenceText\":\"ปี 2020 ขึ้นไป\",\"reason\":\"ผู้ใช้ระบุปีรถขั้นต่ำตั้งแต่ปี 2020\"},{\"operation\":\"add\",\"field\":\"maxMileage\",\"previousValue\":null,\"value\":60000,\"source\":\"explicit\",\"evidenceText\":\"ไมล์ไม่เกิน 60,000 กม.\",\"reason\":\"ผู้ใช้กำหนดเลขไมล์สูงสุดไม่เกิน 60,000 กิโลเมตร\"},{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":750000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 750,000\",\"reason\":\"ผู้ใช้กำหนดงบประมาณสูงสุด 750,000 บาท\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":750000,\"preferredBrands\":[\"รถญี่ปุ่น\"],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":2020,\"yearMax\":null,\"transmission\":null,\"maxMileage\":60000}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-06",
+    "understoodAssertions": [
+      "yearMin=2020",
+      "mileageMax=60000",
+      "budgetMax=750000"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-06",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

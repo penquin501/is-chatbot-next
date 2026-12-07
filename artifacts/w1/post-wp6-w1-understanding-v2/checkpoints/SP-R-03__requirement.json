@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "f205ce7d-0760-4581-a4c1-40b48001ba45",
+  "profileId": "SP-R-03",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-19T12:55:24.012Z",
+  "completedAt": "2026-11-19T12:55:27.095Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "รถที่จองไว้ยังเก็บไว้นะ แต่อยากดูตัวเลือกใกล้เคียงเพิ่ม"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"start_or_update\",\"clarification\":null,\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-R-03",
+    "understoodAssertions": [],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "stateEvidence": {
+      "status": "insufficient",
+      "expectedAction": "start_new_cycle_preserve_booking",
+      "observed": [],
+      "missing": [
+        "start new cycle",
+        "preserve prior booking evidence"
+      ],
+      "source": "raw_extraction"
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-R-03",
+    "fieldUnderstanding": {
+      "expected": 2,
+      "understood": 0,
+      "matched": 0,
+      "precision": 1,
+      "recall": 0,
+      "f1": 0,
+      "missing": [
+        "start new cycle",
+        "preserve prior booking evidence"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 0,
+      "expected": 2,
+      "ratio": 0
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": false,
+      "reasons": [
+        "state_evidence_insufficient"
+      ]
+    },
+    "stateEvidence": {
+      "status": "insufficient",
+      "expectedAction": "start_new_cycle_preserve_booking",
+      "observed": [],
+      "missing": [
+        "start new cycle",
+        "preserve prior booking evidence"
+      ],
+      "source": "raw_extraction"
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": false,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

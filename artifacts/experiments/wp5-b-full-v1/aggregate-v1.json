@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "wp5-phase-b-aggregate-v1",
+  "sourceExperimentId": "wp5-b-full-v1",
+  "sourceArtifact": "summary-re-evaluated-v3.json",
+  "providerRerun": false,
+  "rubricVersion": "wp5-phase-b-rubric-v1",
+  "plannedConversations": 24,
+  "completedConversations": 24,
+  "allDimensionsPassed": 20,
+  "responseQualityPassed": 24,
+  "technicalCompleted": 24,
+  "modelCalls": 79,
+  "totalCostThb": 25.00617,
+  "hardLimitThb": 900,
+  "conditions": [
+    {
+      "id": "single",
+      "label": "Single-Agent",
+      "conversations": 8,
+      "technicalCompleted": 8,
+      "responseQualityPassed": 8,
+      "allDimensionsPassed": 8,
+      "modelCalls": 8,
+      "latencyMs": 70956,
+      "costThb": 2.59784,
+      "dimensionPasses": [8, 8, 8, 8, 8, 8, 8]
+    },
+    {
+      "id": "full-multi",
+      "label": "Full Multi-Agent",
+      "conversations": 8,
+      "technicalCompleted": 8,
+      "responseQualityPassed": 8,
+      "allDimensionsPassed": 8,
+      "modelCalls": 40,
+      "latencyMs": 355074,
+      "costThb": 13.611535,
+      "dimensionPasses": [8, 8, 8, 8, 8, 8, 8]
+    },
+    {
+      "id": "conditional-multi",
+      "label": "Conditional Multi-Agent",
+      "conversations": 8,
+      "technicalCompleted": 8,
+      "responseQualityPassed": 8,
+      "allDimensionsPassed": 4,
+      "modelCalls": 31,
+      "latencyMs": 229321,
+      "costThb": 8.796795,
+      "dimensionPasses": [8, 8, 8, 8, 8, 8, 4]
+    }
+  ],
+  "conditionalVsFull": {
+    "responseQualityRetentionPercent": 100,
+    "allDimensionsRetentionPercent": 50,
+    "modelCallReductionPercent": 22.5,
+    "costReductionPercent": 35.3725,
+    "latencyReductionPercent": 35.416
+  },
+  "specialistSelectionFailureProfiles": [
+    "SP-C-01",
+    "SP-C-04",
+    "SP-C-05",
+    "SP-C-06"
+  ],
+  "interpretationBoundary": "Report quality, cost, calls, latency and specialist-selection compliance separately. Do not calculate a weighted winner."
+}

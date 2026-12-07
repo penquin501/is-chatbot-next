@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:anthropic-haiku:role-model-pilot-v1:REQ-003:turn-2",
+  "candidateId": "anthropic-haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-4-5-20251001",
+  "call": {
+    "callId": "role-model-pilot-v1:REQ-003:turn-2",
+    "itemId": "REQ-003",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "turnIndex": 2,
+    "modelInput": {
+      "userMessage": "หมายถึงเลขไมล์ไม่เกิน 40,000 กม.",
+      "previousAssistantMessage": "40,000 หมายถึงงบประมาณหรือเลขไมล์ที่ต้องการ",
+      "currentState": {
+        "budgetMax": 600000,
+        "yearMin": 2018,
+        "maxMileage": null,
+        "preferredBrands": [
+          "toyota"
+        ]
+      }
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "outputMode": "strict_json",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "528b2588-2279-4dd2-8e15-8ce4e1a38360",
+    "callId": "role-model-pilot-v1:REQ-003:turn-2",
+    "itemId": "REQ-003",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "anthropic",
+    "model": "claude-haiku-4-5-20251001",
+    "runtimeRole": "profile",
+    "repeatIndex": 0,
+    "turnIndex": 2,
+    "startedAt": "2026-11-18T14:32:58.281Z",
+    "completedAt": "2026-11-18T14:33:00.530Z",
+    "latencyMs": 2253,
+    "inputTokens": 2576,
+    "outputTokens": 331,
+    "costThb": 0.148085,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v1/raw/call-051.txt",
+    "parsedOutput": {
+      "conversationAction": "provide_info",
+      "scenarioIntent": "none",
+      "clarification": null,
+      "changes": [
+        {
+          "operation": "add",
+          "field": "maxMileage",
+          "previousValue": null,
+          "value": 40000,
+          "source": "explicit",
+          "evidenceText": "เลขไมล์ไม่เกิน 40,000 กม.",
+          "reason": "User explicitly clarifies that 40,000 refers to mileage, not budget"
+        }
+      ],
+      "usageContext": [],
+      "concerns": [],
+      "mustHave": [],
+      "preferences": [],
+      "importanceResolution": "not_applicable",
+      "importanceRelation": null,
+      "skippedQuestionKey": null,
+      "longTermPreferenceAction": null,
+      "legacyCriteria": {
+        "budgetMin": null,
+        "budgetMax": 600000,
+        "preferredBrands": [
+          "toyota"
+        ],
+        "avoidBrands": [],
+        "preferredBodyTypes": [],
+        "yearMin": 2018,
+        "yearMax": null,
+        "transmission": null,
+        "maxMileage": 40000
+      }
+    },
+    "deterministicChecks": [
+      {
+        "check": "strict_profile_schema",
+        "passed": true,
+        "reason": "The output matches the locked profile extraction schema"
+      },
+      {
+        "check": "exact_evidence_excerpt",
+        "passed": true,
+        "reason": "Every supplied evidenceText must be an exact excerpt from the latest user message"
+      },
+      {
+        "check": "turn2_only_mileage_changed",
+        "passed": true,
+        "reason": "The clarification must update maxMileage to 40000"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "pass",
+    "decisionReasons": [
+      "All deterministic checks passed"
+    ]
+  }
+}

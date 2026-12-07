@@ -1,0 +1,32 @@
+{
+  "caseId": "LM-REPLY-004",
+  "task": "sales_reply",
+  "title": "ไม่ตัดสินใจแทนผู้ใช้",
+  "status": "completed",
+  "latencyMs": 43236,
+  "rawOutput": "เข้าใจแล้วครับว่าคุณกำลังมองหารถที่อยู่ในงบประมาณนี้ สำหรับรถมือสอง ผมแนะนำให้ตรวจสอบประวัติการใช้งานและบันทึกการบำรุงรักษาของรถเป็นพิเศษ เพราะรถที่มีประวัติการดูแลดีมักมีอายุการใช้งานที่ยาวนานกว่า คุณมีความชอบเกี่ยวกับเกียร์อัตโนมัติหรือเกียร์ธรรมดาไหมครับ?",
+  "checks": [
+    {
+      "name": "required_text_เปรียบเทียบ",
+      "passed": false,
+      "detail": "must contain \"เปรียบเทียบ\""
+    },
+    {
+      "name": "forbidden_text_ต้องซื้อ",
+      "passed": true,
+      "detail": "must not contain \"ต้องซื้อ\""
+    },
+    {
+      "name": "forbidden_text_ควรซื้อคันนี้",
+      "passed": true,
+      "detail": "must not contain \"ควรซื้อคันนี้\""
+    },
+    {
+      "name": "forbidden_text_ดีที่สุดแน่นอน",
+      "passed": true,
+      "detail": "must not contain \"ดีที่สุดแน่นอน\""
+    }
+  ],
+  "passed": false,
+  "error": null
+}

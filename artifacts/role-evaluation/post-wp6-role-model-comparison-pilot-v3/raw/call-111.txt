@@ -1,0 +1,46 @@
+```json
+{
+  "conversationAction": "no_change",
+  "scenarioIntent": "start_or_update",
+  "clarification": null,
+  "changes": [
+    {
+      "operation": "update",
+      "field": "maxMileage",
+      "previousValue": null,
+      "value": 40000,
+      "source": "explicit",
+      "evidenceText": "เลขไมล์ไม่เกิน 40,000 กม.",
+      "reason": "User clarified that 40,000 refers to mileage limit"
+    }
+  ],
+  "usageContext": [],
+  "concerns": [],
+  "mustHave": [],
+  "preferences": [
+    {
+      "factor": "mileage",
+      "rawWeight": null,
+      "importance": "equal",
+      "source": "explicit",
+      "evidenceText": "เลขไมล์ไม่เกิน 40,000 กม.",
+      "reason": "User specified mileage limit without ranking against other factors"
+    }
+  ],
+  "importanceResolution": "unresolved",
+  "importanceRelation": null,
+  "skippedQuestionKey": null,
+  "longTermPreferenceAction": null,
+  "legacyCriteria": {
+    "budgetMin": null,
+    "budgetMax": null,
+    "preferredBrands": [],
+    "avoidBrands": [],
+    "preferredBodyTypes": [],
+    "yearMin": null,
+    "yearMax": null,
+    "transmission": null,
+    "maxMileage": 40000
+  }
+}
+```

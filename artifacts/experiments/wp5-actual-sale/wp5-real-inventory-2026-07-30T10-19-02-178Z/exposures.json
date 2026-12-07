@@ -1,0 +1,2511 @@
+{
+  "schemaVersion": "wp5-real-inventory-exposure-v1",
+  "datasetId": "wp5-real-inventory-2026-07-30T10-19-02-178Z",
+  "capturedAt": "2026-07-30T10:19:02.178Z",
+  "source": "car-api",
+  "entries": [
+    {
+      "profileId": "SP-S-01",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-s-01-1785406742184",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-s-01-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-s-01",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "6679100bd8eddf89d9020346",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_transmission",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 419000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 20000 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS J ECO"
+            ]
+          },
+          {
+            "vehicleId": "667911a288d3ef7cac0cb312",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_transmission",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 459000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 15000 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS ATIV"
+            ]
+          },
+          {
+            "vehicleId": "667ba6298b692aae5a0ea8a6",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_transmission",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 389000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 26838 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS ATIV"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-S-02",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-s-02-1785406742311",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-s-02-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-s-02",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "66262467ac06f7a1a60bb242",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_year",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 498000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "missing",
+                "evidence": "ไม่มีข้อมูลเลขไมล์"
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_TOYOTA SIENTA V"
+            ]
+          },
+          {
+            "vehicleId": "660fcf51cc4f888e0c03b9b2",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_year",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "missing",
+                "evidence": "ไม่มีข้อมูลเลขไมล์"
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA INNOVA G"
+            ]
+          },
+          {
+            "vehicleId": "660fcdfd186da7939f0c5df3",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_year",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 639000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "missing",
+                "evidence": "ไม่มีข้อมูลเลขไมล์"
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_TOYOTA INNOVA V"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-S-03",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-s-03-1785406742363",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-s-03-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-s-03",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "6679415403082d04c30373c4",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 490000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 22000 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_HONDA CITY V"
+            ]
+          },
+          {
+            "vehicleId": "6672b28d56285ed4e7049a83",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 549000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 47088 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_HONDA CITY"
+            ]
+          },
+          {
+            "vehicleId": "6662927b200b804a740113cb",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 439000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 32934 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_HONDA CITY S"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-S-04",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-s-04-1785406742388",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-s-04-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-s-04",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "6662ce092939d2268008e383",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_transmission",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 419000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 11319 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_MG MG5 X SUNROOF"
+            ]
+          },
+          {
+            "vehicleId": "6662ca5f8c405e1a8309c834",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_transmission",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 299000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 14172 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_SUZUKI CIAZ RS"
+            ]
+          },
+          {
+            "vehicleId": "6662927b200b804a740113cb",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_transmission",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 439000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 32934 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_HONDA CITY S"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-S-05",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-s-05-1785406742409",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-s-05-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-s-05",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667d12815590edc818094ea6",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 489000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 8200 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO SMART CAB Z EDITION E"
+            ]
+          },
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 12772 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          },
+          {
+            "vehicleId": "667d17f98a2e3cdf0e0f4446",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 499000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 20200 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-S-06",
+      "status": "insufficient_candidates",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-s-06-1785406742426",
+      "rawCandidateCount": 50,
+      "exposure": null,
+      "error": "fewer than three ranked candidates"
+    },
+    {
+      "profileId": "SP-C-01",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-c-01-1785406742446",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-c-01-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-c-01",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667d1431de511c5a5805e562",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 389000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 1500 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_SUZUKI SWIFT GL"
+            ]
+          },
+          {
+            "vehicleId": "667d12815590edc818094ea6",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 489000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 8200 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO SMART CAB Z EDITION E"
+            ]
+          },
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 12772 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-C-02",
+      "status": "insufficient_candidates",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-c-02-1785406742464",
+      "rawCandidateCount": 50,
+      "exposure": null,
+      "error": "fewer than three ranked candidates"
+    },
+    {
+      "profileId": "SP-C-03",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-c-03-1785406742485",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-c-03-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-c-03",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667d1431de511c5a5805e562",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 389000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 1500 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_SUZUKI SWIFT GL"
+            ]
+          },
+          {
+            "vehicleId": "667d12815590edc818094ea6",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 489000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 8200 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO SMART CAB Z EDITION E"
+            ]
+          },
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 12772 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-C-04",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-c-04-1785406742504",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-c-04-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-c-04",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 12772 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          },
+          {
+            "vehicleId": "6670ef768454451a260e3122",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 14825 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          },
+          {
+            "vehicleId": "666e664af2d7f1b7a6089f72",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 589000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 18155 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX ALL NEW BLUE POWER"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-C-05",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-c-05-1785406742520",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-c-05-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-c-05",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667d09f89324beb78f0614c2",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_transmission",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 399000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 19300 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS E"
+            ]
+          },
+          {
+            "vehicleId": "6662927b200b804a740113cb",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_transmission",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 439000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 32934 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_HONDA CITY S"
+            ]
+          },
+          {
+            "vehicleId": "66861d04ad9ebf257206f974",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_transmission",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 427000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 48000 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS G"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-C-06",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-c-06-1785406742538",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-c-06-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-c-06",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667d1431de511c5a5805e562",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 389000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 1500 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_SUZUKI SWIFT GL"
+            ]
+          },
+          {
+            "vehicleId": "66bae8d005c0310a7605d5e5",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 479000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 20817 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_ISUZU DMAX SPARK CAB"
+            ]
+          },
+          {
+            "vehicleId": "667d12815590edc818094ea6",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 489000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 8200 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO SMART CAB Z EDITION E"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-A-01",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-a-01-1785406742556",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-a-01-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-a-01",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 12772 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          },
+          {
+            "vehicleId": "6670ffae5aff0a819002b263",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 439000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 21580 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO"
+            ]
+          },
+          {
+            "vehicleId": "6662ce092939d2268008e383",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 419000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 11319 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_MG MG5 X SUNROOF"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-A-02",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-a-02-1785406742572",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-a-02-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-a-02",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 12772 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          },
+          {
+            "vehicleId": "6670ffae5aff0a819002b263",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 439000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 21580 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO"
+            ]
+          },
+          {
+            "vehicleId": "6662ce092939d2268008e383",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 419000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 11319 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_MG MG5 X SUNROOF"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-A-03",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-a-03-1785406742588",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-a-03-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-a-03",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 12772 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          },
+          {
+            "vehicleId": "6670ffae5aff0a819002b263",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 439000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 21580 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO"
+            ]
+          },
+          {
+            "vehicleId": "6662ce092939d2268008e383",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 419000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 11319 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_MG MG5 X SUNROOF"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-A-04",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-a-04-1785406742603",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-a-04-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-a-04",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 12772 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          },
+          {
+            "vehicleId": "6670ffae5aff0a819002b263",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 439000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 21580 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO"
+            ]
+          },
+          {
+            "vehicleId": "6662ce092939d2268008e383",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 419000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 11319 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_MG MG5 X SUNROOF"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-H-01",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-h-01-1785406742619",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-h-01-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-h-01",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "6679100bd8eddf89d9020346",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 419000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 20000 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS J ECO"
+            ]
+          },
+          {
+            "vehicleId": "667911a288d3ef7cac0cb312",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 459000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 15000 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS ATIV"
+            ]
+          },
+          {
+            "vehicleId": "667ba6298b692aae5a0ea8a6",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 389000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 26838 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS ATIV"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-H-02",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-h-02-1785406742635",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-h-02-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-h-02",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "6679100bd8eddf89d9020346",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_mileage",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 419000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 20000 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS J ECO"
+            ]
+          },
+          {
+            "vehicleId": "667ba6298b692aae5a0ea8a6",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_mileage",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 389000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 26838 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS ATIV"
+            ]
+          },
+          {
+            "vehicleId": "667911a288d3ef7cac0cb312",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_mileage",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 459000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 15000 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS ATIV"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-H-03",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-h-03-1785406742653",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-h-03-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-h-03",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "6679100bd8eddf89d9020346",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 419000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 20000 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_TOYOTA YARIS J ECO"
+            ]
+          },
+          {
+            "vehicleId": "6679415403082d04c30373c4",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 490000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 22000 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_HONDA CITY V"
+            ]
+          },
+          {
+            "vehicleId": "6672b28d56285ed4e7049a83",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 549000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 47088 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_HONDA CITY"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-H-04",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-h-04-1785406742670",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-h-04-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-h-04",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 12772 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          },
+          {
+            "vehicleId": "6670ffae5aff0a819002b263",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 439000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 21580 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO"
+            ]
+          },
+          {
+            "vehicleId": "6662ce092939d2268008e383",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 419000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 11319 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_MG MG5 X SUNROOF"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-R-01",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-r-01-1785406742688",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-r-01-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-r-01",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "660e641bed838f47b406eaa4",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 899000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "missing",
+                "evidence": "ไม่มีข้อมูลเลขไมล์"
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_TOYOTA CAMRY HYBRID PREMIUM (MY18)"
+            ]
+          },
+          {
+            "vehicleId": "660f93cfecd888167f096602",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 699000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "missing",
+                "evidence": "ไม่มีข้อมูลเลขไมล์"
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA CAMRY G"
+            ]
+          },
+          {
+            "vehicleId": "660f95ed82d47f798e0c2c82",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_brand",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 359000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "missing",
+                "evidence": "ไม่มีข้อมูลเลขไมล์"
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_TOYOTA VIOS E (MY17)"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-R-02",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-r-02-1785406742705",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-r-02-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-r-02",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 12772 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          },
+          {
+            "vehicleId": "6670ffae5aff0a819002b263",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 439000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 21580 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO"
+            ]
+          },
+          {
+            "vehicleId": "6662ce092939d2268008e383",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 419000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 11319 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_MG MG5 X SUNROOF"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-R-03",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-r-03-1785406742722",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-r-03-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-r-03",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 12772 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          },
+          {
+            "vehicleId": "6670ffae5aff0a819002b263",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 439000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 21580 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO"
+            ]
+          },
+          {
+            "vehicleId": "6662ce092939d2268008e383",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "inventory_eligibility",
+                "status": "pass",
+                "evidence": "backend filter status: eligible"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 419000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 11319 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_MG MG5 X SUNROOF"
+            ]
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "profileId": "SP-R-04",
+      "status": "ready",
+      "capturedAt": "2026-07-30T10:19:02.178Z",
+      "apiTraceId": "rec-evaluation-sp-r-04-1785406742738",
+      "rawCandidateCount": 50,
+      "exposure": {
+        "exposureId": "wp5-real-exposure-sp-r-04-2026-07-30T10:19:02.178Z",
+        "cycleId": "real-inventory-sp-r-04",
+        "shownAt": "2026-07-30T10:19:02.178Z",
+        "eligible": true,
+        "candidates": [
+          {
+            "vehicleId": "667d12815590edc818094ea6",
+            "displayedRank": 1,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 489000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 8200 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_1",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO SMART CAB Z EDITION E"
+            ]
+          },
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "displayedRank": 2,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 579000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 12772 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_2",
+              "filter_status_eligible",
+              "title_ISUZU D-MAX"
+            ]
+          },
+          {
+            "vehicleId": "667d17f98a2e3cdf0e0f4446",
+            "displayedRank": 3,
+            "mustHaveChecks": [
+              {
+                "key": "must_have_budget",
+                "status": "pass",
+                "evidence": "candidate value satisfies the explicit constraint"
+              },
+              {
+                "key": "must_have_bodyType",
+                "status": "pass",
+                "evidence": "candidate value matches the explicit constraint"
+              }
+            ],
+            "criticalFacts": [
+              {
+                "key": "price",
+                "status": "known",
+                "evidence": "ราคา 499000 บาท"
+              },
+              {
+                "key": "mileage",
+                "status": "known",
+                "evidence": "เลขไมล์ 20200 กม."
+              }
+            ],
+            "preferenceEvidence": [
+              "rank_3",
+              "filter_status_eligible",
+              "title_TOYOTA HILUX REVO"
+            ]
+          }
+        ]
+      },
+      "error": null
+    }
+  ]
+}

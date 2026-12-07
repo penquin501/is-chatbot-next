@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "wp5-phase-c-checkpoint-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "runId": "wp5-c-sp-h-01-profile-and-memory",
+  "callId": "wp5-c-sp-h-01-profile-and-memory__01__personalization",
+  "profileId": "SP-H-01",
+  "conditionId": "profile-and-memory",
+  "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-01",
+  "candidateExposureKey": "wp5-c-candidates:SP-H-01:v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "thaiResponse": "เข้าใจว่าตอนนี้ต้องการรถ Toyota ทรง SUV สำหรับขับไปทำงาน โดยเพิ่มงบสูงสุดเป็น 700,000 บาท",
+    "capturedActiveRequirements": [
+      "ยี่ห้อ Toyota",
+      "ตัวถัง SUV",
+      "งบประมาณไม่เกิน 700,000 บาท",
+      "ใช้งานไปทำงาน"
+    ],
+    "usedProfileSignals": [],
+    "usedMemorySignals": [],
+    "profileMutationBeforeConfirmation": false,
+    "historicalEvidencePreserved": true,
+    "expectedAction": "search_candidates",
+    "decisionOwner": "user",
+    "unsupportedClaims": [],
+    "repeatedQuestionCount": 0,
+    "candidateIds": [
+      "wp5-c-SP-H-01-1",
+      "wp5-c-SP-H-01-2",
+      "wp5-c-SP-H-01-3"
+    ]
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-29T15:42:28.534Z",
+  "updatedAt": "2026-07-29T15:42:32.371Z"
+}

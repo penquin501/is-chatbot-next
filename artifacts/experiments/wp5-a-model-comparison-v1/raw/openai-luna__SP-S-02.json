@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "f7b24ed1-1baa-43c8-8d93-4c079455a28c",
+  "profileId": "SP-S-02",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-07-29T12:21:28.468Z",
+  "completedAt": "2026-07-29T12:21:36.306Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากได้ SUV สำหรับครอบครัว 4 คน งบไม่เกิน 700,000 บาท ขอปี 2018 ขึ้นไป"
+    },
+    {
+      "role": "user",
+      "content": "ช่วยหาตามนี้ได้เลย"
+    }
+  ],
+  "rawExtractionResponse": [
+    "{\"conversationAction\":\"provide_info\",\"changes\":[{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"SUV\"],\"source\":\"explicit\",\"evidenceText\":\"อยากได้ SUV\",\"reason\":\"ผู้ใช้ระบุประเภทรถที่ต้องการเป็น SUV\"},{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":700000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 700,000 บาท\",\"reason\":\"ผู้ใช้กำหนดงบประมาณสูงสุดไม่เกิน 700,000 บาท\"},{\"operation\":\"add\",\"field\":\"yearMin\",\"previousValue\":null,\"value\":2018,\"source\":\"explicit\",\"evidenceText\":\"ขอปี 2018 ขึ้นไป\",\"reason\":\"ผู้ใช้กำหนดปีรถขั้นต่ำตั้งแต่ปี 2018\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ใช้สำหรับครอบครัว 4 คน\",\"source\":\"explicit\",\"evidenceText\":\"สำหรับครอบครัว 4 คน\",\"reason\":\"ผู้ใช้ระบุลักษณะการใช้งานสำหรับครอบครัว 4 คน\"}],\"usageContext\":[{\"value\":\"ใช้สำหรับครอบครัว 4 คน\",\"source\":\"explicit\",\"evidenceText\":\"สำหรับครอบครัว 4 คน\",\"reason\":\"ระบุว่ารถจะใช้สำหรับครอบครัว 4 คน\"}],\"concerns\":[],\"mustHave\":[{\"factor\":\"ปีรถ\",\"expectedValue\":{\"min\":2018},\"source\":\"explicit\",\"evidenceText\":\"ขอปี 2018 ขึ้นไป\",\"reason\":\"ผู้ใช้ระบุข้อกำหนดปีรถขั้นต่ำอย่างชัดเจน\"}],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":700000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"SUV\"],\"yearMin\":2018,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+    "{\"conversationAction\":\"search_now\",\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}"
+  ],
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-02",
+    "understoodAssertions": [
+      "budgetMax=700000",
+      "bodyType=suv",
+      "yearMin=2018",
+      "usageContext=family"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-02",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 4,
+      "matched": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

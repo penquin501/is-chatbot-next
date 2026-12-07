@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "wp5-claude-curl-diagnostic-v1",
+  "experimentId": "wp5-a-pilot-claude-rerun-v1",
+  "profileId": "SP-C-01",
+  "model": "claude-sonnet-5",
+  "request": {
+    "endpoint": "Anthropic Messages API",
+    "maxTokens": 1200,
+    "usesProductionExtractionPrompt": true,
+    "storesApiKey": false
+  },
+  "response": {
+    "httpStatus": 200,
+    "type": "message",
+    "stopReason": "max_tokens",
+    "contentBlockTypes": [
+      "thinking"
+    ],
+    "textBlockCount": 0,
+    "inputTokens": 2978,
+    "outputTokens": 1200,
+    "thinkingTokens": 1200
+  },
+  "diagnosis": {
+    "apiConnectivityPassed": true,
+    "credentialsPassed": true,
+    "modelAccessPassed": true,
+    "cause": "The complete 1200-token output allowance was consumed by thinking before a text JSON block was produced.",
+    "adapterBehavior": "The adapter correctly found no text block but reported only a generic no-text error.",
+    "changesPrimaryResult": false
+  },
+  "redaction": {
+    "apiKeyExcluded": true,
+    "thinkingSignatureExcluded": true,
+    "rawThinkingExcluded": true
+  }
+}

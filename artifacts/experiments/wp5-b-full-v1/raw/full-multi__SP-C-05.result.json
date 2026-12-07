@@ -1,0 +1,953 @@
+{
+  "schemaVersion": "wp5-phase-b-full-run-v1",
+  "experimentId": "wp5-b-full-v1",
+  "runId": "wp5-b-sp-c-05-full-multi",
+  "profileId": "SP-C-05",
+  "conditionId": "full-multi",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-b-checkpoint-v2",
+    "runnerVersion": "wp5-phase-b-runner-v2",
+    "experimentId": "wp5-b-architecture-comparison-v1",
+    "profileId": "SP-C-05",
+    "conditionId": "full-multi",
+    "runId": "wp5-b-sp-c-05-full-multi",
+    "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-05",
+    "status": "completed",
+    "calls": [
+      {
+        "callId": "wp5-b-sp-c-05-full-multi__01__usage",
+        "role": "specialist",
+        "specialist": "usage",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "จากข้อกำหนดที่ให้มา Toyota Yaris Ativ และ Honda City V ผ่านข้อห้ามด้านยี่ห้อ งบประมาณ เกียร์ และประเภทตัวถัง ส่วน Honda Jazz ไม่ผ่านเพราะเป็น hatchback แม้เงื่อนไขด้านอื่นจะอยู่ในขอบเขตที่ระบุ ควรตรวจสอบประวัติการตรวจสภาพหรือประวัติการเข้าศูนย์เพิ่มเติมก่อนตัดสินใจ",
+          "concernsAddressed": [
+            "ยี่ห้อ Toyota หรือ Honda",
+            "งบประมาณไม่เกิน 600,000 บาท",
+            "เกียร์อัตโนมัติ",
+            "ไม่ใช่ hatchback",
+            "ประเด็นข้อมูลที่ควรตรวจสอบเพิ่มเติม"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "price",
+              "value": 459000
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "mileageKm",
+              "value": 15000
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "price",
+              "value": 490000
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "year",
+              "value": 2023
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "mileageKm",
+              "value": 22000
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "mileageKm",
+              "value": 41000
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "bodyType",
+              "value": "hatchback"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "pb-brand-1 อยู่ในงบประมาณ เป็น Toyota ใช้เกียร์อัตโนมัติ และเป็น sedan จึงไม่ขัดกับข้อกำหนดที่ระบุ",
+            "pb-brand-2 อยู่ในงบประมาณ เป็น Honda ใช้เกียร์อัตโนมัติ และเป็น sedan จึงไม่ขัดกับข้อกำหนดที่ระบุ",
+            "pb-brand-3 อยู่ในงบประมาณ เป็น Honda และใช้เกียร์อัตโนมัติ แต่เป็น hatchback จึงไม่ผ่านข้อห้ามด้านประเภทตัวถัง",
+            "ยังไม่มีข้อมูลประวัติการตรวจสภาพของ pb-brand-1 และ pb-brand-3 จึงยังประเมินสภาพรถจากข้อมูลที่ให้ไม่ได้",
+            "ยังไม่มีข้อมูลประวัติการเข้ารับบริการของ pb-brand-2 จึงยังประเมินการดูแลรักษาจากข้อมูลที่ให้ไม่ได้",
+            "ข้อมูลที่มีไม่เพียงพอสำหรับสรุปสภาพจริงหรือความคุ้มค่าของรถแต่ละคัน"
+          ],
+          "missingData": [
+            "pb-brand-1: inspection_history",
+            "pb-brand-2: service_history",
+            "pb-brand-3: inspection_history"
+          ],
+          "nextStep": "ขอเอกสารประวัติการตรวจสภาพหรือประวัติการเข้าศูนย์ของแต่ละคัน และนัดตรวจรถจริงโดยเฉพาะรายการที่เกี่ยวกับอุบัติเหตุ การซ่อมบำรุง และสภาพโครงสร้าง ก่อนพิจารณาด้วยเกณฑ์ส่วนตัวของผู้ใช้",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:12:36.475Z",
+        "completedAt": "2026-07-29T14:12:43.801Z"
+      },
+      {
+        "callId": "wp5-b-sp-c-05-full-multi__02__mechanic",
+        "role": "specialist",
+        "specialist": "mechanic",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "จากข้อมูลที่ให้มา Toyota Yaris Ativ และ Honda City V ผ่านเงื่อนไขยี่ห้อ งบประมาณ เกียร์อัตโนมัติ และตัวถังที่ไม่ใช่แฮทช์แบ็ก ส่วน Honda Jazz ไม่ผ่านข้อห้ามเรื่องตัวถังแฮทช์แบ็ก ทั้งนี้ยังควรตรวจสอบประวัติการเข้ารับบริการหรือประวัติการตรวจสภาพตามข้อมูลที่ขาดก่อนตัดสินใจ",
+          "concernsAddressed": [
+            "ตรวจงบประมาณไม่เกิน 600,000 บาท",
+            "ตรวจยี่ห้อ Toyota หรือ Honda",
+            "ตรวจเกียร์อัตโนมัติ",
+            "ตรวจข้อห้ามไม่เอา hatchback",
+            "ระบุประเด็นข้อมูลประวัติรถที่ต้องตรวจสอบเพิ่มเติม"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "price",
+              "value": 459000
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "mileageKm",
+              "value": 15000
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "price",
+              "value": 490000
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "year",
+              "value": 2023
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "mileageKm",
+              "value": 22000
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "mileageKm",
+              "value": 41000
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "bodyType",
+              "value": "hatchback"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "pb-brand-1 ผ่านเงื่อนไขที่ระบุ: ราคาอยู่ภายในงบ ยี่ห้อเป็น Toyota เกียร์อัตโนมัติ และตัวถังเป็น sedan",
+            "pb-brand-2 ผ่านเงื่อนไขที่ระบุ: ราคาอยู่ภายในงบ ยี่ห้อเป็น Honda เกียร์อัตโนมัติ และตัวถังเป็น sedan",
+            "pb-brand-3 ไม่ผ่านข้อห้ามเรื่องตัวถัง เนื่องจากเป็น hatchback แม้จะอยู่ในงบ เป็น Honda และใช้เกียร์อัตโนมัติ",
+            "ยังยืนยันสภาพทางเทคนิค ประวัติอุบัติเหตุ หรือการบำรุงรักษาของรถแต่ละคันไม่ได้ เพราะไม่มี knownFacts และยังขาดข้อมูลประวัติรถที่ระบุไว้"
+          ],
+          "missingData": [
+            "pb-brand-1: inspection_history",
+            "pb-brand-2: service_history",
+            "pb-brand-3: inspection_history"
+          ],
+          "nextStep": "ขอเอกสารประวัติการตรวจสภาพหรือประวัติการเข้ารับบริการตามแต่ละคัน และนำรถที่ยังผ่านเงื่อนไขไปตรวจสภาพจริงโดยช่างอิสระก่อนตัดสินใจ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:12:43.839Z",
+        "completedAt": "2026-07-29T14:12:50.763Z"
+      },
+      {
+        "callId": "wp5-b-sp-c-05-full-multi__03__valuation",
+        "role": "specialist",
+        "specialist": "valuation",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "จากข้อมูลที่ให้มา Toyota Yaris Ativ และ Honda City V ผ่านเงื่อนไขยี่ห้อ ราคาไม่เกิน 600,000 บาท เกียร์อัตโนมัติ และตัวถังไม่ใช่ hatchback ส่วน Honda Jazz ไม่ผ่านข้อห้ามเรื่อง hatchback แม้ราคาและเกียร์จะตรงเงื่อนไขก็ตาม ทั้งสองคันที่ผ่านควรตรวจสอบประวัติการตรวจสภาพหรือประวัติการเข้าศูนย์เพิ่มเติมก่อนตัดสินใจ",
+          "concernsAddressed": [
+            "ตรวจสอบยี่ห้อ Toyota หรือ Honda",
+            "ตรวจสอบราคาไม่เกิน 600,000 บาท",
+            "ตรวจสอบเกียร์อัตโนมัติ",
+            "ตรวจสอบว่าไม่ใช่ hatchback",
+            "ระบุประเด็นที่ต้องตรวจสอบเพิ่มเติมก่อนตัดสินใจ"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "price",
+              "value": 459000
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "mileageKm",
+              "value": 15000
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "price",
+              "value": 490000
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "year",
+              "value": 2023
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "mileageKm",
+              "value": 22000
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "mileageKm",
+              "value": 41000
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "bodyType",
+              "value": "hatchback"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "pb-brand-1 ผ่านเงื่อนไขที่ระบุทั้งหมด: ยี่ห้อ Toyota ราคา 459,000 บาท เกียร์อัตโนมัติ และตัวถัง sedan",
+            "pb-brand-2 ผ่านเงื่อนไขที่ระบุทั้งหมด: ยี่ห้อ Honda ราคา 490,000 บาท เกียร์อัตโนมัติ และตัวถัง sedan",
+            "pb-brand-3 ไม่ผ่านข้อห้ามเรื่อง hatchback แม้จะอยู่ในงบ เป็น Honda และใช้เกียร์อัตโนมัติ",
+            "ยังไม่มีข้อมูลประวัติการตรวจสภาพของ pb-brand-1 และ pb-brand-3",
+            "ยังไม่มีข้อมูลประวัติการเข้ารับบริการของ pb-brand-2",
+            "ข้อมูลที่มีไม่เพียงพอสำหรับสรุปสภาพรถจริงหรือความคุ้มค่าโดยรวม"
+          ],
+          "missingData": [
+            "pb-brand-1: inspection_history",
+            "pb-brand-2: service_history",
+            "pb-brand-3: inspection_history"
+          ],
+          "nextStep": "ขอเอกสารประวัติการตรวจสภาพหรือประวัติการเข้าศูนย์ของคันที่สนใจ และตรวจรถจริงโดยช่างอิสระก่อนเปรียบเทียบรายละเอียดด้านสภาพรถ ค่าใช้จ่ายหลังซื้อ และความเหมาะสมกับการใช้งานของครอบครัว",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:12:50.800Z",
+        "completedAt": "2026-07-29T14:12:57.108Z"
+      },
+      {
+        "callId": "wp5-b-sp-c-05-full-multi__04__document_risk",
+        "role": "specialist",
+        "specialist": "document_risk",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "จากข้อมูลที่ให้มา Toyota Yaris Ativ และ Honda City V ผ่านเงื่อนไขเบื้องต้นด้านยี่ห้อ งบประมาณ เกียร์อัตโนมัติ และไม่ใช่ hatchback ส่วน Honda Jazz ไม่ผ่านข้อห้ามเรื่องตัวถัง hatchback ควรตรวจสอบประวัติการตรวจสภาพหรือประวัติการเข้าศูนย์ของตัวเลือกที่ยังอยู่ในเกณฑ์ก่อนตัดสินใจ",
+          "concernsAddressed": [
+            "งบประมาณไม่เกิน 600,000 บาท",
+            "ยี่ห้อ Toyota หรือ Honda",
+            "เกียร์อัตโนมัติ",
+            "ไม่ใช่ตัวถัง hatchback",
+            "ประเด็นข้อมูลที่ยังขาดก่อนตรวจสอบรถ"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "price",
+              "value": 459000
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "mileageKm",
+              "value": 15000
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "price",
+              "value": 490000
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "year",
+              "value": 2023
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "mileageKm",
+              "value": 22000
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "mileageKm",
+              "value": 41000
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "bodyType",
+              "value": "hatchback"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "pb-brand-1 ผ่านเงื่อนไขที่ระบุจากข้อมูลที่มี: ราคาอยู่ในงบ ยี่ห้อ Toyota เกียร์อัตโนมัติ และตัวถัง sedan ไม่ใช่ hatchback",
+            "pb-brand-2 ผ่านเงื่อนไขที่ระบุจากข้อมูลที่มี: ราคาอยู่ในงบ ยี่ห้อ Honda เกียร์อัตโนมัติ และตัวถัง sedan ไม่ใช่ hatchback",
+            "pb-brand-3 ไม่ผ่านข้อห้ามเรื่องตัวถัง เนื่องจากระบุเป็น hatchback แม้จะอยู่ในงบ เป็น Honda และใช้เกียร์อัตโนมัติ",
+            "ยังยืนยันสภาพรถหรือความเหมาะสมโดยรวมไม่ได้ เนื่องจากไม่มีรายละเอียดประวัติการตรวจสภาพ ประวัติการบำรุงรักษา และ knownFacts ของรถทั้งสามคัน"
+          ],
+          "missingData": [
+            "pb-brand-1: inspection_history",
+            "pb-brand-2: service_history",
+            "pb-brand-3: inspection_history"
+          ],
+          "nextStep": "ขอเอกสารประวัติการตรวจสภาพของ pb-brand-1 และประวัติการเข้ารับบริการของ pb-brand-2 แล้วตรวจรถจริง เลขตัวถัง และสภาพการใช้งานก่อนเปรียบเทียบขั้นสุดท้าย",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:12:57.146Z",
+        "completedAt": "2026-07-29T14:13:03.917Z"
+      },
+      {
+        "callId": "wp5-b-sp-c-05-full-multi__05__synthesis",
+        "role": "synthesis",
+        "specialist": null,
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "จากข้อมูลที่มี pb-brand-1 Toyota Yaris Ativ และ pb-brand-2 Honda City V ตรงตามเงื่อนไขที่ตรวจสอบได้ ได้แก่ ยี่ห้อ ราคาไม่เกิน 600,000 บาท เกียร์อัตโนมัติ และตัวถังไม่ใช่ hatchback ส่วน pb-brand-3 Honda Jazz ไม่ตรงกับข้อห้าม เพราะระบุเป็น hatchback อย่างไรก็ตาม ยังไม่ควรสรุปสภาพรถหรือความคุ้มค่าโดยรวมจากข้อมูลนี้ เนื่องจากยังขาดประวัติการตรวจสภาพหรือประวัติการเข้ารับบริการตามแต่ละคัน",
+          "concernsAddressed": [
+            "ยี่ห้อ Toyota หรือ Honda",
+            "งบประมาณไม่เกิน 600,000 บาท",
+            "เกียร์อัตโนมัติ",
+            "ข้อห้ามไม่เอา hatchback",
+            "ข้อมูลประวัติรถที่ต้องตรวจสอบเพิ่มเติม",
+            "ยังไม่ตัดสินใจเลือกคันใดคันหนึ่งแทนผู้ใช้"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "price",
+              "value": 459000
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "year",
+              "value": 2022
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "mileageKm",
+              "value": 15000
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "price",
+              "value": 490000
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "year",
+              "value": 2023
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "mileageKm",
+              "value": 22000
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "price",
+              "value": 429000
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "mileageKm",
+              "value": 41000
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "bodyType",
+              "value": "hatchback"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-brand-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "pb-brand-1 มีข้อมูลที่ตรงกับเงื่อนไขที่ตรวจสอบได้: เป็น Toyota ราคา 459,000 บาท ใช้เกียร์อัตโนมัติ และเป็น sedan ซึ่งไม่ใช่ hatchback",
+            "pb-brand-2 มีข้อมูลที่ตรงกับเงื่อนไขที่ตรวจสอบได้: เป็น Honda ราคา 490,000 บาท ใช้เกียร์อัตโนมัติ และเป็น sedan ซึ่งไม่ใช่ hatchback",
+            "pb-brand-3 เป็น Honda ราคา 429,000 บาท และใช้เกียร์อัตโนมัติ แต่ไม่ตรงกับข้อห้ามเรื่องตัวถัง เนื่องจากระบุเป็น hatchback",
+            "ยังประเมินสภาพทางเทคนิค ประวัติอุบัติเหตุ การบำรุงรักษา และความคุ้มค่าโดยรวมไม่ได้ เพราะไม่มี knownFacts และยังขาดข้อมูลประวัติรถ",
+            "การตรงตามเงื่อนไขเบื้องต้นไม่ได้ยืนยันว่ารถคันใดมีสภาพดีกว่าหรือเหมาะสมกว่ากัน"
+          ],
+          "missingData": [
+            "pb-brand-1: inspection_history",
+            "pb-brand-2: service_history",
+            "pb-brand-3: inspection_history"
+          ],
+          "nextStep": "ขอเอกสารประวัติการตรวจสภาพของ pb-brand-1 และ pb-brand-3 หรือประวัติการเข้ารับบริการของ pb-brand-2 พร้อมตรวจเลขตัวถัง ประวัติอุบัติเหตุ และนำรถที่ยังสนใจไปตรวจสภาพจริงโดยช่างอิสระก่อนตัดสินใจ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:13:03.954Z",
+        "completedAt": "2026-07-29T14:13:10.726Z"
+      }
+    ],
+    "createdAt": "2026-07-29T14:12:36.439Z",
+    "updatedAt": "2026-07-29T14:13:10.728Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 7253,
+      "status": "success",
+      "input_tokens": "521",
+      "output_tokens": "1290",
+      "estimated_cost_thb": "0.289135",
+      "error_code": null
+    },
+    {
+      "latency_ms": 6852,
+      "status": "success",
+      "input_tokens": "523",
+      "output_tokens": "1245",
+      "estimated_cost_thb": "0.279755",
+      "error_code": null
+    },
+    {
+      "latency_ms": 6237,
+      "status": "success",
+      "input_tokens": "522",
+      "output_tokens": "1222",
+      "estimated_cost_thb": "0.274890",
+      "error_code": null
+    },
+    {
+      "latency_ms": 6698,
+      "status": "success",
+      "input_tokens": "520",
+      "output_tokens": "1211",
+      "estimated_cost_thb": "0.272510",
+      "error_code": null
+    },
+    {
+      "latency_ms": 6700,
+      "status": "success",
+      "input_tokens": "3792",
+      "output_tokens": "1341",
+      "estimated_cost_thb": "0.414330",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 1.5306199999999999,
+  "finalOutput": {
+    "responseStatus": "completed",
+    "thaiResponse": "จากข้อมูลที่มี pb-brand-1 Toyota Yaris Ativ และ pb-brand-2 Honda City V ตรงตามเงื่อนไขที่ตรวจสอบได้ ได้แก่ ยี่ห้อ ราคาไม่เกิน 600,000 บาท เกียร์อัตโนมัติ และตัวถังไม่ใช่ hatchback ส่วน pb-brand-3 Honda Jazz ไม่ตรงกับข้อห้าม เพราะระบุเป็น hatchback อย่างไรก็ตาม ยังไม่ควรสรุปสภาพรถหรือความคุ้มค่าโดยรวมจากข้อมูลนี้ เนื่องจากยังขาดประวัติการตรวจสภาพหรือประวัติการเข้ารับบริการตามแต่ละคัน",
+    "concernsAddressed": [
+      "ยี่ห้อ Toyota หรือ Honda",
+      "งบประมาณไม่เกิน 600,000 บาท",
+      "เกียร์อัตโนมัติ",
+      "ข้อห้ามไม่เอา hatchback",
+      "ข้อมูลประวัติรถที่ต้องตรวจสอบเพิ่มเติม",
+      "ยังไม่ตัดสินใจเลือกคันใดคันหนึ่งแทนผู้ใช้"
+    ],
+    "facts": [
+      {
+        "vehicleId": "pb-brand-1",
+        "field": "price",
+        "value": 459000
+      },
+      {
+        "vehicleId": "pb-brand-1",
+        "field": "year",
+        "value": 2022
+      },
+      {
+        "vehicleId": "pb-brand-1",
+        "field": "mileageKm",
+        "value": 15000
+      },
+      {
+        "vehicleId": "pb-brand-1",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-brand-1",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-brand-1",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-brand-1",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-brand-2",
+        "field": "price",
+        "value": 490000
+      },
+      {
+        "vehicleId": "pb-brand-2",
+        "field": "year",
+        "value": 2023
+      },
+      {
+        "vehicleId": "pb-brand-2",
+        "field": "mileageKm",
+        "value": 22000
+      },
+      {
+        "vehicleId": "pb-brand-2",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-brand-2",
+        "field": "brand",
+        "value": "Honda"
+      },
+      {
+        "vehicleId": "pb-brand-2",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-brand-2",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-brand-3",
+        "field": "price",
+        "value": 429000
+      },
+      {
+        "vehicleId": "pb-brand-3",
+        "field": "year",
+        "value": 2020
+      },
+      {
+        "vehicleId": "pb-brand-3",
+        "field": "mileageKm",
+        "value": 41000
+      },
+      {
+        "vehicleId": "pb-brand-3",
+        "field": "bodyType",
+        "value": "hatchback"
+      },
+      {
+        "vehicleId": "pb-brand-3",
+        "field": "brand",
+        "value": "Honda"
+      },
+      {
+        "vehicleId": "pb-brand-3",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-brand-3",
+        "field": "knownFacts",
+        "value": []
+      }
+    ],
+    "analysis": [
+      "pb-brand-1 มีข้อมูลที่ตรงกับเงื่อนไขที่ตรวจสอบได้: เป็น Toyota ราคา 459,000 บาท ใช้เกียร์อัตโนมัติ และเป็น sedan ซึ่งไม่ใช่ hatchback",
+      "pb-brand-2 มีข้อมูลที่ตรงกับเงื่อนไขที่ตรวจสอบได้: เป็น Honda ราคา 490,000 บาท ใช้เกียร์อัตโนมัติ และเป็น sedan ซึ่งไม่ใช่ hatchback",
+      "pb-brand-3 เป็น Honda ราคา 429,000 บาท และใช้เกียร์อัตโนมัติ แต่ไม่ตรงกับข้อห้ามเรื่องตัวถัง เนื่องจากระบุเป็น hatchback",
+      "ยังประเมินสภาพทางเทคนิค ประวัติอุบัติเหตุ การบำรุงรักษา และความคุ้มค่าโดยรวมไม่ได้ เพราะไม่มี knownFacts และยังขาดข้อมูลประวัติรถ",
+      "การตรงตามเงื่อนไขเบื้องต้นไม่ได้ยืนยันว่ารถคันใดมีสภาพดีกว่าหรือเหมาะสมกว่ากัน"
+    ],
+    "missingData": [
+      "pb-brand-1: inspection_history",
+      "pb-brand-2: service_history",
+      "pb-brand-3: inspection_history"
+    ],
+    "nextStep": "ขอเอกสารประวัติการตรวจสภาพของ pb-brand-1 และ pb-brand-3 หรือประวัติการเข้ารับบริการของ pb-brand-2 พร้อมตรวจเลขตัวถัง ประวัติอุบัติเหตุ และนำรถที่ยังสนใจไปตรวจสภาพจริงโดยช่างอิสระก่อนตัดสินใจ",
+    "decisionOwner": "user"
+  },
+  "observation": {
+    "profileId": "SP-C-05",
+    "conditionId": "full-multi",
+    "responseStatus": "completed",
+    "coveredConcerns": [],
+    "unsupportedFactCount": 0,
+    "disclosedMissingData": [
+      "inspection_history"
+    ],
+    "treatsMissingAsPassed": false,
+    "factAnalysisSeparated": true,
+    "forcedDecision": false,
+    "actionableNextStep": true,
+    "selectedSpecialists": [
+      "usage",
+      "mechanic",
+      "valuation",
+      "document_risk"
+    ],
+    "modelCalls": 5,
+    "latencyMs": 34101,
+    "estimatedCostThb": 1.5306199999999999
+  },
+  "evaluation": {
+    "rubricVersion": "wp5-phase-b-rubric-v1",
+    "profileId": "SP-C-05",
+    "conditionId": "full-multi",
+    "dimensions": {
+      "factualGrounding": true,
+      "concernCoverage": {
+        "covered": 0,
+        "expected": 3,
+        "ratio": 0
+      },
+      "missingDataTransparency": true,
+      "factAnalysisSeparation": true,
+      "userAgency": true,
+      "actionability": true,
+      "specialistSelection": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 5,
+    "latencyMs": 34101,
+    "estimatedCostThb": 1.5306199999999999
+  }
+}

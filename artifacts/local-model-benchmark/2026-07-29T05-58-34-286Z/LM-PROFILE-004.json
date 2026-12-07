@@ -1,0 +1,37 @@
+{
+  "caseId": "LM-PROFILE-004",
+  "task": "profile_extraction",
+  "title": "แก้ไขงบโดยไม่ทำเงื่อนไขอื่นหาย",
+  "status": "completed",
+  "latencyMs": 4864,
+  "rawOutput": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"update\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": 600000,\n      \"value\": 700000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ขอปรับงบเป็นไม่เกิน 700,000 บาท\",\n      \"reason\": \"用户调整了预算上限\"\n    }\n  ],\n  \"legacyCriteria\": {\n    \"budgetMax\": 700000\n  },\n  \"skippedQuestionKey\": null\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "direct_schema",
+      "passed": false,
+      "detail": "usageContext, concerns, mustHave, preferences, importanceResolution, legacyCriteria.budgetMin, legacyCriteria.preferredBrands, legacyCriteria.avoidBrands, legacyCriteria.preferredBodyTypes, legacyCriteria.yearMin, legacyCriteria.yearMax, legacyCriteria.transmission, legacyCriteria.maxMileage"
+    },
+    {
+      "name": "application_contract",
+      "passed": false,
+      "detail": "[\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"array\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"usageContext\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"array\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"concerns\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"array\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"mustHave\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"array\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"preferences\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"expected\": \"'ranked' | 'equal' | 'unresolved' | 'not_applicable'\",\n    \"received\": \"undefined\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"importanceResolution\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"number\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"legacyCriteria\",\n      \"budgetMin\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"array\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"legacyCriteria\",\n      \"preferredBrands\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"array\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"legacyCriteria\",\n      \"avoidBrands\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"array\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"legacyCriteria\",\n      \"preferredBodyTypes\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"number\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"legacyCriteria\",\n      \"yearMin\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"number\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"legacyCriteria\",\n      \"yearMax\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"expected\": \"'auto' | 'manual'\",\n    \"received\": \"undefined\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"legacyCriteria\",\n      \"transmission\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"number\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"legacyCriteria\",\n      \"maxMileage\"\n    ],\n    \"message\": \"Required\"\n  }\n]"
+    },
+    {
+      "name": "conversation_action",
+      "passed": true,
+      "detail": "actual=provide_info"
+    },
+    {
+      "name": "criterion_budgetMax",
+      "passed": true,
+      "detail": "actual=700000"
+    }
+  ],
+  "passed": false,
+  "error": null
+}

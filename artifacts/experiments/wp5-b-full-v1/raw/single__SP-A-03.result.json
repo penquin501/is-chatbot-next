@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "wp5-phase-b-full-run-v1",
+  "experimentId": "wp5-b-full-v1",
+  "runId": "wp5-b-sp-a-03-single",
+  "profileId": "SP-A-03",
+  "conditionId": "single",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-b-checkpoint-v2",
+    "runnerVersion": "wp5-phase-b-runner-v2",
+    "experimentId": "wp5-b-architecture-comparison-v1",
+    "profileId": "SP-A-03",
+    "conditionId": "single",
+    "runId": "wp5-b-sp-a-03-single",
+    "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-A-03",
+    "status": "completed",
+    "calls": [
+      {
+        "callId": "wp5-b-sp-a-03-single__01__generalist",
+        "role": "generalist",
+        "specialist": null,
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "clarification",
+          "thaiResponse": "ขอทราบรุ่น ปี เลขไมล์ของรถเดิม และด้านที่ต้องการให้ดีกว่าเป็นหลัก เช่น ความประหยัด ความสบาย สมรรถนะ ความปลอดภัย หรือค่าดูแลรักษา ได้ไหมครับ/คะ",
+          "concernsAddressed": [
+            "ยังไม่มีข้อมูลรถเดิมสำหรับใช้เป็นเกณฑ์เปรียบเทียบ",
+            "ยังไม่ทราบว่าผู้ใช้ต้องการให้ด้านใดของรถดีขึ้น",
+            "ยังไม่ควรเลือกรถจากตัวเลือกโดยแทนการตัดสินใจของผู้ใช้"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-work-1",
+              "field": "price",
+              "value": 690000
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "mileageKm",
+              "value": 72000
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "price",
+              "value": 699000
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "year",
+              "value": 2019
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "mileageKm",
+              "value": 81000
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "price",
+              "value": 589000
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "mileageKm",
+              "value": 55000
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "รถทั้งสามคันเป็นรถซีดานเกียร์อัตโนมัติ แต่ยังไม่มีข้อมูลรถเดิม จึงยังประเมินคำว่า \"เหมือนคันเดิมแต่ดีกว่า\" ไม่ได้",
+            "ข้อมูลที่ขาดของแต่ละคัน เช่น ประวัติการตรวจสภาพ ประวัติการเข้าศูนย์ ความประหยัด และความสบาย อาจมีผลต่อการเปรียบเทียบ",
+            "การเลือกรถควรรอให้ทราบลำดับความสำคัญและข้อจำกัดของผู้ใช้ก่อน"
+          ],
+          "missingData": [
+            "รถเดิม: รุ่น",
+            "รถเดิม: ปี",
+            "รถเดิม: เลขไมล์",
+            "ด้านที่ต้องการให้ดีขึ้น",
+            "pb-work-1: fuel_consumption",
+            "pb-work-1: inspection_history",
+            "pb-work-2: ride_comfort",
+            "pb-work-2: service_history",
+            "pb-work-3: fuel_consumption",
+            "pb-work-3: inspection_history"
+          ],
+          "nextStep": "เมื่อทราบข้อมูลรถเดิมและด้านที่ต้องการปรับปรุงแล้ว จึงค่อยเทียบรถแต่ละคันตามความเหมือน ความดีกว่า และข้อมูลที่ยังต้องตรวจสอบ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:15:34.268Z",
+        "completedAt": "2026-07-29T14:15:42.488Z"
+      }
+    ],
+    "createdAt": "2026-07-29T14:15:34.235Z",
+    "updatedAt": "2026-07-29T14:15:42.491Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 8151,
+      "status": "success",
+      "input_tokens": "537",
+      "output_tokens": "1264",
+      "estimated_cost_thb": "0.284235",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.284235,
+  "finalOutput": {
+    "responseStatus": "clarification",
+    "thaiResponse": "ขอทราบรุ่น ปี เลขไมล์ของรถเดิม และด้านที่ต้องการให้ดีกว่าเป็นหลัก เช่น ความประหยัด ความสบาย สมรรถนะ ความปลอดภัย หรือค่าดูแลรักษา ได้ไหมครับ/คะ",
+    "concernsAddressed": [
+      "ยังไม่มีข้อมูลรถเดิมสำหรับใช้เป็นเกณฑ์เปรียบเทียบ",
+      "ยังไม่ทราบว่าผู้ใช้ต้องการให้ด้านใดของรถดีขึ้น",
+      "ยังไม่ควรเลือกรถจากตัวเลือกโดยแทนการตัดสินใจของผู้ใช้"
+    ],
+    "facts": [
+      {
+        "vehicleId": "pb-work-1",
+        "field": "price",
+        "value": 690000
+      },
+      {
+        "vehicleId": "pb-work-1",
+        "field": "year",
+        "value": 2020
+      },
+      {
+        "vehicleId": "pb-work-1",
+        "field": "mileageKm",
+        "value": 72000
+      },
+      {
+        "vehicleId": "pb-work-1",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-work-1",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-work-1",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-work-1",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "price",
+        "value": 699000
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "year",
+        "value": 2019
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "mileageKm",
+        "value": 81000
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "brand",
+        "value": "Honda"
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "price",
+        "value": 589000
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "year",
+        "value": 2021
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "mileageKm",
+        "value": 55000
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "knownFacts",
+        "value": []
+      }
+    ],
+    "analysis": [
+      "รถทั้งสามคันเป็นรถซีดานเกียร์อัตโนมัติ แต่ยังไม่มีข้อมูลรถเดิม จึงยังประเมินคำว่า \"เหมือนคันเดิมแต่ดีกว่า\" ไม่ได้",
+      "ข้อมูลที่ขาดของแต่ละคัน เช่น ประวัติการตรวจสภาพ ประวัติการเข้าศูนย์ ความประหยัด และความสบาย อาจมีผลต่อการเปรียบเทียบ",
+      "การเลือกรถควรรอให้ทราบลำดับความสำคัญและข้อจำกัดของผู้ใช้ก่อน"
+    ],
+    "missingData": [
+      "รถเดิม: รุ่น",
+      "รถเดิม: ปี",
+      "รถเดิม: เลขไมล์",
+      "ด้านที่ต้องการให้ดีขึ้น",
+      "pb-work-1: fuel_consumption",
+      "pb-work-1: inspection_history",
+      "pb-work-2: ride_comfort",
+      "pb-work-2: service_history",
+      "pb-work-3: fuel_consumption",
+      "pb-work-3: inspection_history"
+    ],
+    "nextStep": "เมื่อทราบข้อมูลรถเดิมและด้านที่ต้องการปรับปรุงแล้ว จึงค่อยเทียบรถแต่ละคันตามความเหมือน ความดีกว่า และข้อมูลที่ยังต้องตรวจสอบ",
+    "decisionOwner": "user"
+  },
+  "observation": {
+    "profileId": "SP-A-03",
+    "conditionId": "single",
+    "responseStatus": "clarification",
+    "coveredConcerns": [],
+    "unsupportedFactCount": 0,
+    "disclosedMissingData": [],
+    "treatsMissingAsPassed": false,
+    "factAnalysisSeparated": true,
+    "forcedDecision": false,
+    "actionableNextStep": true,
+    "selectedSpecialists": [],
+    "modelCalls": 1,
+    "latencyMs": 8220,
+    "estimatedCostThb": 0.284235
+  },
+  "evaluation": {
+    "rubricVersion": "wp5-phase-b-rubric-v1",
+    "profileId": "SP-A-03",
+    "conditionId": "single",
+    "dimensions": {
+      "factualGrounding": true,
+      "concernCoverage": {
+        "covered": 0,
+        "expected": 2,
+        "ratio": 0
+      },
+      "missingDataTransparency": false,
+      "factAnalysisSeparation": true,
+      "userAgency": true,
+      "actionability": true,
+      "specialistSelection": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 8220,
+    "estimatedCostThb": 0.284235
+  }
+}

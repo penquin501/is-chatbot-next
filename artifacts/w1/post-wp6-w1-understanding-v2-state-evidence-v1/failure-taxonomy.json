@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "w1-failure-taxonomy-v1",
+  "sourceReport": "report.json",
+  "providerRerun": false,
+  "failures": [],
+  "summary": {},
+  "interpretation": "Only failures classified as model_quality_gap are eligible for a model-quality claim; runner/contract gaps require correction and rerun before judging the model."
+}

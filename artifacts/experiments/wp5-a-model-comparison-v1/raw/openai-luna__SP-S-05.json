@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "bd921430-4dd7-4bf3-964d-28d34e7e5193",
+  "profileId": "SP-S-05",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-07-29T12:23:03.579Z",
+  "completedAt": "2026-07-29T12:23:11.903Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ต้องการกระบะดีเซลไว้ขนของร้านและวิ่งต่างจังหวัด งบไม่เกิน 650,000"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"changes\":[{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":650000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 650,000\",\"reason\":\"ผู้ใช้ระบุงบประมาณสูงสุดไม่เกิน 650,000 บาท\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"กระบะ\"],\"source\":\"explicit\",\"evidenceText\":\"ต้องการกระบะดีเซล\",\"reason\":\"ผู้ใช้ระบุความต้องการรถกระบะ\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ขนของร้านและวิ่งต่างจังหวัด\",\"source\":\"explicit\",\"evidenceText\":\"ไว้ขนของร้านและวิ่งต่างจังหวัด\",\"reason\":\"ผู้ใช้ระบุการใช้งานเพื่อขนของร้านและเดินทางต่างจังหวัด\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":[{\"factor\":\"เชื้อเพลิง\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ต้องการกระบะดีเซล\",\"reason\":\"ผู้ใช้ระบุความต้องการรถดีเซล แต่ไม่ได้เปรียบเทียบความสำคัญกับปัจจัยอื่น\"}],\"source\":\"explicit\",\"evidenceText\":\"ต้องการกระบะดีเซล\",\"reason\":\"ผู้ใช้ระบุความต้องการรถเครื่องยนต์ดีเซล\"}],\"usageContext\":[{\"value\":\"ขนของร้านและวิ่งต่างจังหวัด\",\"source\":\"explicit\",\"evidenceText\":\"ไว้ขนของร้านและวิ่งต่างจังหวัด\",\"reason\":\"เป็นวัตถุประสงค์การใช้งานที่ผู้ใช้ระบุโดยตรง\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"เชื้อเพลิง\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ต้องการกระบะดีเซล\",\"reason\":\"ผู้ใช้ระบุความต้องการรถดีเซล แต่ไม่ได้ระบุลำดับความสำคัญ\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":650000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"กระบะ\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-05",
+    "understoodAssertions": [
+      "bodyType=pickup",
+      "fuel=diesel",
+      "budgetMax=650000",
+      "usageContext=cargo"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-05",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 4,
+      "matched": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

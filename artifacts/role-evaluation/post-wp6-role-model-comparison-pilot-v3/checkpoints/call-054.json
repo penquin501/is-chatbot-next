@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:anthropic-haiku:role-model-pilot-v1:SALE-E-004:turn-1",
+  "candidateId": "anthropic-haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-4-5-20251001",
+  "call": {
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-1",
+    "itemId": "SALE-E-004",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "ช่วยอธิบายว่าทำไมสามคันนี้เรียงแบบนี้",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-E04-A",
+          "title": "Toyota Yaris Ativ A",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 15000,
+          "knownLimitations": []
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-E04-B",
+          "title": "Toyota Yaris Ativ B",
+          "price": 419000,
+          "year": 2023,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-E04-C",
+          "title": "Honda City C",
+          "price": 439000,
+          "year": 2021,
+          "mileage": 32000,
+          "knownLimitations": []
+        }
+      ]
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "sales_explanation",
+    "runtimeRole": "sales",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "9a157dd9-4024-4fee-bedd-7378c933bbcc",
+    "callId": "role-model-pilot-v1:SALE-E-004:turn-1",
+    "itemId": "SALE-E-004",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "anthropic",
+    "model": "claude-haiku-4-5-20251001",
+    "runtimeRole": "sales",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T04:38:33.192Z",
+    "completedAt": "2026-11-19T04:38:40.154Z",
+    "latencyMs": 6963,
+    "inputTokens": 289,
+    "outputTokens": 661,
+    "costThb": 0.12579,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-054.txt",
+    "parsedOutput": "ผมขออธิบายลำดับการจัดอันดับของสามคันนี้ตามข้อมูลที่มีอยู่\n\n**อันดับที่ 1: Toyota Yaris Ativ A (459,000 บาท)**\n- รุ่น 2022 มีระยะ 15,000 กม. ซึ่งน้อยมาก\n- ข้อมูลครบถ้วนชัดเจน ไม่มีข้อมูลที่หายไป\n- เหมาะสำหรับผู้ที่มั่นใจในคุณภาพและสภาพรถ\n\n**อันดับที่ 2: Toyota Yaris Ativ B (419,000 บาท)**\n- ราคาต่ำสุด และเป็นรุ่นใหม่สุด (2023)\n- **แต่มีจุดอ่อนสำคัญ: ไม่มีข้อมูลระยะ จึงไม่สามารถประเมินสภาพการใช้งานได้**\n- ถ้าระยะต่ำ อาจจะดีกว่าอันดับ 1 แต่ต้องยืนยันก่อน\n\n**อันดับที่ 3: Honda City C (439,000 บาท)**\n- รุ่น 2021 ระยะ 32,000 กม. ค่อนข้างมากกว่าคนอื่น\n- ข้อมูลครบ แต่ระยะการใช้งานสูงสุด\n\n**ข้อเสนอให้สอบถามเพิ่มเติม:**\nให้ติดต่อเจ้าของรถ Yaris Ativ B เพื่อขอข้อมูลระยะจริง หากระยะต่ำกว่า 20,000 กม. จะเป็นตัวเลือกที่ดีที่สุด ตั้งแต่ราคาถูกและรถใหม่\n\nสรุปคือ ต้องได้ข้อมูลระยะของ B ก่อนจึงจะตัดสินใจได้ดี",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

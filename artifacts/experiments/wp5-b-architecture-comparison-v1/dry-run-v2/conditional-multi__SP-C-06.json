@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "wp5-phase-b-checkpoint-v2",
+  "runnerVersion": "wp5-phase-b-runner-v2",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "profileId": "SP-C-06",
+  "conditionId": "conditional-multi",
+  "runId": "wp5-b-sp-c-06-conditional-multi",
+  "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+  "status": "completed",
+  "calls": [
+    {
+      "callId": "wp5-b-sp-c-06-conditional-multi__01__advisor_selection",
+      "role": "advisor_selection",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "dryRun": true,
+        "profileId": "SP-C-06",
+        "conditionId": "conditional-multi",
+        "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+        "callId": "wp5-b-sp-c-06-conditional-multi__01__advisor_selection",
+        "role": "advisor_selection",
+        "specialist": null,
+        "attempt": 1
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:46:15.848Z",
+      "completedAt": "2026-07-29T13:46:15.848Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-06-conditional-multi__02__mechanic",
+      "role": "specialist",
+      "specialist": "mechanic",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "dryRun": true,
+        "profileId": "SP-C-06",
+        "conditionId": "conditional-multi",
+        "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+        "callId": "wp5-b-sp-c-06-conditional-multi__02__mechanic",
+        "role": "specialist",
+        "specialist": "mechanic",
+        "attempt": 1
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:46:15.849Z",
+      "completedAt": "2026-07-29T13:46:15.849Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-06-conditional-multi__03__document_risk",
+      "role": "specialist",
+      "specialist": "document_risk",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "dryRun": true,
+        "profileId": "SP-C-06",
+        "conditionId": "conditional-multi",
+        "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+        "callId": "wp5-b-sp-c-06-conditional-multi__03__document_risk",
+        "role": "specialist",
+        "specialist": "document_risk",
+        "attempt": 1
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:46:15.849Z",
+      "completedAt": "2026-07-29T13:46:15.849Z"
+    },
+    {
+      "callId": "wp5-b-sp-c-06-conditional-multi__04__synthesis",
+      "role": "synthesis",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "dryRun": true,
+        "profileId": "SP-C-06",
+        "conditionId": "conditional-multi",
+        "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+        "callId": "wp5-b-sp-c-06-conditional-multi__04__synthesis",
+        "role": "synthesis",
+        "specialist": null,
+        "attempt": 1
+      },
+      "error": null,
+      "startedAt": "2026-07-29T13:46:15.849Z",
+      "completedAt": "2026-07-29T13:46:15.849Z"
+    }
+  ],
+  "createdAt": "2026-07-29T13:46:15.848Z",
+  "updatedAt": "2026-07-29T13:46:15.946Z"
+}

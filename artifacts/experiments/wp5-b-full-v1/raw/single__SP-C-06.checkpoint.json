@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "wp5-phase-b-checkpoint-v2",
+  "runnerVersion": "wp5-phase-b-runner-v2",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "profileId": "SP-C-06",
+  "conditionId": "single",
+  "runId": "wp5-b-sp-c-06-single",
+  "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-06",
+  "status": "completed",
+  "calls": [
+    {
+      "callId": "wp5-b-sp-c-06-single__01__generalist",
+      "role": "generalist",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "completed",
+        "thaiResponse": "จากข้อมูลที่มี รถทั้ง 3 คันอยู่ในงบไม่เกิน 550,000 บาท และเป็นรถเกียร์อัตโนมัติแบบซีดาน แต่ยังไม่มีข้อมูลประวัติการตรวจสภาพหรือประวัติการเข้าศูนย์/ซ่อมบำรุงครบถ้วน จึงยังยืนยันความเหมาะสมสำหรับการใช้งานระยะยาวไม่ได้ และไม่ควรถือว่าข้อมูลที่ขาดเป็นข้อมูลผ่าน",
+        "concernsAddressed": [
+          "งบประมาณไม่เกิน 550,000 บาท",
+          "ความเหมาะสมสำหรับการใช้รถระยะยาว",
+          "ประวัติรถและประวัติการตรวจสภาพ",
+          "เลขไมล์",
+          "ปีรถ",
+          "การเปิดเผยข้อมูลที่ยังขาด"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "price",
+            "value": 399000
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "mileageKm",
+            "value": 26838
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "price",
+            "value": 429000
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "mileageKm",
+            "value": 39500
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "price",
+            "value": 379000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "mileageKm",
+            "value": 47000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "รถทั้ง 3 คันมีราคาต่ำกว่างบสูงสุด 550,000 บาท",
+          "pb-budget-1 และ pb-budget-2 เป็นรถปี 2022 ส่วน pb-budget-3 เป็นรถปี 2021",
+          "pb-budget-1 มีเลขไมล์ที่ระบุ 26,838 กม. ซึ่งน้อยที่สุด ขณะที่ pb-budget-2 อยู่ที่ 39,500 กม. และ pb-budget-3 อยู่ที่ 47,000 กม.",
+          "pb-budget-3 มีราคาต่ำสุด แต่ก็เป็นรถปีเก่ากว่าและมีเลขไมล์สูงสุดในกลุ่ม จึงควรพิจารณาควบคู่กับสภาพจริงและประวัติการดูแล ไม่ควรสรุปจากราคาเพียงอย่างเดียว",
+          "ยังเปรียบเทียบความน่าเชื่อถือของประวัติรถระหว่างคันไม่ได้ เพราะไม่มี knownFacts และข้อมูลประวัติที่จำเป็นยังขาด",
+          "สำหรับการใช้งานระยะยาว ควรให้ความสำคัญกับเอกสารประวัติการบำรุงรักษา การตรวจสภาพ และความสอดคล้องของเลขไมล์ มากกว่าการดูปีรถหรือเลขไมล์เพียงอย่างเดียว"
+        ],
+        "missingData": [
+          "pb-budget-1.inspection_history",
+          "pb-budget-2.service_history",
+          "pb-budget-3.inspection_history",
+          "pb-budget-3.service_history"
+        ],
+        "nextStep": "ขอเอกสารหรือหลักฐานของข้อมูลที่ขาดจากผู้ขาย โดยเฉพาะประวัติการตรวจสภาพ ประวัติการเข้าศูนย์หรือซ่อมบำรุง และหลักฐานยืนยันเลขไมล์ จากนั้นตรวจรถจริงและตรวจประวัติอุบัติเหตุหรือการใช้งานหนักก่อนตัดสินใจ",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:14:34.176Z",
+      "completedAt": "2026-07-29T14:14:41.998Z"
+    }
+  ],
+  "createdAt": "2026-07-29T14:14:34.140Z",
+  "updatedAt": "2026-07-29T14:14:42.001Z"
+}

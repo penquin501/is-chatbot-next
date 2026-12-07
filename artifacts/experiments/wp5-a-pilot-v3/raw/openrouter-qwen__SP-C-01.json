@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "50f18c53-f757-4c6c-9a4a-cf4d77474ccc",
+  "profileId": "SP-C-01",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T10:00:42.075Z",
+  "completedAt": "2026-07-29T10:01:52.908Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง อยากได้รถขึ้นลงง่าย ใส่ของได้ งบไม่เกิน 800,000"
+    },
+    {
+      "role": "assistant",
+      "content": "ครับ แล้วบ้านพี่มีทั้งหมดกี่ที่นั่งครับ พวกเราน่าจะต้องการรถ 7-8 ที่นั่งใช่ไหมครับ จะได้เลือกให้เหมาะกับครอบครัวเลย"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"value\": 800000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 800,000\",\n      \"reason\": \"User explicitly stated maximum budget\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"usageContext\",\n      \"value\": \"ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง\",\n      \"reason\": \"User described daily and interprovincial usage\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"mustHave\",\n      \"value\": \"ขึ้นลงง่าย\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"รถขึ้นลงง่าย\",\n      \"reason\": \"User explicitly requires easy entry/exit, relevant for elderly and children\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"mustHave\",\n      \"value\": \"ใส่ของได้\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใส่ของได้\",\n      \"reason\": \"User explicitly requires cargo capacity\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"บ้านมีเด็กกับผู้สูงอายุ\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"บ้านมีเด็กกับผู้สูงอายุ\",\n      \"reason\": \"Household includes children and elderly, affecting ease of access need\"\n    },\n    {\n      \"value\": \"ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง\",\n      \"reason\": \"Daily commuting and bi-monthly interprovincial trips define usage pattern\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [\n    {\n      \"factor\": \"accessibility\",\n      \"expectedValue\": \"easy entry and exit\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"รถขึ้นลงง่าย\",\n      \"reason\": \"Necessary for children and elderly in household\"\n    },\n    {\n      \"factor\": \"cargo capacity\",\n      \"expectedValue\": \"spacious interior or trunk\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใส่ของได้\",\n      \"reason\": \"User explicitly needs ability to carry items\"\n    }\n  ],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 800000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}\n",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-01",
+    "understoodAssertions": [
+      "budgetMax=800000",
+      "usageContext=family+long-distance",
+      "accessibility and cargo preferences"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": false,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-01",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": false,
+      "reasons": [
+        "unsupported_clarification_target"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

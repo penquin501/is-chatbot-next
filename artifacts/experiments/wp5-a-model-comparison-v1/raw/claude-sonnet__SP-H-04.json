@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "5e2eb03a-c24b-4795-81ef-dfe6ca1e1f1e",
+  "profileId": "SP-H-04",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:54:27.044Z",
+  "completedAt": "2026-07-29T12:54:46.597Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ราคาและเลขไมล์สำคัญเท่ากัน ช่วยหาเลย"
+    },
+    {
+      "role": "user",
+      "content": "พอเห็นตัวเลือกแล้ว ราคาให้สำคัญกว่าเลขไมล์"
+    }
+  ],
+  "rawExtractionResponse": [
+    "{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"price\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n      \"reason\": \"User explicitly states price and mileage are equally important\"\n    },\n    {\n      \"factor\": \"mileage\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n      \"reason\": \"User explicitly states price and mileage are equally important\"\n    }\n  ],\n  \"importanceResolution\": \"equal\",\n  \"importanceRelation\": {\n    \"type\": \"equal\",\n    \"emphasizedFactors\": [\"price\", \"mileage\"],\n    \"deemphasizedFactors\": [],\n    \"complete\": true,\n    \"evidenceText\": \"ราคาและเลขไมล์สำคัญเท่ากัน\",\n    \"reason\": \"Both price and mileage are named as equally important\"\n  },\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": null,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+    "```json\n{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferences\",\n      \"previousValue\": null,\n      \"value\": \"ราคา\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาให้สำคัญกว่าเลขไมล์\",\n      \"reason\": \"User states price is more important than mileage\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferences\",\n      \"previousValue\": null,\n      \"value\": \"เลขไมล์\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาให้สำคัญกว่าเลขไมล์\",\n      \"reason\": \"User compares mileage against price as less important\"\n    }\n  ],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"ราคา\",\n      \"rawWeight\": 0.7,\n      \"importance\": \"high\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาให้สำคัญกว่าเลขไมล์\",\n      \"reason\": \"User explicitly ranks price above mileage\"\n    },\n    {\n      \"factor\": \"เลขไมล์\",\n      \"rawWeight\": 0.3,\n      \"importance\": \"secondary\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ราคาให้สำคัญกว่าเลขไมล์\",\n      \"reason\": \"User explicitly ranks mileage below price\"\n    }\n  ],\n  \"importanceResolution\": \"ranked\",\n  \"importanceRelation\": {\n    \"type\": \"relative\",\n    \"emphasizedFactors\": [\"ราคา\"],\n    \"deemphasizedFactors\": [\"เลขไมล์\"],\n    \"complete\": true,\n    \"evidenceText\": \"ราคาให้สำคัญกว่าเลขไมล์\",\n    \"reason\": \"User directly compares price and mileage, naming both sides\"\n  },\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": null,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}\n```"
+  ],
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-H-04",
+    "understoodAssertions": [
+      "price importance greater than mileage",
+      "rerank same snapshot"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-H-04",
+    "fieldUnderstanding": {
+      "expected": 2,
+      "understood": 2,
+      "matched": 2,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 2,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "conversationAction": "no_change",
+  "scenarioIntent": "none",
+  "clarification": null,
+  "changes": [],
+  "usageContext": [],
+  "concerns": [],
+  "mustHave": [],
+  "preferences": [],
+  "importanceResolution": "not_applicable",
+  "importanceRelation": null,
+  "skippedQuestionKey": null,
+  "longTermPreferenceAction": null,
+  "legacyCriteria": {
+    "budgetMin": null,
+    "budgetMax": 600000,
+    "preferredBrands": [],
+    "avoidBrands": [],
+    "preferredBodyTypes": [],
+    "yearMin": null,
+    "yearMax": null,
+    "transmission": null,
+    "maxMileage": null
+  }
+}

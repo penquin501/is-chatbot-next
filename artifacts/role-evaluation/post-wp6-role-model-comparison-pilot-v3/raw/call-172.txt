@@ -1,0 +1,8 @@
+```json
+{
+  "conversationAction": "provide_info",
+  "scenarioIntent": "none",
+  "clarification": null,
+  "changes": [
+    {
+      "operation": "

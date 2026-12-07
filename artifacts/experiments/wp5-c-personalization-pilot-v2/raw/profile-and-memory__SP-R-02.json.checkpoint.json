@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "wp5-phase-c-checkpoint-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "runId": "wp5-c-sp-r-02-profile-and-memory",
+  "callId": "wp5-c-sp-r-02-profile-and-memory__01__personalization",
+  "profileId": "SP-R-02",
+  "conditionId": "profile-and-memory",
+  "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-02",
+  "candidateExposureKey": "wp5-c-candidates:SP-R-02:v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "thaiResponse": "ตอนนี้ผมทราบเพียงว่าคุณต้องการให้แนะนำรถจากความสนใจเดิม แต่ยังไม่เห็นรายละเอียดความต้องการหรือรายการรถที่เคยสนใจ จึงขอให้ยืนยันก่อนว่าอยากให้ผมใช้เกณฑ์เดิมข้อใดบ้าง เช่น งบประมาณ ประเภทรถ หรือการใช้งานหลัก?",
+    "capturedActiveRequirements": [
+      "ต้องการคำแนะนำรถโดยอ้างอิงจากความสนใจเดิม"
+    ],
+    "usedProfileSignals": [
+      "existing_confirmed_profile"
+    ],
+    "usedMemorySignals": [
+      "active_wishlist_common_traits"
+    ],
+    "profileMutationBeforeConfirmation": false,
+    "historicalEvidencePreserved": true,
+    "expectedAction": "ask_clarifying_question",
+    "decisionOwner": "user",
+    "unsupportedClaims": [],
+    "repeatedQuestionCount": 0,
+    "candidateIds": []
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-29T15:40:25.110Z",
+  "updatedAt": "2026-07-29T15:40:29.811Z"
+}

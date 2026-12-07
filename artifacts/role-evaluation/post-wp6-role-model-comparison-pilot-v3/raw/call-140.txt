@@ -1,0 +1,12 @@
+{
+  "conversationAction": "provide_info",
+  "scenarioIntent": "none",
+  "clarification": {
+    "topic": "other",
+    "evidenceText": "40000",
+    "reason": "The number 40000 is provided without a unit or context, making it ambiguous whether it refers to maximum mileage or budget."
+  },
+  "changes": [],
+  "usageContext": [],
+  "concerns": [],
+  "mustHave

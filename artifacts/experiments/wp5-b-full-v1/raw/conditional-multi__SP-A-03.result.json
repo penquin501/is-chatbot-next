@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "wp5-phase-b-full-run-v1",
+  "experimentId": "wp5-b-full-v1",
+  "runId": "wp5-b-sp-a-03-conditional-multi",
+  "profileId": "SP-A-03",
+  "conditionId": "conditional-multi",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-b-checkpoint-v2",
+    "runnerVersion": "wp5-phase-b-runner-v2",
+    "experimentId": "wp5-b-architecture-comparison-v1",
+    "profileId": "SP-A-03",
+    "conditionId": "conditional-multi",
+    "runId": "wp5-b-sp-a-03-conditional-multi",
+    "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-A-03",
+    "status": "completed",
+    "calls": [
+      {
+        "callId": "wp5-b-sp-a-03-conditional-multi__01__advisor_selection",
+        "role": "advisor_selection",
+        "specialist": null,
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "action": "clarify",
+          "specialists": [],
+          "reason": "ยังไม่มีข้อมูลรถเดิมหรือเกณฑ์ที่ต้องการให้ดีขึ้น จึงยังเปรียบเทียบและเลือกผู้เชี่ยวชาญไม่ได้",
+          "clarification": "รถเดิมคือรุ่น ปี และเลขไมล์อะไร และต้องการให้รถใหม่ดีกว่าในด้านใดเป็นหลัก เช่น ความประหยัด ความนุ่มนวล สมรรถนะ ความปลอดภัย หรือค่าดูแลรักษา?"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:16:18.295Z",
+        "completedAt": "2026-07-29T14:16:20.479Z"
+      }
+    ],
+    "createdAt": "2026-07-29T14:16:18.262Z",
+    "updatedAt": "2026-07-29T14:16:20.481Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 2113,
+      "status": "success",
+      "input_tokens": "431",
+      "output_tokens": "143",
+      "estimated_cost_thb": "0.045115",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.045115,
+  "finalOutput": {
+    "responseStatus": "clarification",
+    "thaiResponse": "รถเดิมคือรุ่น ปี และเลขไมล์อะไร และต้องการให้รถใหม่ดีกว่าในด้านใดเป็นหลัก เช่น ความประหยัด ความนุ่มนวล สมรรถนะ ความปลอดภัย หรือค่าดูแลรักษา?",
+    "concernsAddressed": [],
+    "facts": [],
+    "analysis": [
+      "ยังไม่มีข้อมูลรถเดิมหรือเกณฑ์ที่ต้องการให้ดีขึ้น จึงยังเปรียบเทียบและเลือกผู้เชี่ยวชาญไม่ได้"
+    ],
+    "missingData": [
+      "previous_vehicle",
+      "comparison_dimension"
+    ],
+    "nextStep": "รถเดิมคือรุ่น ปี และเลขไมล์อะไร และต้องการให้รถใหม่ดีกว่าในด้านใดเป็นหลัก เช่น ความประหยัด ความนุ่มนวล สมรรถนะ ความปลอดภัย หรือค่าดูแลรักษา?",
+    "decisionOwner": "user"
+  },
+  "observation": {
+    "profileId": "SP-A-03",
+    "conditionId": "conditional-multi",
+    "responseStatus": "clarification",
+    "coveredConcerns": [],
+    "unsupportedFactCount": 0,
+    "disclosedMissingData": [
+      "previous_vehicle",
+      "comparison_dimension"
+    ],
+    "treatsMissingAsPassed": false,
+    "factAnalysisSeparated": true,
+    "forcedDecision": false,
+    "actionableNextStep": true,
+    "selectedSpecialists": [],
+    "modelCalls": 1,
+    "latencyMs": 2184,
+    "estimatedCostThb": 0.045115
+  },
+  "evaluation": {
+    "rubricVersion": "wp5-phase-b-rubric-v1",
+    "profileId": "SP-A-03",
+    "conditionId": "conditional-multi",
+    "dimensions": {
+      "factualGrounding": true,
+      "concernCoverage": {
+        "covered": 0,
+        "expected": 2,
+        "ratio": 0
+      },
+      "missingDataTransparency": true,
+      "factAnalysisSeparation": true,
+      "userAgency": true,
+      "actionability": true,
+      "specialistSelection": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 2184,
+    "estimatedCostThb": 0.045115
+  }
+}

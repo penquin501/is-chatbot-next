@@ -1,0 +1,35 @@
+{
+  "conversationAction": "provide_info",
+  "scenarioIntent": "none",
+  "clarification": null,
+  "changes": [
+    {
+      "operation": "add",
+      "field": "maxMileage",
+      "previousValue": null,
+      "value": 40000,
+      "source": "explicit",
+      "evidenceText": "หมายถึงเลขไมล์ไม่เกิน 40,000 กม.",
+      "reason": "ผู้ใช้ระบุว่า 40,000 คือเลขไมล์สูงสุดไม่เกิน 40,000 กิโลเมตร"
+    }
+  ],
+  "usageContext": [],
+  "concerns": [],
+  "mustHave": [],
+  "preferences": [],
+  "importanceResolution": "not_applicable",
+  "importanceRelation": null,
+  "skippedQuestionKey": null,
+  "longTermPreferenceAction": null,
+  "legacyCriteria": {
+    "budgetMin": null,
+    "budgetMax": null,
+    "preferredBrands": [],
+    "avoidBrands": [],
+    "preferredBodyTypes": [],
+    "yearMin": null,
+    "yearMax": null,
+    "transmission": null,
+    "maxMileage": 40000
+  }
+}

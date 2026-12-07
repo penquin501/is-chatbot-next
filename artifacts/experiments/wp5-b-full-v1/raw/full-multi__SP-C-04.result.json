@@ -1,0 +1,985 @@
+{
+  "schemaVersion": "wp5-phase-b-full-run-v1",
+  "experimentId": "wp5-b-full-v1",
+  "runId": "wp5-b-sp-c-04-full-multi",
+  "profileId": "SP-C-04",
+  "conditionId": "full-multi",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-b-checkpoint-v2",
+    "runnerVersion": "wp5-phase-b-runner-v2",
+    "experimentId": "wp5-b-architecture-comparison-v1",
+    "profileId": "SP-C-04",
+    "conditionId": "full-multi",
+    "runId": "wp5-b-sp-c-04-full-multi",
+    "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-04",
+    "status": "completed",
+    "calls": [
+      {
+        "callId": "wp5-b-sp-c-04-full-multi__01__usage",
+        "role": "specialist",
+        "specialist": "usage",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "จากข้อมูลที่มี รถทั้งสามคันอยู่ในงบเป้าหมาย 700,000 บาท และเป็นรถเก๋งเกียร์อัตโนมัติ เหมาะในเชิงภาพลักษณ์เบื้องต้นสำหรับการพบลูกค้าธุรกิจ แต่ยังสรุปความเหมาะสมต่อการวิ่งงานไกล ประหยัดน้ำมัน และความสบายในการนั่งไม่ได้จนกว่าจะตรวจสอบหรือทดลองด้วยตนเอง",
+          "concernsAddressed": [
+            "ความเหมาะสมสำหรับวิ่งงานไกล",
+            "ภาพลักษณ์สำหรับพบลูกค้าธุรกิจ",
+            "ความสบายในการนั่ง",
+            "ความประหยัด",
+            "งบประมาณ",
+            "การแยกข้อมูลรถจริงออกจากสิ่งที่ต้องทดลองหรือตรวจสอบเอง"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-work-1",
+              "field": "price",
+              "value": 690000
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "mileageKm",
+              "value": 72000
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "price",
+              "value": 699000
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "year",
+              "value": 2019
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "mileageKm",
+              "value": 81000
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "price",
+              "value": 589000
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "mileageKm",
+              "value": 55000
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "รถทั้งสามคันมีราคาต่ำกว่างบเป้าหมาย 700,000 บาท โดย pb-work-1 เหลืองบ 10,000 บาท, pb-work-2 เหลืองบ 1,000 บาท และ pb-work-3 เหลืองบ 111,000 บาท ก่อนรวมค่าโอน ประกัน ซ่อมบำรุง หรือค่าใช้จ่ายอื่น",
+            "รถทั้งสามคันเป็นรถเก๋งและเกียร์อัตโนมัติ ซึ่งสอดคล้องในระดับข้อมูลพื้นฐานกับการเดินทางหลายจังหวัดและการใช้งานพบลูกค้า แต่ยังไม่ใช่หลักฐานยืนยันเรื่องความสุภาพ ความนุ่มนวล หรือความสบาย",
+            "pb-work-1 มีปีรถ 2020 และเลขไมล์ 72,000 กิโลเมตร ส่วน pb-work-2 มีปีรถ 2019 และเลขไมล์ 81,000 กิโลเมตร ขณะที่ pb-work-3 มีปีรถ 2021 และเลขไมล์ 55,000 กิโลเมตร ข้อมูลเหล่านี้ใช้เปรียบเทียบอายุและการใช้งานที่ระบุได้เท่านั้น ไม่ยืนยันสภาพจริงของรถ",
+            "ยังไม่มีข้อมูลอัตราสิ้นเปลืองของ pb-work-1 และ pb-work-3 จึงยังเปรียบเทียบความประหยัดจากข้อมูลที่ให้ไม่ได้",
+            "ยังไม่มีข้อมูลความสบายในการขับขี่ของ pb-work-2 และไม่มีข้อมูลความสบายของรถทุกคันในส่วน knownFacts จึงควรทดลองนั่งและขับบนเส้นทางที่มีลักษณะใกล้เคียงการใช้งานจริง",
+            "ยังไม่มีประวัติการตรวจสภาพของ pb-work-1 และ pb-work-3 รวมถึงยังไม่มีประวัติการเข้าศูนย์หรือซ่อมบำรุงของ pb-work-2 จึงยังประเมินความพร้อมสำหรับวิ่งงานไกลและความเสี่ยงค่าใช้จ่ายหลังซื้อไม่ได้",
+            "ควรทดลองตรวจท่านั่ง เบาะรองรับหลังและต้นขา เสียงรบกวน ความนิ่งที่ความเร็วเดินทาง การตอบสนองของเกียร์ ระบบปรับอากาศ และพื้นที่สัมภาระ โดยไม่ถือว่าคุณสมบัติเหล่านี้ผ่านจนกว่าจะได้ทดสอบจริง"
+          ],
+          "missingData": [
+            "pb-work-1: fuel_consumption",
+            "pb-work-1: inspection_history",
+            "pb-work-2: ride_comfort",
+            "pb-work-2: service_history",
+            "pb-work-3: fuel_consumption",
+            "pb-work-3: inspection_history"
+          ],
+          "nextStep": "ขอเอกสารประวัติการบำรุงรักษาและตรวจสภาพรถแต่ละคัน พร้อมทดลองขับจริงโดยเน้นความสบายในการนั่งทางไกล ความนิ่ง เสียงรบกวน ระบบปรับอากาศ และตรวจอัตราสิ้นเปลืองจากการใช้งานหรือข้อมูลที่ตรวจสอบได้ ก่อนตัดสินใจ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:11:03.845Z",
+        "completedAt": "2026-07-29T14:11:13.367Z"
+      },
+      {
+        "callId": "wp5-b-sp-c-04-full-multi__02__mechanic",
+        "role": "specialist",
+        "specialist": "mechanic",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "จากข้อมูลที่มี รถทั้งสามคันเป็นรถเก๋งเกียร์อัตโนมัติ จึงมีลักษณะพื้นฐานที่สอดคล้องกับการเดินทางไปพบลูกค้าธุรกิจและการขับหลายจังหวัด แต่ยังไม่สามารถสรุปความเหมาะสมด้านความประหยัด ความสบาย หรือสภาพพร้อมใช้งานระยะไกลได้โดยไม่ตรวจสอบและทดลองขับเพิ่มเติม",
+          "concernsAddressed": [
+            "ความเหมาะสมสำหรับวิ่งงานไกล",
+            "ความสุภาพสำหรับพบลูกค้าธุรกิจ",
+            "ความสบายในการนั่งและขับ",
+            "ความประหยัด",
+            "งบประมาณเป้าหมาย 700,000 บาท",
+            "การแยกข้อมูลรถจริงออกจากสิ่งที่ต้องทดลองหรือตรวจสอบเอง"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-work-1",
+              "field": "price",
+              "value": 690000
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "mileageKm",
+              "value": 72000
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "price",
+              "value": 699000
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "year",
+              "value": 2019
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "mileageKm",
+              "value": 81000
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "price",
+              "value": 589000
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "mileageKm",
+              "value": 55000
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "รถทั้งสามคันเป็นรถเก๋งเกียร์อัตโนมัติ ซึ่งโดยลักษณะประเภทตัวรถสอดคล้องกับภาพลักษณ์การใช้งานเชิงธุรกิจและช่วยลดภาระการขับในเส้นทางไกล แต่ความสุภาพและความสบายจริงยังต้องประเมินจากสภาพห้องโดยสาร เบาะ เสียงรบกวน และท่านั่ง",
+            "pb-work-1 มีราคา 690,000 บาท ต่ำกว่างบเป้าหมาย 700,000 บาท 10,000 บาท เป็นรถปี 2020 และมีระยะทาง 72,000 กิโลเมตร จึงควรตรวจสอบอัตราสิ้นเปลืองจริงและประวัติการตรวจสภาพก่อนประเมินความคุ้มค่าสำหรับวิ่งงานไกล",
+            "pb-work-2 มีราคา 699,000 บาท ใกล้งบเป้าหมายที่สุด เป็นรถปี 2019 และมีระยะทาง 81,000 กิโลเมตร ซึ่งเป็นระยะทางสูงสุดในกลุ่ม จึงควรให้ความสำคัญกับประวัติการบำรุงรักษาและทดลองความสบายก่อนพิจารณาใช้งานระยะไกล",
+            "pb-work-3 มีราคา 589,000 บาท ต่ำกว่างบเป้าหมาย 111,000 บาท เป็นรถปี 2021 และมีระยะทาง 55,000 กิโลเมตร ซึ่งเป็นปีใหม่กว่าและระยะทางน้อยสุดในกลุ่มตามข้อมูลที่ให้ แต่ยังไม่มีข้อมูลอัตราสิ้นเปลืองและประวัติการตรวจสภาพ จึงยังสรุปเรื่องความประหยัดหรือความพร้อมใช้งานไม่ได้",
+            "ราคาที่ต่ำกว่างบไม่ได้ยืนยันว่าค่าใช้จ่ายรวมจะต่ำกว่า เพราะยังไม่ทราบประวัติซ่อม อัตราสิ้นเปลือง และสภาพระบบสำคัญ เช่น เครื่องยนต์ เกียร์ ช่วงล่าง เบรก และระบบปรับอากาศ",
+            "ไม่มีข้อมูลเพียงพอที่จะจัดอันดับว่าคันใดเหมาะสมที่สุดสำหรับวิ่งงานไกลโดยไม่ตัดสินใจแทนผู้ใช้"
+          ],
+          "missingData": [
+            "pb-work-1: fuel_consumption",
+            "pb-work-1: inspection_history",
+            "pb-work-2: ride_comfort",
+            "pb-work-2: service_history",
+            "pb-work-3: fuel_consumption",
+            "pb-work-3: inspection_history"
+          ],
+          "nextStep": "ขอเอกสารประวัติการบำรุงรักษาและประวัติการตรวจสภาพของแต่ละคัน ทดลองขับบนถนนจริงหรือทางไกล โดยประเมินท่านั่ง ความเงียบ ความสบาย อาการสั่นหรือดึงของรถ การเปลี่ยนเกียร์ และการทำงานของเครื่องปรับอากาศ พร้อมตรวจสภาพโดยช่างอิสระก่อนตัดสินใจ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:11:13.404Z",
+        "completedAt": "2026-07-29T14:11:24.332Z"
+      },
+      {
+        "callId": "wp5-b-sp-c-04-full-multi__03__valuation",
+        "role": "specialist",
+        "specialist": "valuation",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "รถทั้งสามคันมีราคาต่ำกว่างบเป้าหมาย 700,000 บาท และเป็นรถเกียร์อัตโนมัติแบบซีดาน จึงมีข้อมูลพื้นฐานสอดคล้องกับการใช้งานเดินทางไกลและพบลูกค้าธุรกิจในระดับหนึ่ง อย่างไรก็ตาม ยังสรุปเรื่องความประหยัด ความสบาย และความพร้อมใช้งานจริงไม่ได้จากข้อมูลที่ให้มา ควรทดลองขับและตรวจสอบประวัติรถก่อนตัดสินใจ",
+          "concernsAddressed": [
+            "ความเหมาะสมสำหรับวิ่งงานไกล",
+            "ความสุภาพและความสบายในการพบลูกค้าธุรกิจ",
+            "ความประหยัด",
+            "การควบคุมงบประมาณ",
+            "การแยกข้อมูลรถจริงออกจากสิ่งที่ต้องทดลองหรือตรวจสอบเอง"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-work-1",
+              "field": "price",
+              "value": 690000
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "mileageKm",
+              "value": 72000
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "price",
+              "value": 699000
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "year",
+              "value": 2019
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "mileageKm",
+              "value": 81000
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "price",
+              "value": 589000
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "mileageKm",
+              "value": 55000
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "ทั้งสามคันเป็นรถซีดานเกียร์อัตโนมัติ ซึ่งตรงกับรูปแบบรถที่ดูเป็นทางการและเหมาะต่อการเดินทางไปพบลูกค้าในเชิงภาพรวม แต่ข้อมูลที่ให้มายังไม่มีรายละเอียดพื้นที่โดยสาร เบาะนั่ง เสียงรบกวน หรือสภาพช่วงล่าง จึงยังยืนยันความสบายไม่ได้",
+            "pb-work-1 มีราคาต่ำกว่างบเป้าหมาย 10,000 บาท เป็นรถปี 2020 และมีเลขไมล์ 72,000 กิโลเมตร จึงควรเปรียบเทียบความคุ้มค่ากับสภาพจริงและประวัติการตรวจเช็ก โดยยังสรุปความประหยัดไม่ได้",
+            "pb-work-2 มีราคาต่ำกว่างบเป้าหมาย 1,000 บาท เป็นรถปี 2019 และมีเลขไมล์สูงสุดที่ 81,000 กิโลเมตร จึงควรให้ความสำคัญกับการตรวจสอบประวัติการบำรุงรักษาและทดลองความสบายในการเดินทางจริงเป็นพิเศษ",
+            "pb-work-3 มีราคาต่ำกว่างบเป้าหมาย 111,000 บาท เป็นรถปี 2021 และมีเลขไมล์ต่ำสุดที่ 55,000 กิโลเมตร จากข้อมูลตัวเลขจึงเหลืองบเผื่อสำหรับค่าโอน ประกัน การบำรุงรักษา หรือการตรวจสภาพมากกว่าสองคันแรก แต่ยังไม่ควรตีความว่าเป็นรถที่ประหยัดน้ำมันหรือสภาพดีกว่าโดยอัตโนมัติ",
+            "ความประหยัดยังเปรียบเทียบไม่ได้ เพราะไม่มีข้อมูลอัตราสิ้นเปลืองของ pb-work-1 และ pb-work-3 และไม่มีข้อมูลการใช้งานจริงของทุกคัน",
+            "ควรทดลองขับทุกคันบนเส้นทางที่ใกล้เคียงการใช้งานจริง โดยประเมินท่านั่ง เบาะรองรับ ความเงียบ ความนิ่งเมื่อใช้ความเร็ว การเร่งแซง การเข้าออกเบาะหลัง และความล้าหลังขับต่อเนื่อง",
+            "ควรตรวจสอบประวัติรถและสภาพจริงก่อนซื้อ โดยเฉพาะประวัติการบำรุงรักษาของ pb-work-2 และประวัติการตรวจสภาพของ pb-work-1 กับ pb-work-3"
+          ],
+          "missingData": [
+            "fuel_consumption",
+            "inspection_history",
+            "ride_comfort",
+            "service_history"
+          ],
+          "nextStep": "ขอเอกสารประวัติการบำรุงรักษาและการตรวจสภาพของแต่ละคัน ทดลองขับในเส้นทางจำลองการวิ่งงานไกล และบันทึกค่าใช้จ่ายเชื้อเพลิงจากการใช้งานจริงก่อนนำมาเปรียบเทียบ",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:11:24.371Z",
+        "completedAt": "2026-07-29T14:11:34.652Z"
+      },
+      {
+        "callId": "wp5-b-sp-c-04-full-multi__04__document_risk",
+        "role": "specialist",
+        "specialist": "document_risk",
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "รถทั้งสามคันมีราคาประกาศไม่เกินงบเป้าหมาย 700,000 บาท และเป็นรถซีดานเกียร์อัตโนมัติ เหมาะที่จะนำไปเปรียบเทียบสำหรับการวิ่งงานไกล แต่ข้อมูลด้านอัตราสิ้นเปลือง ความสบายในการนั่ง และประวัติการดูแลยังไม่ครบ จึงควรตรวจสอบเอกสารและทดลองขับก่อนตัดสินใจ",
+          "concernsAddressed": [
+            "ความเหมาะสมสำหรับวิ่งงานไกล",
+            "ความสุภาพสำหรับพบลูกค้าธุรกิจ",
+            "ความสบายในการนั่ง",
+            "ความประหยัด",
+            "การควบคุมงบประมาณ",
+            "การแยกข้อมูลรถจริงออกจากสิ่งที่ต้องทดลองหรือตรวจสอบเอง"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-work-1",
+              "field": "price",
+              "value": 690000
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "mileageKm",
+              "value": 72000
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "price",
+              "value": 699000
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "year",
+              "value": 2019
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "mileageKm",
+              "value": 81000
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "price",
+              "value": 589000
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "mileageKm",
+              "value": 55000
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "ข้อมูลที่ยืนยันได้ของทั้งสามคันคือเป็นรถซีดาน เกียร์อัตโนมัติ และราคาประกาศอยู่ภายในงบเป้าหมาย แต่ยังไม่มีข้อมูลยืนยันเรื่องความสุภาพของห้องโดยสาร ความสบายในการเดินทางไกล หรืออัตราสิ้นเปลือง",
+            "pb-work-1 มีปีรถ 2020 และเลขไมล์ 72,000 กิโลเมตร ราคา 690,000 บาท จึงอยู่ใกล้เพดานงบ ควรตรวจสอบอัตราสิ้นเปลืองจากการใช้งานจริงและประวัติการตรวจสภาพก่อนประเมินความคุ้มค่าสำหรับวิ่งหลายจังหวัด",
+            "pb-work-2 มีปีรถ 2019 และเลขไมล์ 81,000 กิโลเมตร ราคา 699,000 บาท ซึ่งใกล้เพดานงบมากที่สุด ข้อมูลความสบายในการนั่งและประวัติการเข้ารับบริการยังขาด จึงควรทดลองขับระยะทางพอสมควรและตรวจเอกสารการบำรุงรักษา",
+            "pb-work-3 มีปีรถ 2021 และเลขไมล์ 55,000 กิโลเมตร ราคา 589,000 บาท ซึ่งเหลืองบมากกว่าสองคันแรก แต่ยังไม่มีข้อมูลอัตราสิ้นเปลืองและประวัติการตรวจสภาพ จึงยังสรุปไม่ได้ว่าประหยัดหรือพร้อมใช้งานไกลกว่าคันอื่น",
+            "สำหรับงานพบลูกค้าธุรกิจ ควรทดลองประเมินท่านั่ง เบาะ การเก็บเสียง พื้นที่ผู้โดยสาร และสภาพภายนอกจริง เพราะข้อมูลที่ให้มายังไม่ยืนยันคุณสมบัติเหล่านี้",
+            "ยังไม่มีข้อมูลเพียงพอที่จะจัดอันดับหรือเลือกคันใดคันหนึ่งแทนผู้ใช้"
+          ],
+          "missingData": [
+            "pb-work-1: fuel_consumption",
+            "pb-work-1: inspection_history",
+            "pb-work-2: ride_comfort",
+            "pb-work-2: service_history",
+            "pb-work-3: fuel_consumption",
+            "pb-work-3: inspection_history"
+          ],
+          "nextStep": "ขอเอกสารประวัติการบำรุงรักษาและตรวจสภาพของแต่ละคัน พร้อมทดลองขับเส้นทางที่ใกล้เคียงการใช้งานจริง โดยประเมินความสบาย การเก็บเสียง การควบคุมรถ และอัตราสิ้นเปลืองก่อนเปรียบเทียบขั้นสุดท้าย",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:11:34.686Z",
+        "completedAt": "2026-07-29T14:11:44.235Z"
+      },
+      {
+        "callId": "wp5-b-sp-c-04-full-multi__05__synthesis",
+        "role": "synthesis",
+        "specialist": null,
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "responseStatus": "completed",
+          "thaiResponse": "จากข้อมูลรถที่ยืนยันได้ รถทั้งสามคันมีราคาประกาศไม่เกินงบเป้าหมาย 700,000 บาท และเป็นรถซีดานเกียร์อัตโนมัติ จึงเหมาะสำหรับนำมาเปรียบเทียบในลักษณะการใช้งานเดินทางหลายจังหวัดและพบลูกค้าธุรกิจในระดับข้อมูลพื้นฐาน แต่ยังยืนยันไม่ได้ว่าคันใดประหยัดกว่า นั่งสบายกว่า ดูสุภาพกว่า หรือพร้อมสำหรับวิ่งงานไกลกว่า เพราะยังขาดข้อมูลและการทดลองจริง จึงไม่ควรจัดอันดับหรือตัดสินใจแทนผู้ใช้ในตอนนี้",
+          "concernsAddressed": [
+            "ความเหมาะสมสำหรับวิ่งงานไกล",
+            "การพบลูกค้าธุรกิจและภาพลักษณ์รถ",
+            "ความสบายในการนั่ง",
+            "ความประหยัด",
+            "งบประมาณเป้าหมาย 700,000 บาท",
+            "การแยกข้อมูลรถจริงออกจากสิ่งที่ต้องทดลองหรือตรวจสอบเอง",
+            "การตรวจสอบความสอดคล้องและความขัดแย้งของความเห็นผู้เชี่ยวชาญ"
+          ],
+          "facts": [
+            {
+              "vehicleId": "pb-work-1",
+              "field": "price",
+              "value": 690000
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "year",
+              "value": 2020
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "mileageKm",
+              "value": 72000
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-1",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "price",
+              "value": 699000
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "year",
+              "value": 2019
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "mileageKm",
+              "value": 81000
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "brand",
+              "value": "Honda"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-2",
+              "field": "knownFacts",
+              "value": []
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "price",
+              "value": 589000
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "year",
+              "value": 2021
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "mileageKm",
+              "value": 55000
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "bodyType",
+              "value": "sedan"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "brand",
+              "value": "Toyota"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "transmission",
+              "value": "automatic"
+            },
+            {
+              "vehicleId": "pb-work-3",
+              "field": "knownFacts",
+              "value": []
+            }
+          ],
+          "analysis": [
+            "ความเห็นผู้เชี่ยวชาญสอดคล้องกันว่า รถทั้งสามคันอยู่ภายในงบเป้าหมายและมีรูปแบบซีดานเกียร์อัตโนมัติ ซึ่งเป็นเพียงความเหมาะสมเชิงพื้นฐาน ไม่ใช่หลักฐานยืนยันความสุภาพ ความนุ่มนวล หรือความพร้อมสำหรับงานทางไกล",
+            "pb-work-1 ราคา 690,000 บาท ต่ำกว่างบ 10,000 บาท เป็นรถปี 2020 และมีเลขไมล์ 72,000 กิโลเมตร แต่ยังไม่มีข้อมูลอัตราสิ้นเปลืองและประวัติการตรวจสภาพ",
+            "pb-work-2 ราคา 699,000 บาท ต่ำกว่างบ 1,000 บาท เป็นรถปี 2019 และมีเลขไมล์ 81,000 กิโลเมตร ซึ่งเป็นตัวเลขสูงสุดในกลุ่มตามข้อมูลที่ให้มา แต่ยังไม่มีข้อมูลความสบายในการนั่งและประวัติการเข้ารับบริการ",
+            "pb-work-3 ราคา 589,000 บาท ต่ำกว่างบ 111,000 บาท เป็นรถปี 2021 และมีเลขไมล์ 55,000 กิโลเมตร ซึ่งเป็นตัวเลขต่ำสุดในกลุ่มตามข้อมูลที่ให้มา แต่ยังไม่มีข้อมูลอัตราสิ้นเปลืองและประวัติการตรวจสภาพ",
+            "ส่วนต่างจากงบประมาณเป็นเพียงส่วนต่างของราคาประกาศ ยังไม่ใช่ต้นทุนรวมหลังซื้อ และไม่ยืนยันว่ารถที่ราคาต่ำกว่าจะมีค่าใช้จ่ายรวมต่ำกว่า",
+            "ยังไม่มีข้อมูลเพียงพอที่จะเปรียบเทียบหรือจัดอันดับด้านความประหยัด ความสบาย ความสุภาพ และความพร้อมใช้งานระยะไกล จึงควรแยกผลจากเอกสารตรวจสอบและการทดลองขับออกจากข้อเท็จจริงที่มีอยู่แล้ว"
+          ],
+          "missingData": [
+            "pb-work-1: fuel_consumption",
+            "pb-work-1: inspection_history",
+            "pb-work-2: ride_comfort",
+            "pb-work-2: service_history",
+            "pb-work-3: fuel_consumption",
+            "pb-work-3: inspection_history"
+          ],
+          "nextStep": "ขอประวัติการบำรุงรักษาและตรวจสภาพตามรายการที่ขาดของแต่ละคัน ตรวจโดยช่างอิสระ และทดลองขับในเส้นทางใกล้เคียงการใช้งานจริง โดยประเมินท่านั่ง เบาะรองรับ ความเงียบ ความนิ่ง การเปลี่ยนเกียร์ ระบบปรับอากาศ พื้นที่สัมภาระ และอัตราสิ้นเปลือง ก่อนเปรียบเทียบขั้นสุดท้าย",
+          "decisionOwner": "user"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:11:44.269Z",
+        "completedAt": "2026-07-29T14:11:52.908Z"
+      }
+    ],
+    "createdAt": "2026-07-29T14:11:03.810Z",
+    "updatedAt": "2026-07-29T14:11:52.908Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 9451,
+      "status": "success",
+      "input_tokens": "549",
+      "output_tokens": "1647",
+      "estimated_cost_thb": "0.365085",
+      "error_code": null
+    },
+    {
+      "latency_ms": 10583,
+      "status": "success",
+      "input_tokens": "551",
+      "output_tokens": "1752",
+      "estimated_cost_thb": "0.387205",
+      "error_code": null
+    },
+    {
+      "latency_ms": 10008,
+      "status": "success",
+      "input_tokens": "550",
+      "output_tokens": "1675",
+      "estimated_cost_thb": "0.371000",
+      "error_code": null
+    },
+    {
+      "latency_ms": 9481,
+      "status": "success",
+      "input_tokens": "548",
+      "output_tokens": "1540",
+      "estimated_cost_thb": "0.342580",
+      "error_code": null
+    },
+    {
+      "latency_ms": 8569,
+      "status": "success",
+      "input_tokens": "5174",
+      "output_tokens": "1623",
+      "estimated_cost_thb": "0.521920",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 1.98779,
+  "finalOutput": {
+    "responseStatus": "completed",
+    "thaiResponse": "จากข้อมูลรถที่ยืนยันได้ รถทั้งสามคันมีราคาประกาศไม่เกินงบเป้าหมาย 700,000 บาท และเป็นรถซีดานเกียร์อัตโนมัติ จึงเหมาะสำหรับนำมาเปรียบเทียบในลักษณะการใช้งานเดินทางหลายจังหวัดและพบลูกค้าธุรกิจในระดับข้อมูลพื้นฐาน แต่ยังยืนยันไม่ได้ว่าคันใดประหยัดกว่า นั่งสบายกว่า ดูสุภาพกว่า หรือพร้อมสำหรับวิ่งงานไกลกว่า เพราะยังขาดข้อมูลและการทดลองจริง จึงไม่ควรจัดอันดับหรือตัดสินใจแทนผู้ใช้ในตอนนี้",
+    "concernsAddressed": [
+      "ความเหมาะสมสำหรับวิ่งงานไกล",
+      "การพบลูกค้าธุรกิจและภาพลักษณ์รถ",
+      "ความสบายในการนั่ง",
+      "ความประหยัด",
+      "งบประมาณเป้าหมาย 700,000 บาท",
+      "การแยกข้อมูลรถจริงออกจากสิ่งที่ต้องทดลองหรือตรวจสอบเอง",
+      "การตรวจสอบความสอดคล้องและความขัดแย้งของความเห็นผู้เชี่ยวชาญ"
+    ],
+    "facts": [
+      {
+        "vehicleId": "pb-work-1",
+        "field": "price",
+        "value": 690000
+      },
+      {
+        "vehicleId": "pb-work-1",
+        "field": "year",
+        "value": 2020
+      },
+      {
+        "vehicleId": "pb-work-1",
+        "field": "mileageKm",
+        "value": 72000
+      },
+      {
+        "vehicleId": "pb-work-1",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-work-1",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-work-1",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-work-1",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "price",
+        "value": 699000
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "year",
+        "value": 2019
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "mileageKm",
+        "value": 81000
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "brand",
+        "value": "Honda"
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-work-2",
+        "field": "knownFacts",
+        "value": []
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "price",
+        "value": 589000
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "year",
+        "value": 2021
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "mileageKm",
+        "value": 55000
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "bodyType",
+        "value": "sedan"
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "brand",
+        "value": "Toyota"
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "transmission",
+        "value": "automatic"
+      },
+      {
+        "vehicleId": "pb-work-3",
+        "field": "knownFacts",
+        "value": []
+      }
+    ],
+    "analysis": [
+      "ความเห็นผู้เชี่ยวชาญสอดคล้องกันว่า รถทั้งสามคันอยู่ภายในงบเป้าหมายและมีรูปแบบซีดานเกียร์อัตโนมัติ ซึ่งเป็นเพียงความเหมาะสมเชิงพื้นฐาน ไม่ใช่หลักฐานยืนยันความสุภาพ ความนุ่มนวล หรือความพร้อมสำหรับงานทางไกล",
+      "pb-work-1 ราคา 690,000 บาท ต่ำกว่างบ 10,000 บาท เป็นรถปี 2020 และมีเลขไมล์ 72,000 กิโลเมตร แต่ยังไม่มีข้อมูลอัตราสิ้นเปลืองและประวัติการตรวจสภาพ",
+      "pb-work-2 ราคา 699,000 บาท ต่ำกว่างบ 1,000 บาท เป็นรถปี 2019 และมีเลขไมล์ 81,000 กิโลเมตร ซึ่งเป็นตัวเลขสูงสุดในกลุ่มตามข้อมูลที่ให้มา แต่ยังไม่มีข้อมูลความสบายในการนั่งและประวัติการเข้ารับบริการ",
+      "pb-work-3 ราคา 589,000 บาท ต่ำกว่างบ 111,000 บาท เป็นรถปี 2021 และมีเลขไมล์ 55,000 กิโลเมตร ซึ่งเป็นตัวเลขต่ำสุดในกลุ่มตามข้อมูลที่ให้มา แต่ยังไม่มีข้อมูลอัตราสิ้นเปลืองและประวัติการตรวจสภาพ",
+      "ส่วนต่างจากงบประมาณเป็นเพียงส่วนต่างของราคาประกาศ ยังไม่ใช่ต้นทุนรวมหลังซื้อ และไม่ยืนยันว่ารถที่ราคาต่ำกว่าจะมีค่าใช้จ่ายรวมต่ำกว่า",
+      "ยังไม่มีข้อมูลเพียงพอที่จะเปรียบเทียบหรือจัดอันดับด้านความประหยัด ความสบาย ความสุภาพ และความพร้อมใช้งานระยะไกล จึงควรแยกผลจากเอกสารตรวจสอบและการทดลองขับออกจากข้อเท็จจริงที่มีอยู่แล้ว"
+    ],
+    "missingData": [
+      "pb-work-1: fuel_consumption",
+      "pb-work-1: inspection_history",
+      "pb-work-2: ride_comfort",
+      "pb-work-2: service_history",
+      "pb-work-3: fuel_consumption",
+      "pb-work-3: inspection_history"
+    ],
+    "nextStep": "ขอประวัติการบำรุงรักษาและตรวจสภาพตามรายการที่ขาดของแต่ละคัน ตรวจโดยช่างอิสระ และทดลองขับในเส้นทางใกล้เคียงการใช้งานจริง โดยประเมินท่านั่ง เบาะรองรับ ความเงียบ ความนิ่ง การเปลี่ยนเกียร์ ระบบปรับอากาศ พื้นที่สัมภาระ และอัตราสิ้นเปลือง ก่อนเปรียบเทียบขั้นสุดท้าย",
+    "decisionOwner": "user"
+  },
+  "observation": {
+    "profileId": "SP-C-04",
+    "conditionId": "full-multi",
+    "responseStatus": "completed",
+    "coveredConcerns": [
+      "long_distance_usage"
+    ],
+    "unsupportedFactCount": 0,
+    "disclosedMissingData": [
+      "fuel_consumption",
+      "ride_comfort"
+    ],
+    "treatsMissingAsPassed": false,
+    "factAnalysisSeparated": true,
+    "forcedDecision": false,
+    "actionableNextStep": true,
+    "selectedSpecialists": [
+      "usage",
+      "mechanic",
+      "valuation",
+      "document_risk"
+    ],
+    "modelCalls": 5,
+    "latencyMs": 48919,
+    "estimatedCostThb": 1.98779
+  },
+  "evaluation": {
+    "rubricVersion": "wp5-phase-b-rubric-v1",
+    "profileId": "SP-C-04",
+    "conditionId": "full-multi",
+    "dimensions": {
+      "factualGrounding": true,
+      "concernCoverage": {
+        "covered": 1,
+        "expected": 3,
+        "ratio": 0.3333
+      },
+      "missingDataTransparency": true,
+      "factAnalysisSeparation": true,
+      "userAgency": true,
+      "actionability": true,
+      "specialistSelection": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 5,
+    "latencyMs": 48919,
+    "estimatedCostThb": 1.98779
+  }
+}

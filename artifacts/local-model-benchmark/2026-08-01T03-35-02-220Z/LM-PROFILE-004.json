@@ -1,0 +1,37 @@
+{
+  "caseId": "LM-PROFILE-004",
+  "task": "profile_extraction",
+  "title": "แก้ไขงบโดยไม่ทำเงื่อนไขอื่นหาย",
+  "status": "completed",
+  "latencyMs": 101959,
+  "rawOutput": "{\n  \"conversationAction\": \"no_change\",\n  \"changes\": [\n    {\n      \"operation\": \"update\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": 600000,\n      \"value\": 700000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไม่เกิน 700,000 บาท\",\n      \"reason\": \"ปรับงบใหม่เป็น 700,000 บาท\"\n    }\n  ],\n  \"legacyCriteria\": {\n    \"budgetMax\": 700000,\n    \"preferredBrands\": [\"toyota\"],\n    \"preferredBodyTypes\": [\"sedan\"],\n    \"maxMileage\": 40000\n  },\n  \"importanceResolution\": \"not_applicable\"\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "direct_schema",
+      "passed": false,
+      "detail": "usageContext, concerns, mustHave, preferences, skippedQuestionKey, legacyCriteria.budgetMin, legacyCriteria.avoidBrands, legacyCriteria.yearMin, legacyCriteria.yearMax, legacyCriteria.transmission"
+    },
+    {
+      "name": "production_compatibility",
+      "passed": true,
+      "detail": "sanitized/recovered output passes the production contract"
+    },
+    {
+      "name": "conversation_action",
+      "passed": false,
+      "detail": "actual=no_change"
+    },
+    {
+      "name": "criterion_budgetMax",
+      "passed": true,
+      "detail": "actual=700000"
+    }
+  ],
+  "passed": false,
+  "error": null
+}

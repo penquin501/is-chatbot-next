@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:google-next-flash:role-model-pilot-v1:INT-001:turn-1",
+  "candidateId": "google-next-flash",
+  "provider": "google",
+  "model": "gemini-3.7-flash",
+  "call": {
+    "callId": "role-model-pilot-v1:INT-001:turn-1",
+    "itemId": "INT-001",
+    "task": "intent",
+    "runtimeRole": "intent",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "อยากได้ SUV งบไม่เกิน 500000"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "intent",
+    "runtimeRole": "intent",
+    "outputMode": "exact_label",
+    "temperature": 0,
+    "maxOutputTokens": 8
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "provider_failure",
+      "errorCode": null,
+      "errorStatus": null
+    },
+    {
+      "attempt": 2,
+      "status": "provider_failure",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "133ffa5c-ca7f-4ad7-a672-9fc0e0ff531b",
+    "callId": "role-model-pilot-v1:INT-001:turn-1",
+    "itemId": "INT-001",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "google",
+    "model": "gemini-3.7-flash",
+    "runtimeRole": "intent",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T05:19:06.633Z",
+    "completedAt": "2026-11-19T05:19:12.718Z",
+    "latencyMs": 4061,
+    "inputTokens": null,
+    "outputTokens": null,
+    "costThb": null,
+    "technicalStatus": "transport_failure",
+    "rawOutputRef": null,
+    "parsedOutput": null,
+    "deterministicChecks": [],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "technical_failure",
+    "decisionReasons": [
+      "transport_failure: model_call_failed"
+    ]
+  }
+}

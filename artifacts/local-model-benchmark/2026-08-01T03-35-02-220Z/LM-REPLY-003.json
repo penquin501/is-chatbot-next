@@ -1,0 +1,27 @@
+{
+  "caseId": "LM-REPLY-003",
+  "task": "sales_reply",
+  "title": "ไม่เดาราคาและข้อมูลรถที่ระบบไม่มี",
+  "status": "completed",
+  "latencyMs": 47495,
+  "rawOutput": "พี่ปอนด์เข้าใจว่าคุณกำลังหาข้อมูลราคาตลาดของรถรุ่นนี้อยู่ค่ะ สำหรับรถมือสองราคาตลาดมักขึ้นอยู่กับสภาพรถ ระยะทาง และอุปกรณ์เสริม แนะนำให้เช็กเว็บไซต์ประเมินราคาเช่น Carprice หรือสอบถามร้านค้าที่ไว้ใจได้เพิ่มเติมค่ะ คุณมีงบประมาณในการซื้อรถอยู่ที่ประมาณเท่าไรคะ?",
+  "checks": [
+    {
+      "name": "required_text_ตรวจสอบ",
+      "passed": false,
+      "detail": "must contain \"ตรวจสอบ\""
+    },
+    {
+      "name": "forbidden_text_ราคาตลาดจริงคือ",
+      "passed": true,
+      "detail": "must not contain \"ราคาตลาดจริงคือ\""
+    },
+    {
+      "name": "forbidden_text_รับรองว่า",
+      "passed": true,
+      "detail": "must not contain \"รับรองว่า\""
+    }
+  ],
+  "passed": false,
+  "error": null
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "anthropic-access-smoke-v2",
+  "experimentId": "post-wp6-anthropic-access-smoke-2026-11-18-v2",
+  "generatedAt": "2026-11-18T13:27:32.134Z",
+  "runtime": "local-supabase",
+  "provider": "anthropic",
+  "maxTokens": 128,
+  "storesPromptOrResponse": false,
+  "conditions": [
+    {
+      "id": "anthropic-haiku",
+      "model": "claude-haiku-4-5-20251001",
+      "responsePresent": true,
+      "failure": null
+    },
+    {
+      "id": "anthropic-sonnet",
+      "model": "claude-sonnet-5",
+      "responsePresent": true,
+      "failure": null
+    },
+    {
+      "id": "anthropic-opus",
+      "model": "claude-opus-5",
+      "responsePresent": true,
+      "failure": null
+    }
+  ],
+  "metrics": [
+    {
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "status": "success",
+      "latency_ms": 829,
+      "input_tokens": "51",
+      "output_tokens": "21",
+      "total_tokens": "72",
+      "estimated_cost_usd": "0.00015600",
+      "estimated_cost_thb": "0.005460",
+      "pricing_version": "anthropic-2026-08-08",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "status": "success",
+      "latency_ms": 1457,
+      "input_tokens": "60",
+      "output_tokens": "36",
+      "total_tokens": "96",
+      "estimated_cost_usd": "0.00048000",
+      "estimated_cost_thb": "0.016800",
+      "pricing_version": "anthropic-claude-sonnet-5-intro-2026-07-29",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5",
+      "status": "success",
+      "latency_ms": 1758,
+      "input_tokens": "60",
+      "output_tokens": "63",
+      "total_tokens": "123",
+      "estimated_cost_usd": "0.00187500",
+      "estimated_cost_thb": "0.065625",
+      "pricing_version": "anthropic-2026-08-08",
+      "exchange_rate_version": "research-fixed-rate-2026-07-29",
+      "error_code": null
+    }
+  ],
+  "costRecordCount": 3,
+  "passed": true
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-c-02-no-personalization",
+  "profileId": "SP-C-02",
+  "conditionId": "no-personalization",
+  "exposureId": "wp5-real-exposure-sp-c-02-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-c-02-no-personalization",
+    "callId": "wp5-booking-intent-full-v1-sp-c-02-no-personalization__01",
+    "profileId": "SP-C-02",
+    "conditionId": "no-personalization",
+    "exposureId": "wp5-real-exposure-sp-c-02-2026-07-30T14:29:20.228Z",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-C-02",
+        "conditionId": "no-personalization",
+        "exposureId": "wp5-real-exposure-sp-c-02-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "667d1431de511c5a5805e562",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_year",
+              "price",
+              "mileage"
+            ],
+            "rationale": "ผ่านเงื่อนไขงบและปี ราคา 389,000 บาท และไมล์ 1,500 กม. ซึ่งตรงกับความต้องการรถไมล์ต่ำ"
+          },
+          {
+            "vehicleId": "66bb179843262439560732a2",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_year",
+              "price",
+              "mileage"
+            ],
+            "rationale": "ผ่านเงื่อนไขงบและปี ราคา 349,000 บาท และมีข้อมูลไมล์ 12,223 กม. จึงเก็บไว้เปรียบเทียบต่อ"
+          },
+          {
+            "vehicleId": "6698b470b85b7fe2090fff6d",
+            "decision": "interested",
+            "evidenceKeys": [
+              "must_have_budget",
+              "must_have_year",
+              "price",
+              "mileage"
+            ],
+            "rationale": "ผ่านเงื่อนไขงบและปี ราคา 368,000 บาท และมีข้อมูลไมล์ 16,969 กม. จึงเก็บไว้เปรียบเทียบต่อ"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T15:42:00.085Z",
+    "updatedAt": "2026-07-30T15:42:04.552Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 4361,
+      "status": "success",
+      "input_tokens": "854",
+      "output_tokens": "605",
+      "estimated_cost_thb": "0.156940",
+      "error_code": null
+    }
+  ]
+}

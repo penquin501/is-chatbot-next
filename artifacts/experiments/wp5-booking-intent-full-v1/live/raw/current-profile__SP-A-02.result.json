@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-live-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-a-02-current-profile",
+  "profileId": "SP-A-02",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-real-exposure-sp-a-02-2026-07-30T14:29:20.228Z",
+  "checkpoint": {
+    "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+    "runnerVersion": "wp5-booking-intent-full-runner-v1",
+    "experimentId": "wp5-booking-intent-full-v1-live",
+    "runId": "wp5-booking-intent-full-v1-sp-a-02-current-profile",
+    "callId": "wp5-booking-intent-full-v1-sp-a-02-current-profile__01",
+    "profileId": "SP-A-02",
+    "conditionId": "current-profile",
+    "exposureId": "wp5-real-exposure-sp-a-02-2026-07-30T14:29:20.228Z",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "proposal": {
+        "contractVersion": "wp5-booking-intent-contract-v1",
+        "profileId": "SP-A-02",
+        "conditionId": "current-profile",
+        "exposureId": "wp5-real-exposure-sp-a-02-2026-07-30T14:29:20.228Z",
+        "decisions": [
+          {
+            "vehicleId": "667013ce0e03770b75039836",
+            "decision": "interested",
+            "evidenceKeys": [
+              "inventory_eligibility",
+              "price",
+              "mileage"
+            ],
+            "rationale": "รถผ่านเกณฑ์แสดงผล ราคา 579000 บาท และมีเลขไมล์ 12772 กม.; ยังไม่มีข้อมูลอายุรถและงบประมาณที่ชัดเจน จึงเก็บไว้เปรียบเทียบต่อ"
+          },
+          {
+            "vehicleId": "6670ffae5aff0a819002b263",
+            "decision": "interested",
+            "evidenceKeys": [
+              "inventory_eligibility",
+              "price",
+              "mileage"
+            ],
+            "rationale": "รถผ่านเกณฑ์แสดงผล ราคา 439000 บาท และมีเลขไมล์ 21580 กม.; ยังไม่มีข้อมูลอายุรถและงบประมาณที่ชัดเจน จึงเก็บไว้เปรียบเทียบต่อ"
+          },
+          {
+            "vehicleId": "6662ce092939d2268008e383",
+            "decision": "interested",
+            "evidenceKeys": [
+              "inventory_eligibility",
+              "price",
+              "mileage"
+            ],
+            "rationale": "รถผ่านเกณฑ์แสดงผล ราคา 419000 บาท และมีเลขไมล์ 11319 กม.; ยังไม่มีข้อมูลอายุรถและงบประมาณที่ชัดเจน จึงเก็บไว้เปรียบเทียบต่อ"
+          }
+        ]
+      },
+      "policy": {
+        "policyVersion": "wp5-booking-intent-policy-v1",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-30T15:42:53.950Z",
+    "updatedAt": "2026-07-30T15:42:58.516Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 4459,
+      "status": "success",
+      "input_tokens": "782",
+      "output_tokens": "623",
+      "estimated_cost_thb": "0.158200",
+      "error_code": null
+    }
+  ]
+}

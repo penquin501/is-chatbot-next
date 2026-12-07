@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "18c90899-a04a-480a-af62-aa9d9605d350",
+  "profileId": "SP-A-02",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-19T12:54:00.276Z",
+  "completedAt": "2026-11-19T12:54:11.201Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย"
+    },
+    {
+      "role": "assistant",
+      "content": "ได้ครับ ขอทราบงบประมาณคร่าว ๆ ที่ตั้งไว้หน่อยครับ จะได้คัดรถที่ปีใหม่และราคาไม่เกินงบให้ตรงใจครับ"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":{\"topic\":\"other\",\"evidenceText\":\"อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย\",\"reason\":\"ระบุเพียงความต้องการด้านราคาที่ไม่แพงและรถที่ใหม่กว่าเดิม แต่ยังไม่มีตัวเลขหรือขอบเขตที่ชัดเจนสำหรับงบประมาณและปีรถ\"},\"changes\":[{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"unclear\"},\"source\":\"explicit\",\"evidenceText\":\"รถถูก ๆ\",\"reason\":\"ผู้ใช้ต้องการรถที่มีราคาไม่แพง\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ความใหม่ของรถ\",\"rawWeight\":null,\"importance\":\"unclear\"},\"source\":\"explicit\",\"evidenceText\":\"ใหม่หน่อย\",\"reason\":\"ผู้ใช้ต้องการรถที่ใหม่กว่าเดิม แต่ไม่ได้ระบุปีรถ\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"รถถูก ๆ\",\"reason\":\"ผู้ใช้ต้องการรถที่มีราคาไม่แพง\"},{\"factor\":\"ความใหม่ของรถ\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ใหม่หน่อย\",\"reason\":\"ผู้ใช้ต้องการรถที่ใหม่กว่าเดิม แต่ไม่ได้ระบุปีรถ\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-A-02",
+    "understoodAssertions": [
+      "budget unresolved",
+      "vehicle age preference unresolved"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-A-02",
+    "fieldUnderstanding": {
+      "expected": 2,
+      "understood": 2,
+      "matched": 2,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 2,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "stateEvidence": {
+      "status": "not_applicable",
+      "expectedAction": "no_stateful_context",
+      "observed": [],
+      "missing": [],
+      "source": "not_applicable"
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

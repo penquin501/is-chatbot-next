@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "000cc9cc-24d1-4122-bfb4-bf85949ec12f",
+  "profileId": "SP-H-03",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-07-29T12:53:38.615Z",
+  "completedAt": "2026-07-29T12:53:49.384Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากได้ Honda sedan งบไม่เกิน 600,000"
+    },
+    {
+      "role": "user",
+      "content": "เปลี่ยนเป็น Toyota ดีกว่า ไม่เอา Honda แล้ว"
+    },
+    {
+      "role": "assistant",
+      "content": "ได้ครับ งั้นโฟกัส Toyota ซีดานมือสอง งบไม่เกิน 6 แสนครับ อยากได้ซีดานไว้ใช้งานแบบไหนเป็นหลัก เช่น ขับในเมืองหรือเดินทางไกล?"
+    }
+  ],
+  "rawExtractionResponse": [
+    "{\"conversationAction\":\"provide_info\",\"changes\":[{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"Honda\"],\"source\":\"explicit\",\"evidenceText\":\"อยากได้ Honda sedan\",\"reason\":\"ผู้ใช้ระบุแบรนด์ Honda ที่ต้องการ\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"sedan\"],\"source\":\"explicit\",\"evidenceText\":\"อยากได้ Honda sedan\",\"reason\":\"ผู้ใช้ระบุประเภทรถซีดานที่ต้องการ\"},{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":600000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 600,000\",\"reason\":\"ผู้ใช้กำหนดงบประมาณสูงสุดไม่เกิน 600,000 บาท\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":600000,\"preferredBrands\":[\"Honda\"],\"avoidBrands\":[],\"preferredBodyTypes\":[\"sedan\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+    "{\"conversationAction\":\"provide_info\",\"changes\":[{\"operation\":\"update\",\"field\":\"preferredBrands\",\"previousValue\":[\"Honda\"],\"value\":[\"Toyota\"],\"source\":\"explicit\",\"evidenceText\":\"เปลี่ยนเป็น Toyota ดีกว่า\",\"reason\":\"ผู้ใช้เปลี่ยนแบรนด์ที่ต้องการจาก Honda เป็น Toyota\"},{\"operation\":\"add\",\"field\":\"avoidBrands\",\"previousValue\":null,\"value\":[\"Honda\"],\"source\":\"explicit\",\"evidenceText\":\"ไม่เอา Honda แล้ว\",\"reason\":\"ผู้ใช้ระบุว่าไม่ต้องการ Honda แล้ว\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[\"Toyota\"],\"avoidBrands\":[\"Honda\"],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}"
+  ],
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-H-03",
+    "understoodAssertions": [
+      "brand changes from honda to toyota"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": false,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-H-03",
+    "fieldUnderstanding": {
+      "expected": 2,
+      "understood": 1,
+      "matched": 1,
+      "precision": 1,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "missing": [
+        "new search confirmation"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 1,
+      "expected": 2,
+      "ratio": 0.5
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": false,
+      "reasons": [
+        "unsupported_clarification_target"
+      ]
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": false,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

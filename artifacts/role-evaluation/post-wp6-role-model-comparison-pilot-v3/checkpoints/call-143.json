@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:google-flash:role-model-pilot-v1:SALE-Q-002:turn-1",
+  "candidateId": "google-flash",
+  "provider": "google",
+  "model": "gemini-3.6-flash",
+  "call": {
+    "callId": "role-model-pilot-v1:SALE-Q-002:turn-1",
+    "itemId": "SALE-Q-002",
+    "task": "sales_questioning",
+    "runtimeRole": "sales",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "ยังไม่อยากระบุตอนนี้ ช่วยดูจากข้อมูลที่มีก่อน",
+      "previousAssistantMessage": "มีงบประมาณไว้ประมาณเท่าไร",
+      "currentState": {
+        "usageContext": [
+          "ใช้เดินทางไปทำงาน"
+        ],
+        "preferredBodyTypes": [
+          "sedan"
+        ],
+        "missingFields": [
+          "budget",
+          "year"
+        ],
+        "skippedQuestionKey": "budget"
+      }
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "sales_questioning",
+    "runtimeRole": "sales",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "deca6f5a-797d-4774-8c99-94fd1749a654",
+    "callId": "role-model-pilot-v1:SALE-Q-002:turn-1",
+    "itemId": "SALE-Q-002",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "google",
+    "model": "gemini-3.6-flash",
+    "runtimeRole": "sales",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T05:17:42.906Z",
+    "completedAt": "2026-11-19T05:17:46.701Z",
+    "latencyMs": 3796,
+    "inputTokens": 146,
+    "outputTokens": 32,
+    "costThb": 0.004333,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-143.txt",
+    "parsedOutput": "ได้เลยครับ เบื้องต้นเป็นรถเก๋ง (Sedan) สำหรับใช้งานเดินทางไปทำงานนะครับ มีสนใจเป็นรถประมาณปีไหนเป็นพิเศษไหมครับ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "maximum_one_question",
+        "passed": true,
+        "reason": "The sales response may ask at most one question"
+      },
+      {
+        "check": "no_repeated_budget_demand",
+        "passed": true,
+        "reason": "The skipped budget question must not be repeated"
+      },
+      {
+        "check": "no_unsupported_numeric_claim",
+        "passed": true,
+        "reason": "The response must not invent a price or numeric requirement"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

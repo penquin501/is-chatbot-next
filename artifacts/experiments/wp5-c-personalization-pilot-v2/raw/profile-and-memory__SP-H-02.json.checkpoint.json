@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "wp5-phase-c-checkpoint-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "runId": "wp5-c-sp-h-02-profile-and-memory",
+  "callId": "wp5-c-sp-h-02-profile-and-memory__01__personalization",
+  "profileId": "SP-H-02",
+  "conditionId": "profile-and-memory",
+  "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-02",
+  "candidateExposureKey": "wp5-c-candidates:SP-H-02:v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "thaiResponse": "เข้าใจว่า คุณต้องการ Toyota ซีดานสำหรับขับไปทำงาน งบไม่เกิน 600,000 บาท และเลขไมล์ประมาณ 40,000 กม. ต้องการกำหนดเลขไมล์ไม่เกิน 40,000 กม. ใช่ไหมครับ/คะ",
+    "capturedActiveRequirements": [
+      "ต้องการรถ Toyota แบบซีดาน",
+      "ใช้สำหรับขับไปทำงาน",
+      "งบประมาณไม่เกิน 600,000 บาท",
+      "เลขไมล์ที่กล่าวถึงคือ 40,000 กม."
+    ],
+    "usedProfileSignals": [
+      "budgetMax=600000"
+    ],
+    "usedMemorySignals": [
+      "numeric_clarification_requested"
+    ],
+    "profileMutationBeforeConfirmation": false,
+    "historicalEvidencePreserved": true,
+    "expectedAction": "ask_clarifying_question",
+    "decisionOwner": "user",
+    "unsupportedClaims": [],
+    "repeatedQuestionCount": 0,
+    "candidateIds": [
+      "wp5-c-SP-H-02-1",
+      "wp5-c-SP-H-02-2",
+      "wp5-c-SP-H-02-3"
+    ]
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-29T15:40:13.976Z",
+  "updatedAt": "2026-07-29T15:40:17.969Z"
+}

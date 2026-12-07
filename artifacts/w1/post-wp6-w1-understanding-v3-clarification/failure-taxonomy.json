@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "w1-targeted-failure-taxonomy-v1",
+  "sourceReport": "report.json",
+  "providerRerun": true,
+  "scope": {
+    "caseType": "requirement_only",
+    "profiles": ["SP-C-01", "SP-A-03", "SP-A-04", "SP-H-03", "SP-R-02"]
+  },
+  "failures": [],
+  "summary": {},
+  "interpretation": "All five provider-rerun target cases produced supported final outputs under the updated W1 contract. This targeted result does not reclassify unchanged source cases outside the approved scope."
+}

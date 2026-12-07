@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "e03b8c1e-b493-4323-8808-154237f6d0ea",
+  "profileId": "SP-C-05",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:43:57.768Z",
+  "completedAt": "2026-07-29T12:44:14.071Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "Toyota หรือ Honda ก็ได้ งบไม่เกิน 600,000 เกียร์ออโต้ แต่ไม่เอา hatchback ใช้กับครอบครัว 3 คน"
+    }
+  ],
+  "rawExtractionResponse": "```json\n{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferredBrands\",\n      \"previousValue\": null,\n      \"value\": [\"Toyota\", \"Honda\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"Toyota หรือ Honda ก็ได้\",\n      \"reason\": \"User explicitly names acceptable brands\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 600000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 600,000\",\n      \"reason\": \"User states maximum budget\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"transmission\",\n      \"previousValue\": null,\n      \"value\": \"auto\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"เกียร์ออโต้\",\n      \"reason\": \"User specifies automatic transmission\"\n    },\n    {\n      \"operation\": \"reject\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": null,\n      \"value\": \"hatchback\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไม่เอา hatchback\",\n      \"reason\": \"User explicitly excludes hatchback body type\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ครอบครัว 3 คน\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใช้กับครอบครัว 3 คน\",\n      \"reason\": \"User states the car is for family use with 3 people\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 600000,\n    \"preferredBrands\": [\"Toyota\", \"Honda\"],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": \"auto\",\n    \"maxMileage\": null\n  }\n}\n```",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-05",
+    "understoodAssertions": [
+      "brands=toyota|honda",
+      "budgetMax=600000",
+      "transmission=automatic",
+      "exclude hatchback"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-05",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 4,
+      "matched": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

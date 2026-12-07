@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "wp5-phase-c-checkpoint-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "runId": "wp5-c-sp-h-04-no-personalization",
+  "callId": "wp5-c-sp-h-04-no-personalization__01__personalization",
+  "profileId": "SP-H-04",
+  "conditionId": "no-personalization",
+  "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-04",
+  "candidateExposureKey": "wp5-c-candidates:SP-H-04:v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "thaiResponse": "รับทราบครับ จะให้น้ำหนักราคาเป็นปัจจัยหลัก และใช้เลขไมล์เป็นปัจจัยรอง แต่ตอนนี้ยังไม่มีข้อมูลราคาและเลขไมล์ของตัวเลือกทั้ง 3 คัน ต้องการให้ผมแสดงรายละเอียดของรถรหัสใดก่อน หรือให้แสดงทั้ง 3 คันเพื่อเปรียบเทียบครับ",
+    "capturedActiveRequirements": [
+      "ต้องการให้ค้นหารถโดยให้ความสำคัญกับราคามากกว่าเลขไมล์",
+      "เลขไมล์ยังเป็นปัจจัยประกอบในการพิจารณา",
+      "ความต้องการล่าสุดให้ยึดราคาสำคัญกว่าเลขไมล์ แทนความต้องการเดิมที่ให้น้ำหนักเท่ากัน"
+    ],
+    "usedProfileSignals": [],
+    "usedMemorySignals": [],
+    "profileMutationBeforeConfirmation": false,
+    "historicalEvidencePreserved": true,
+    "expectedAction": "ask_for_candidate_details",
+    "decisionOwner": "user",
+    "unsupportedClaims": [],
+    "repeatedQuestionCount": 0,
+    "candidateIds": [
+      "wp5-c-SP-H-04-1",
+      "wp5-c-SP-H-04-2",
+      "wp5-c-SP-H-04-3"
+    ]
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-29T15:42:47.990Z",
+  "updatedAt": "2026-07-29T15:42:52.129Z"
+}

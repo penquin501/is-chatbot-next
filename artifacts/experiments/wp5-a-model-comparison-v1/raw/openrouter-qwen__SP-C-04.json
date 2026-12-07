@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "2055c156-6795-4abd-abda-7ad4bec9a667",
+  "profileId": "SP-C-04",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T12:42:33.714Z",
+  "completedAt": "2026-07-29T12:43:57.766Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า อยากได้รถดูสุภาพ นั่งสบาย ประหยัด งบประมาณ 700,000"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"usageContext\",\n      \"value\": \"ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า\",\n      \"reason\": \"ผู้ใช้ระบุวัตถุประสงค์การใช้งานรถโดยตรง\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"concerns\",\n      \"value\": \"นั่งสบาย\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"นั่งสบาย\",\n      \"reason\": \"ผู้ใช้แสดงความกังวลเกี่ยวกับความสบายในการนั่ง\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"concerns\",\n      \"value\": \"รถดูสุภาพ\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"รถดูสุภาพ\",\n      \"reason\": \"ผู้ใช้ต้องการภาพลักษณ์ที่เหมาะสมสำหรับการพบลูกค้า\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"concerns\",\n      \"value\": \"ประหยัด\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ประหยัด\",\n      \"reason\": \"ผู้ใช้ต้องการให้รถประหยัด เช่น น้ำมันหรือค่าใช้จ่าย\"\n    },\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"value\": 700000,\n      \"previousValue\": null,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบประมาณ 700,000\",\n      \"reason\": \"ผู้ใช้ให้ข้อมูลงบประมาณสูงสุดโดยตรง\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า\",\n      \"reason\": \"ผู้ใช้ระบุวัตถุประสงค์การใช้งานรถโดยตรง\"\n    }\n  ],\n  \"concerns\": [\n    {\n      \"value\": \"นั่งสบาย\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"นั่งสบาย\",\n      \"reason\": \"ผู้ใช้แสดงความกังวลเกี่ยวกับความสบายในการนั่ง\"\n    },\n    {\n      \"value\": \"รถดูสุภาพ\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"รถดูสุภาพ\",\n      \"reason\": \"ผู้ใช้ต้องการภาพลักษณ์ที่เหมาะสมสำหรับการพบลูกค้า\"\n    },\n    {\n      \"value\": \"ประหยัด\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ประหยัด\",\n      \"reason\": \"ผู้ใช้ต้องการให้รถประหยัด เช่น น้ำมันหรือค่าใช้จ่าย\"\n    }\n  ],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"unresolved\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 700000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-04",
+    "understoodAssertions": [
+      "budgetTarget=700000",
+      "usageContext=frequent long-distance",
+      "comfort/economy/image preferences"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-04",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

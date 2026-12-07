@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "21de8a75-d1e6-486c-9519-0fbaccb1e82c",
+  "profileId": "SP-C-06",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:45:52.155Z",
+  "completedAt": "2026-07-29T12:46:11.112Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากใช้รถยาว ๆ งบไม่เกิน 550,000 ประวัติรถกับเลขไมล์สำคัญ ช่วยแนะนำแบบบอกด้วยว่าข้อมูลไหนต้องตรวจเพิ่ม"
+    }
+  ],
+  "rawExtractionResponse": "```json\n{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": null,\n      \"value\": 550000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 550,000\",\n      \"reason\": \"User stated an explicit maximum budget\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ต้องการใช้รถในระยะยาว\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากใช้รถยาว ๆ\",\n      \"reason\": \"User expressed intent to use the car for a long period\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"ประวัติรถ\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ประวัติรถกับเลขไมล์สำคัญ\",\n      \"reason\": \"User named vehicle history as an important comparison factor alongside mileage without ranking\"\n    },\n    {\n      \"factor\": \"เลขไมล์\",\n      \"rawWeight\": null,\n      \"importance\": \"equal\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ประวัติรถกับเลขไมล์สำคัญ\",\n      \"reason\": \"User named mileage as an important comparison factor alongside vehicle history without ranking\"\n    }\n  ],\n  \"importanceResolution\": \"equal\",\n  \"importanceRelation\": {\n    \"type\": \"equal\",\n    \"emphasizedFactors\": [\"ประวัติรถ\", \"เลขไมล์\"],\n    \"deemphasizedFactors\": [],\n    \"complete\": true,\n    \"evidenceText\": \"ประวัติรถกับเลขไมล์สำคัญ\",\n    \"reason\": \"User stated both factors are important without ranking one above the other\"\n  },\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 550000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}\n```",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-06",
+    "understoodAssertions": [
+      "budgetMax=550000",
+      "history and mileage preferences"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-06",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 2,
+      "matched": 2,
+      "precision": 1,
+      "recall": 0.6667,
+      "f1": 0.8,
+      "missing": [
+        "verification disclosure requested"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 3,
+      "ratio": 0.6667
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

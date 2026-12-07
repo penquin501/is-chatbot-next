@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "af932f95-34dd-4e73-bc30-bceccf708f5b",
+  "profileId": "SP-R-04",
+  "conditionId": "claude-sonnet",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "startedAt": "2026-07-29T12:57:32.703Z",
+  "completedAt": "2026-07-29T12:57:54.829Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่ อยากได้รถกระบะไว้ขนของ งบไม่เกิน 700,000"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"search_now\",\n  \"changes\": [\n    {\n      \"operation\": \"update\",\n      \"field\": \"preferredBodyTypes\",\n      \"previousValue\": [\"sedan\"],\n      \"value\": [\"pickup\"],\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถกระบะไว้ขนของ\",\n      \"reason\": \"User rejected the previous sedan preference and now wants a pickup truck.\"\n    },\n    {\n      \"operation\": \"update\",\n      \"field\": \"budgetMax\",\n      \"previousValue\": 600000,\n      \"value\": 700000,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"งบไม่เกิน 700,000\",\n      \"reason\": \"User set a new maximum budget replacing the old one.\"\n    }\n  ],\n  \"usageContext\": [\n    {\n      \"value\": \"ขนของ\",\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ไว้ขนของ\",\n      \"reason\": \"User states the vehicle will be used for carrying goods.\"\n    }\n  ],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [],\n  \"importanceResolution\": \"not_applicable\",\n  \"importanceRelation\": null,\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": 700000,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [\"pickup\"],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-R-04",
+    "understoodAssertions": [
+      "bodyType=pickup",
+      "budgetMax=700000",
+      "usageContext=cargo"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": true,
+      "userRequested": true,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-R-04",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 0.75,
+      "f1": 0.8571,
+      "missing": [
+        "confirmed reset"
+      ],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 4,
+      "ratio": 0.75
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": false,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

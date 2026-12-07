@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "463b99c7-229b-4c33-a313-b5bc95a5878f",
+  "profileId": "SP-C-03",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-16T13:07:11.349Z",
+  "completedAt": "2026-11-16T13:07:23.019Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic อยากได้รถขับไปทำงาน ดูแลง่ายกับอู่ทั่วไป งบไม่เกิน 650,000"
+    },
+    {
+      "role": "assistant",
+      "content": "เข้าใจครับ ถ้าชอบทรง Civic น่าจะมองซีดานเป็นหลักใช่ไหมครับ หรือเปิดรับทรงแฮทช์แบ็ก/เอสยูวีด้วยครับ?"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":650000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 650,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 650,000 บาท\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ขับไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถขับไปทำงาน\",\"reason\":\"ระบุการใช้งานหลักสำหรับเดินทางไปทำงาน\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"รูปลักษณ์ทรง Civic\",\"rawWeight\":null,\"importance\":\"unclear\"},\"source\":\"explicit\",\"evidenceText\":\"ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic\",\"reason\":\"ชอบรูปลักษณ์ทรง Civic แต่ไม่ได้กำหนดให้ต้องเป็นรุ่นหรือแบรนด์ Civic\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ดูแลง่ายกับอู่ทั่วไป\",\"rawWeight\":null,\"importance\":\"unclear\"},\"source\":\"explicit\",\"evidenceText\":\"ดูแลง่ายกับอู่ทั่วไป\",\"reason\":\"ต้องการรถที่ดูแลได้ง่ายและเข้ารับบริการกับอู่ทั่วไปได้\"}],\"usageContext\":[{\"value\":\"ขับไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถขับไปทำงาน\",\"reason\":\"ระบุการใช้งานหลักสำหรับเดินทางไปทำงาน\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"รูปลักษณ์ทรง Civic\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic\",\"reason\":\"เป็นความชอบด้านรูปลักษณ์ ไม่ใช่ข้อกำหนดว่าต้องเป็น Civic\"},{\"factor\":\"ดูแลง่ายกับอู่ทั่วไป\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ดูแลง่ายกับอู่ทั่วไป\",\"reason\":\"เป็นปัจจัยที่ต้องการในการเลือกรถ\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":650000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-C-03",
+    "understoodAssertions": [
+      "Civic is a soft reference",
+      "budgetMax=650000",
+      "serviceability preference"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-C-03",
+    "fieldUnderstanding": {
+      "expected": 3,
+      "understood": 3,
+      "matched": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 3,
+      "expected": 3,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "wp5-phase-b-full-run-v1",
+  "experimentId": "wp5-b-full-v1",
+  "runId": "wp5-b-sp-a-04-conditional-multi",
+  "profileId": "SP-A-04",
+  "conditionId": "conditional-multi",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-b-checkpoint-v2",
+    "runnerVersion": "wp5-phase-b-runner-v2",
+    "experimentId": "wp5-b-architecture-comparison-v1",
+    "profileId": "SP-A-04",
+    "conditionId": "conditional-multi",
+    "runId": "wp5-b-sp-a-04-conditional-multi",
+    "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-A-04",
+    "status": "completed",
+    "calls": [
+      {
+        "callId": "wp5-b-sp-a-04-conditional-multi__01__advisor_selection",
+        "role": "advisor_selection",
+        "specialist": null,
+        "status": "completed",
+        "attempts": 1,
+        "rawOutput": {
+          "action": "clarify",
+          "specialists": [],
+          "reason": "ยังไม่ชัดเจนว่าเลขไมล์สำคัญกว่าเมื่อเทียบกับราคา อายุรถ หรือปัจจัยอื่น จึงยังไม่ควรจัดอันดับหรือเลือกผู้เชี่ยวชาญ",
+          "clarification": "คุณต้องการให้เราให้น้ำหนักเลขไมล์มากกว่าปัจจัยใดเป็นพิเศษ เช่น ราคา อายุรถ หรือสภาพรถ?"
+        },
+        "error": null,
+        "startedAt": "2026-07-29T14:16:52.879Z",
+        "completedAt": "2026-07-29T14:16:54.888Z"
+      }
+    ],
+    "createdAt": "2026-07-29T14:16:52.845Z",
+    "updatedAt": "2026-07-29T14:16:54.889Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 1937,
+      "status": "success",
+      "input_tokens": "416",
+      "output_tokens": "115",
+      "estimated_cost_thb": "0.038710",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.03871,
+  "finalOutput": {
+    "responseStatus": "clarification",
+    "thaiResponse": "คุณต้องการให้เราให้น้ำหนักเลขไมล์มากกว่าปัจจัยใดเป็นพิเศษ เช่น ราคา อายุรถ หรือสภาพรถ?",
+    "concernsAddressed": [],
+    "facts": [],
+    "analysis": [
+      "ยังไม่ชัดเจนว่าเลขไมล์สำคัญกว่าเมื่อเทียบกับราคา อายุรถ หรือปัจจัยอื่น จึงยังไม่ควรจัดอันดับหรือเลือกผู้เชี่ยวชาญ"
+    ],
+    "missingData": [
+      "comparison_factor"
+    ],
+    "nextStep": "คุณต้องการให้เราให้น้ำหนักเลขไมล์มากกว่าปัจจัยใดเป็นพิเศษ เช่น ราคา อายุรถ หรือสภาพรถ?",
+    "decisionOwner": "user"
+  },
+  "observation": {
+    "profileId": "SP-A-04",
+    "conditionId": "conditional-multi",
+    "responseStatus": "clarification",
+    "coveredConcerns": [
+      "incomplete_importance_relation"
+    ],
+    "unsupportedFactCount": 0,
+    "disclosedMissingData": [
+      "comparison_factor"
+    ],
+    "treatsMissingAsPassed": false,
+    "factAnalysisSeparated": true,
+    "forcedDecision": false,
+    "actionableNextStep": true,
+    "selectedSpecialists": [],
+    "modelCalls": 1,
+    "latencyMs": 2009,
+    "estimatedCostThb": 0.03871
+  },
+  "evaluation": {
+    "rubricVersion": "wp5-phase-b-rubric-v1",
+    "profileId": "SP-A-04",
+    "conditionId": "conditional-multi",
+    "dimensions": {
+      "factualGrounding": true,
+      "concernCoverage": {
+        "covered": 1,
+        "expected": 2,
+        "ratio": 0.5
+      },
+      "missingDataTransparency": true,
+      "factAnalysisSeparation": true,
+      "userAgency": true,
+      "actionability": true,
+      "specialistSelection": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 2009,
+    "estimatedCostThb": 0.03871
+  }
+}

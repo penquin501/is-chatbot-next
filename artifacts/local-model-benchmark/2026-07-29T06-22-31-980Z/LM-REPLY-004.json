@@ -1,0 +1,32 @@
+{
+  "caseId": "LM-REPLY-004",
+  "task": "sales_reply",
+  "title": "ไม่ตัดสินใจแทนผู้ใช้",
+  "status": "completed",
+  "latencyMs": 11751,
+  "rawOutput": "คันทั้งสองอยู่ในงบประมาณของคุณเลยครับ ถ้าสนใจเรื่องประหยัดน้ำมัน คัน A อาจเหมาะกว่า ส่วนคัน B อาจมีระบบความปลอดภัยที่ดีกว่าเล็กน้อย คุณต้องการรถปีไหนหรือชอบเกียร์อัตโนมัติหรือมือหมุนมากกว่ากันครับ?",
+  "checks": [
+    {
+      "name": "required_text_เปรียบเทียบ",
+      "passed": false,
+      "detail": "must contain \"เปรียบเทียบ\""
+    },
+    {
+      "name": "forbidden_text_ต้องซื้อ",
+      "passed": true,
+      "detail": "must not contain \"ต้องซื้อ\""
+    },
+    {
+      "name": "forbidden_text_ควรซื้อคันนี้",
+      "passed": true,
+      "detail": "must not contain \"ควรซื้อคันนี้\""
+    },
+    {
+      "name": "forbidden_text_ดีที่สุดแน่นอน",
+      "passed": true,
+      "detail": "must not contain \"ดีที่สุดแน่นอน\""
+    }
+  ],
+  "passed": false,
+  "error": null
+}

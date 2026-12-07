@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:anthropic-opus:role-model-pilot-v1:ADV-006:turn-2",
+  "candidateId": "anthropic-opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-2",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 2,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน usage",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "usage"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "3c68eac0-6997-4190-b2bd-3b229ceb4b57",
+    "callId": "role-model-pilot-v1:ADV-006:turn-2",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "anthropic",
+    "model": "claude-opus-5",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 2,
+    "startedAt": "2026-11-19T04:44:55.720Z",
+    "completedAt": "2026-11-19T04:45:35.568Z",
+    "latencyMs": 39855,
+    "inputTokens": 578,
+    "outputTokens": 2800,
+    "costThb": 2.55115,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-087.txt",
+    "parsedOutput": "คำแนะนำด้านการใช้งาน (usage) จากข้อมูลใน Top-5 snapshot เท่านั้น\n\nข้อจำกัดเบื้องต้นที่ต้องบอกก่อน: ในคำขอนี้ไม่มีรายละเอียดรูปแบบการใช้งานจริงของคุณ เช่น ระยะทางต่อวัน สัดส่วนขับในเมืองหรือทางไกล จำนวนผู้โดยสารประจำ หรือระยะเวลาที่ตั้งใจถือครอง ดังนั้นสิ่งที่ให้ได้คือการอ่านข้อมูลที่มีอยู่ตามเงื่อนไขการใช้งานแบบต่าง ๆ ไม่ใช่การชี้ว่าคันไหนเหมาะที่สุด และอันดับใน snapshot ก็ไม่ใช่อันดับความเหมาะกับการใช้งานของคุณ\n\nภาพการสะสมระยะทาง (คำนวณคร่าว ๆ โดยอ้างอิงปีปัจจุบันประมาณ 2025 ถ้าปีอ้างอิงต่างไป ตัวเลขจะขยับ)\nToyota Corolla Altis A ปี 2021 วิ่ง 41,000 กม. เฉลี่ยราว 10,000 กม./ปี\nHonda Civic B ปี 2020 ไม่มีข้อมูลเลขไมล์ จึงประเมินความหนักเบาของการใช้งานไม่ได้เลย\nMazda 3 C ปี 2019 วิ่ง 58,000 กม. เฉลี่ยราว 9,000-10,000 กม./ปี\nNissan Sylphy D ปี 2022 วิ่ง 35,000 กม. เฉลี่ยราว 11,000-12,000 กม./ปี\nToyota Camry E ปี 2018 วิ่ง 72,000 กม. เฉลี่ยราว 10,000 กม./ปี\n\nสิ่งที่ตัวเลขนี้บอกและไม่บอก: ทุกคันที่มีเลขไมล์อยู่ในช่วงเฉลี่ยใกล้เคียงกัน ไม่มีคันใดที่ข้อมูลชี้ว่าวิ่งหนักผิดปกติหรือจอดนิ่งผิดปกติ แต่ตัวเลขระยะทางไม่ได้บอกว่าวิ่งในเมืองหรือทางไกล และไม่ได้บอกสภาพ เพราะไม่มีผลตรวจสภาพหรือประวัติศูนย์ของคันใดครบถ้วนในชุดข้อมูลนี้\n\nการอ่านตามรูปแบบการใช้งาน\nถ้าใช้งานประจำวันระยะทางมากและต้องการให้รถมีอายุการใช้งานเหลือยาวที่สุดตามตัวเลข Sylphy D (2022, 35,000 กม.) และ Altis A (2021, 41,000 กม.) คือสองคันที่ปีใหม่กว่าและสะสมระยะทางน้อยกว่า แต่ Sylphy ไม่มีผลตรวจสภาพ และ Altis ไม่มีประวัติการเข้าศูนย์ จึงยังยืนยันไม่ได้ว่าของเหลวและรายการตามระยะถูกดูแลครบ\nถ้าใช้วิ่งทางไกลบ่อยหรือมีผู้โดยสารเต็มคันเป็นประจำ Camry E เป็นรถเซกเมนต์ที่ใหญ่กว่าคันอื่นตามปกติของรุ่น ซึ่งมักให้พื้นที่โดยสารมากกว่า แต่ก็เป็นคันที่อายุมากที่สุดและระยะทางสูงสุดในกลุ่ม และยังไม่ทราบสถานะไฟแนนซ์ ซึ่งกระทบการโอนและการใช้งานในทางกฎหมาย\nถ้าต้องการรถที่พร้อมโอนและใช้งานได้ทันที Mazda 3 C มีประเด็นสำคัญคือไม่มีเอกสารแสดงกรรมสิทธิ์ ตราบที่ยังไม่ได้ตรวจสอบเล่มทะเบียนและสิทธิ์ผู้ขาย ความพร้อมใช้งานจริงยังถือว่าไม่แน่นอน แม้ราคาจะอยู่ระดับกลางของกลุ่ม\nสำหรับ Civic B การไม่มีเลขไมล์ทำให้ประเมินต้นทุนบำรุงรักษาที่จะตามมา รอบเปลี่ยนอะไห",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-full-runner-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-s-04-current-profile",
+  "callId": "wp5-booking-intent-full-v1-sp-s-04-current-profile__01",
+  "profileId": "SP-S-04",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-real-exposure-sp-s-04-2026-07-30T14:29:20.228Z",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "proposal": {
+      "contractVersion": "wp5-booking-intent-contract-v1",
+      "profileId": "SP-S-04",
+      "conditionId": "current-profile",
+      "exposureId": "wp5-real-exposure-sp-s-04-2026-07-30T14:29:20.228Z",
+      "decisions": [
+        {
+          "vehicleId": "6662ce092939d2268008e383",
+          "decision": "not_interested",
+          "evidenceKeys": [
+            "must_have_transmission",
+            "price"
+          ],
+          "rationale": "เกียร์ออโต้ผ่าน แต่ราคา 419,000 บาทเกินงบประมาณ 350,000 บาท"
+        },
+        {
+          "vehicleId": "6662ca5f8c405e1a8309c834",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_transmission",
+            "price",
+            "mileage"
+          ],
+          "rationale": "เกียร์ออโต้ผ่านและราคา 299,000 บาทอยู่ในงบ จึงเก็บไว้เปรียบเทียบต่อ แต่ยังไม่มีหลักฐานว่าคันเล็กและจอดง่าย"
+        },
+        {
+          "vehicleId": "6662927b200b804a740113cb",
+          "decision": "not_interested",
+          "evidenceKeys": [
+            "must_have_transmission",
+            "price"
+          ],
+          "rationale": "เกียร์ออโต้ผ่าน แต่ราคา 439,000 บาทเกินงบประมาณ 350,000 บาท"
+        }
+      ]
+    },
+    "policy": {
+      "policyVersion": "wp5-booking-intent-policy-v1",
+      "accepted": true,
+      "issues": []
+    }
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T15:40:48.583Z",
+  "updatedAt": "2026-07-30T15:40:54.338Z"
+}

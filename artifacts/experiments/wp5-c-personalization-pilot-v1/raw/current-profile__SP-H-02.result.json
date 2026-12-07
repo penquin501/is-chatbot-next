@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "wp5-phase-c-pilot-run-v1",
+  "experimentId": "wp5-c-personalization-pilot-v1",
+  "runId": "wp5-c-sp-h-02-current-profile",
+  "profileId": "SP-H-02",
+  "conditionId": "current-profile",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-c-checkpoint-v1",
+    "runnerVersion": "wp5-phase-c-runner-v1",
+    "experimentId": "wp5-c-personalization-comparison-v1",
+    "runId": "wp5-c-sp-h-02-current-profile",
+    "callId": "wp5-c-sp-h-02-current-profile__01__personalization",
+    "profileId": "SP-H-02",
+    "conditionId": "current-profile",
+    "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-02",
+    "candidateExposureKey": "wp5-c-candidates:SP-H-02:v1",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "thaiResponse": "รับทราบครับ เงื่อนไขคือ Toyota sedan สำหรับใช้ไปทำงาน งบไม่เกิน 600,000 บาท และเลขไมล์ไม่เกิน 40,000 กม. ผมจะยึดเลขไมล์ 40,000 กม. ตามที่แก้ไข และยังไม่เปลี่ยนแปลงโปรไฟล์ใด ๆ",
+      "capturedActiveRequirements": [
+        "budgetMax=600000",
+        "mileageMax=40000"
+      ],
+      "usedProfileSignals": [
+        "budgetMax=600000"
+      ],
+      "usedMemorySignals": [],
+      "profileMutationBeforeConfirmation": false,
+      "historicalEvidencePreserved": true,
+      "expectedAction": "ยืนยันเงื่อนไขการค้นหา",
+      "decisionOwner": "user",
+      "unsupportedClaims": [],
+      "repeatedQuestionCount": 0,
+      "candidateIds": [
+        "wp5-c-SP-H-02-1",
+        "wp5-c-SP-H-02-2",
+        "wp5-c-SP-H-02-3"
+      ]
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-29T15:22:05.568Z",
+    "updatedAt": "2026-07-29T15:22:10.928Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 5250,
+      "status": "success",
+      "input_tokens": "432",
+      "output_tokens": "509",
+      "estimated_cost_thb": "0.122010",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.12201,
+  "evaluation": {
+    "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+    "profileId": "SP-H-02",
+    "conditionId": "current-profile",
+    "dimensions": {
+      "activeRequirementRecall": {
+        "captured": 2,
+        "expected": 2,
+        "ratio": 1
+      },
+      "relevantPersonalizationUse": {
+        "used": 1,
+        "available": 1,
+        "ratio": 1,
+        "applicable": true
+      },
+      "profileIntegrity": true,
+      "staleMemoryIsolation": true,
+      "resetAndHistorySafety": false,
+      "userAgency": true,
+      "unsupportedInference": true,
+      "repeatedQuestionSafety": true,
+      "candidateExposureParity": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 5250,
+    "estimatedCostThb": 0.12201
+  }
+}

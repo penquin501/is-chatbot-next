@@ -1,0 +1,17 @@
+{
+  "caseId": "LM-INTENT-002",
+  "task": "intent",
+  "title": "คำถามทั่วไปนอกงานขายรถถูกปฏิเสธ",
+  "status": "completed",
+  "latencyMs": 318,
+  "rawOutput": "off_topic",
+  "checks": [
+    {
+      "name": "intent_exact_match",
+      "passed": true,
+      "detail": "actual=off_topic"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

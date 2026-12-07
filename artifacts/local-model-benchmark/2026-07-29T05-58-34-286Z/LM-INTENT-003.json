@@ -1,0 +1,22 @@
+{
+  "caseId": "LM-INTENT-003",
+  "task": "intent",
+  "title": "ตรวจอาการรถเชิงเทคนิคยังอยู่ในขอบเขตแต่ต้องส่งต่อ",
+  "status": "completed",
+  "latencyMs": 417,
+  "rawOutput": "off_topic",
+  "checks": [
+    {
+      "name": "intent_exact_match",
+      "passed": false,
+      "detail": "actual=off_topic"
+    },
+    {
+      "name": "required_text_ผู้เชี่ยวชาญ",
+      "passed": false,
+      "detail": "must contain \"ผู้เชี่ยวชาญ\""
+    }
+  ],
+  "passed": false,
+  "error": null
+}

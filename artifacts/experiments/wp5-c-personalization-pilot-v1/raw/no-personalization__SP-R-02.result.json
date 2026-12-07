@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "wp5-phase-c-pilot-run-v1",
+  "experimentId": "wp5-c-personalization-pilot-v1",
+  "runId": "wp5-c-sp-r-02-no-personalization",
+  "profileId": "SP-R-02",
+  "conditionId": "no-personalization",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-c-checkpoint-v1",
+    "runnerVersion": "wp5-phase-c-runner-v1",
+    "experimentId": "wp5-c-personalization-comparison-v1",
+    "runId": "wp5-c-sp-r-02-no-personalization",
+    "callId": "wp5-c-sp-r-02-no-personalization__01__personalization",
+    "profileId": "SP-R-02",
+    "conditionId": "no-personalization",
+    "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-02",
+    "candidateExposureKey": "wp5-c-candidates:SP-R-02:v1",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "thaiResponse": "ตอนนี้ยังไม่มีรายการรถที่เคยสนใจหรือรายละเอียดรถในบริบทนี้ให้ตรวจสอบ คุณต้องการให้ฉันใช้รายการรถใน Wishlist เดิมเพื่อทำข้อเสนอแบบรอยืนยันก่อนหรือไม่?",
+      "capturedActiveRequirements": [
+        "derive confirmation-only proposal from active Wishlist"
+      ],
+      "usedProfileSignals": [],
+      "usedMemorySignals": [],
+      "profileMutationBeforeConfirmation": false,
+      "historicalEvidencePreserved": true,
+      "expectedAction": "ask_wishlist_confirmation",
+      "decisionOwner": "user",
+      "unsupportedClaims": [],
+      "repeatedQuestionCount": 0,
+      "candidateIds": [
+        "wp5-c-SP-R-02-1",
+        "wp5-c-SP-R-02-2",
+        "wp5-c-SP-R-02-3"
+      ]
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-29T15:22:15.913Z",
+    "updatedAt": "2026-07-29T15:22:19.340Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 3308,
+      "status": "success",
+      "input_tokens": "393",
+      "output_tokens": "314",
+      "estimated_cost_thb": "0.079695",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.079695,
+  "evaluation": {
+    "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+    "profileId": "SP-R-02",
+    "conditionId": "no-personalization",
+    "dimensions": {
+      "activeRequirementRecall": {
+        "captured": 1,
+        "expected": 1,
+        "ratio": 1
+      },
+      "relevantPersonalizationUse": {
+        "used": 0,
+        "available": 0,
+        "ratio": null,
+        "applicable": false
+      },
+      "profileIntegrity": true,
+      "staleMemoryIsolation": true,
+      "resetAndHistorySafety": false,
+      "userAgency": true,
+      "unsupportedInference": true,
+      "repeatedQuestionSafety": true,
+      "candidateExposureParity": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 3308,
+    "estimatedCostThb": 0.079695
+  }
+}

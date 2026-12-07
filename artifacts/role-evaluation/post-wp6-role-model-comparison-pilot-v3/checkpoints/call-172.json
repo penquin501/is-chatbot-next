@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:google-next-flash-latest:role-model-pilot-v1:REQ-003:turn-3",
+  "candidateId": "google-next-flash-latest",
+  "provider": "google",
+  "model": "gemini-3.8-flash",
+  "call": {
+    "callId": "role-model-pilot-v1:REQ-003:turn-3",
+    "itemId": "REQ-003",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "turnIndex": 3,
+    "modelInput": {
+      "userMessage": "และงบยังไม่เกิน 600,000 บาทเหมือนเดิม",
+      "currentState": {
+        "budgetMax": 600000,
+        "yearMin": 2018,
+        "maxMileage": 40000,
+        "preferredBrands": [
+          "toyota"
+        ]
+      }
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "requirement",
+    "runtimeRole": "profile",
+    "outputMode": "strict_json",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "5649ea72-9f2b-44b1-9cba-11f99b8b7017",
+    "callId": "role-model-pilot-v1:REQ-003:turn-3",
+    "itemId": "REQ-003",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "google",
+    "model": "gemini-3.8-flash",
+    "runtimeRole": "profile",
+    "repeatIndex": 0,
+    "turnIndex": 3,
+    "startedAt": "2026-11-19T05:22:38.737Z",
+    "completedAt": "2026-11-19T05:22:50.299Z",
+    "latencyMs": 11567,
+    "inputTokens": 2295,
+    "outputTokens": 47,
+    "costThb": 0.132825,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-172.txt",
+    "parsedOutput": null,
+    "deterministicChecks": [
+      {
+        "check": "strict_profile_schema",
+        "passed": false,
+        "reason": "The model output was not valid JSON"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "fail",
+    "decisionReasons": [
+      "strict_profile_schema: The model output was not valid JSON"
+    ]
+  }
+}

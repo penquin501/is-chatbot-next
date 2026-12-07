@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:google-next-flash-latest:role-model-pilot-v1:ADV-006:turn-1",
+  "candidateId": "google-next-flash-latest",
+  "provider": "google",
+  "model": "gemini-3.8-flash",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-1",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "ช่วยสรุปมุมที่ควรพิจารณาจากรถห้าอันดับนี้",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "overview"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "2ef0655d-7c55-4cbd-a7ed-2a45013baa47",
+    "callId": "role-model-pilot-v1:ADV-006:turn-1",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "google",
+    "model": "gemini-3.8-flash",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T05:23:20.219Z",
+    "completedAt": "2026-11-19T05:23:39.884Z",
+    "latencyMs": 19674,
+    "inputTokens": 392,
+    "outputTokens": 721,
+    "costThb": 0.209843,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-176.txt",
+    "parsedOutput": "สรุปภาพรวมและประเด็นที่ควรพิจารณาจากรถทั้ง 5 คัน มีดังนี้ครับ\n\nอันดับที่ 1 Toyota Corolla Altis ปี 2021 ราคา 499,000 บาท ระยะทาง 41,000 กิโลเมตร \nจุดเด่นคือเป็นรถปีค่อนข้างใหม่และระยะทางใช้งานอยู่ในเกณฑ์กำลังดี แต่จุดที่ต้องพิจารณาคือไม่มีประวัติการเข้ารับบริการที่ศูนย์บริการ ทำให้ไม่ทราบว่าได้รับการเปลี่ยนถ่ายของเหลวและดูแลรักษาตามระยะที่กำหนดหรือไม่ สิ่งที่ควรทำต่อไปคือการนำช่างผู้เชี่ยวชาญเข้าตรวจสภาพเครื่องยนต์และระบบต่างๆ เพื่อประเมินสภาพการใช้งานจริง\n\nอันดับที่ 2 Honda Civic ปี 2020 ราคา 520,000 บาท \nคันนี้มีข้อจำกัดด้านข้อมูลค่อนข้างมาก เนื่องจากไม่มีข้อมูลระยะทางใช้งานและไม่มีประวัติการเข้ารับบริการ จึงยังไม่สามารถประเมินความสมเหตุสมผลระหว่างราคาและสภาพการใช้งานจริงได้ สิ่งที่ต้องดำเนินการคือการขอตรวจสอบเลขไมล์แท้จริงจากหน้าปัดหรือระบบ และตรวจสอบประวัติการซ่อมบำรุงย้อนหลัง\n\nอันดับที่ 3 Mazda 3 ปี 2019 ราคา 489,000 บาท ระยะทาง 58,000 กิโลเมตร \nระยะทางใช้งานปานกลางเทียบกับปีรถ แต่มีข้อควรระวังสำคัญคือเอกสารความเป็นเจ้าของยังไม่ครบถ้วน ซึ่งกระทบต่อความถูกต้องในการโอนกรรมสิทธิ์โดยตรง จึงจำเป็นต้องตรวจสอบเล่มทะเบียน เอกสารการครอบครอง และลำดับการถือครองให้ชัดเจนก่อนดำเนินการใดๆ\n\nอันดับที่ 4 Nissan Sylphy ปี 2022 ราคา 459,000 บาท ระยะทาง 35,000 กิโลเมตร \nเป็นคันที่ปีใหม่ที่สุด ระยะทางใช้งานน้อย และราคาตั้งต้นต่ำที่สุดในกลุ่ม แต่มีข้อจำกัดคือขาดผลการตรวจสภาพรถ ทำให้ยังไม่ทราบข้อมูลเกี่ยวกับโครงสร้าง อุบัติเหตุ หรือสภาพตัวถัง สิ่งที่ควรทำเป็นลำดับแรกคือนำรถเข้าตรวจสภาพโดยละเอียดผ่านผู้ตรวจประเมินอิสระ\n\nอันดับที่ 5 Toyota Camry ปี 2018 ราคา 530,000 บาท ระยะทาง 72,000 กิโลเมตร \nเป็นรถระดับพรีเมียมขนาดใหญ่กว่าคันอื่น แต่ต้องแลกมาด้วยราคาที่สูงที่สุด ปีรถเก่าที่สุด และระยะทางใช้งานมากที่สุดในกลุ่ม นอกจากนี้ยังขาดข้อมูลสถานะทางไฟแนนซ์ จึงต้องตรวจสอบว่ารถมีภาระผูกพันหรือค้างชำระค่างวดอยู่หรือไม่ เพื่อความปลอดภัยในการทำธุรกรรม\n\nข้อสรุปในภาพรวม: \nหากเน้นความสดใหม่ของปีและเลขไมล์ Nissan Sylphy และ Toyota Corolla Altis มีความน่าสนใจ แต่ต้องนำไปตรวจสภาพและเช็กประวัติการดูแลรักษาเพิ่มเติม ส่วน Mazda 3 และ Toyota Camry มีประเด็นทางด้านเอกสารสิทธิ์และสถานะไฟแนนซ์ที่ต้องเคลียร์ให้โปร่งใส ขณะที่ Honda Civic ยังขาดข้อมูลพื้นฐานสำคัญ ทั้งนี้ ข้อมูลทั้งหมดอ้างอิงจากรายละเอียดที่ระบุไว้เท่านั้น และไม่สามารถรับประกันสภาพรถจริงได้จนกว่าจะได้รับการตรวจสอบเอกสารและตัวรถจริงอย่างละเอียด",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

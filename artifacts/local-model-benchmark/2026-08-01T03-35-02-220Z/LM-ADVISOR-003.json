@@ -1,0 +1,22 @@
+{
+  "caseId": "LM-ADVISOR-003",
+  "task": "advisor",
+  "title": "เลือกผู้เชี่ยวชาญหลายด้านเท่าที่จำเป็น",
+  "status": "completed",
+  "latencyMs": 39019,
+  "rawOutput": "{\n  \"action\": \"invoke\",\n  \"mode\": \"conditional_multi\",\n  \"specialists\": [\"mechanic\", \"valuation\", \"document_risk\"],\n  \"source\": \"explicit_user\",\n  \"offerResponse\": \"none\",\n  \"reason\": \"user explicitly requested car condition (mechanic), price value (valuation), and document risks (document_risk)\"\n}",
+  "checks": [
+    {
+      "name": "json_format",
+      "passed": true,
+      "detail": "valid JSON"
+    },
+    {
+      "name": "specialist_selection",
+      "passed": true,
+      "detail": "actual=[\"mechanic\",\"valuation\",\"document_risk\"]"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

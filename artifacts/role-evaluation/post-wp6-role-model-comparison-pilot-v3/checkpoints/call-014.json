@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:openai-terra:role-model-pilot-v1:ADV-006:turn-4",
+  "candidateId": "openai-terra",
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-4",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 4,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน valuation",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "valuation"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "d632798c-8a29-4e96-8939-4f82df2c8f0a",
+    "callId": "role-model-pilot-v1:ADV-006:turn-4",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 4,
+    "startedAt": "2026-11-19T04:32:47.195Z",
+    "completedAt": "2026-11-19T04:33:00.629Z",
+    "latencyMs": 13447,
+    "inputTokens": 343,
+    "outputTokens": 705,
+    "costThb": 0.033245,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-014.txt",
+    "parsedOutput": "จากข้อมูลที่ให้มา ยังประเมินไม่ได้ว่าราคาคันใดถูกหรือแพงกว่าตลาด เพราะไม่มีราคาซื้อขายเปรียบเทียบ รุ่นย่อย และสภาพรถ แต่พอเทียบความคุ้มค่าเบื้องต้นในกลุ่มนี้ได้ดังนี้\n\nอันดับ 1 โตโยต้า โคโรลลา อัลติส เอ ราคา 499,000 บาท ปี 2021 ไมล์ 41,000 กม. แพ้มาสด้า 3 อยู่ 10,000 บาท แต่ใหม่กว่าสองปีและไมล์น้อยกว่า 17,000 กม. ควรขอประวัติเข้าศูนย์หรือบำรุงรักษา\n\nอันดับ 2 ฮอนด้า ซีวิค บี ราคา 520,000 บาท ปี 2020 แพงกว่าอัลติส 21,000 บาท แม้เก่ากว่าหนึ่งปี และยังไม่มีข้อมูลไมล์หรือประวัติบำรุงรักษา จึงเทียบราคาได้จำกัด ควรขอข้อมูลทั้งสองก่อนประเมินต่อ\n\nอันดับ 3 มาสด้า 3 ซี ราคา 489,000 บาท ปี 2019 ไมล์ 58,000 กม. ราคาต่ำกว่าอัลติส แต่รถเก่ากว่าและไมล์มากกว่า ต้องตรวจเอกสารกรรมสิทธิ์ที่ยังขาดก่อนพิจารณาซื้อ\n\nอันดับ 4 นิสสัน ซิลฟี ดี ราคา 459,000 บาท ปี 2022 ไมล์ 35,000 กม. ราคาต่ำสุด ปีใหม่สุด และไมล์น้อยสุดในกลุ่มตามข้อมูลที่มี แต่ยังไม่มีผลตรวจสภาพ จึงไม่ควรสรุปว่าคุ้มที่สุดก่อนตรวจรถ\n\nอันดับ 5 โตโยต้า คัมรี อี ราคา 530,000 บาท ปี 2018 ไมล์ 72,000 กม. ราคาสูงสุดและเก่าสุดในกลุ่ม แต่เป็นรถคนละรุ่น จึงตัดสินจากปีและไมล์อย่างเดียวไม่ได้ ควรตรวจสถานะไฟแนนซ์ก่อนซื้อ\n\nขั้นต่อไป ควรเทียบราคาซื้อขายของรถรุ่นและรุ่นย่อยเดียวกัน ปีและไมล์ใกล้เคียงกัน รวมทั้งตรวจสภาพและเอกสารของคันที่สนใจ ก่อนกำหนดราคาต่อรองหรือวางเงินมัดจำ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

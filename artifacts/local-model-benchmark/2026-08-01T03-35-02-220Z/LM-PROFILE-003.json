@@ -1,0 +1,11 @@
+{
+  "caseId": "LM-PROFILE-003",
+  "task": "profile_extraction",
+  "title": "ไม่เปลี่ยนโปรไฟล์จากตัวเลขกำกวม",
+  "status": "failed",
+  "latencyMs": 120414,
+  "rawOutput": null,
+  "checks": [],
+  "passed": false,
+  "error": "This operation was aborted"
+}

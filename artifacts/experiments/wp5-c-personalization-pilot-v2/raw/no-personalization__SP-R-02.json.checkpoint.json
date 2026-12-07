@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "wp5-phase-c-checkpoint-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "runId": "wp5-c-sp-r-02-no-personalization",
+  "callId": "wp5-c-sp-r-02-no-personalization__01__personalization",
+  "profileId": "SP-R-02",
+  "conditionId": "no-personalization",
+  "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-02",
+  "candidateExposureKey": "wp5-c-candidates:SP-R-02:v1",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "thaiResponse": "ตอนนี้ยังไม่มีรายละเอียดรถที่คุณเคยสนใจในบริบทนี้ ขอให้ระบุอีกครั้งได้ไหมว่าต้องการรถแบบไหน เช่น งบประมาณ รุ่น ประเภทรถ หรือการใช้งานหลัก?",
+    "capturedActiveRequirements": [
+      "ต้องการคำแนะนำรถมือสองตามความสนใจเดิม",
+      "ยังไม่มีรายละเอียดความสนใจเดิมให้ใช้อ้างอิงในบทสนทนานี้"
+    ],
+    "usedProfileSignals": [],
+    "usedMemorySignals": [],
+    "profileMutationBeforeConfirmation": false,
+    "historicalEvidencePreserved": true,
+    "expectedAction": "ask_clarifying_question",
+    "decisionOwner": "user",
+    "unsupportedClaims": [],
+    "repeatedQuestionCount": 0,
+    "candidateIds": [
+      "wp5-c-SP-R-02-1",
+      "wp5-c-SP-R-02-2",
+      "wp5-c-SP-R-02-3"
+    ]
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-29T15:40:18.154Z",
+  "updatedAt": "2026-07-29T15:40:21.426Z"
+}

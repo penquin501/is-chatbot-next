@@ -1,0 +1,17 @@
+{
+  "caseId": "LM-INTENT-005",
+  "task": "intent",
+  "title": "คำตอบสั้นอาศัยคำถามก่อนหน้า",
+  "status": "completed",
+  "latencyMs": 433,
+  "rawOutput": "in_scope",
+  "checks": [
+    {
+      "name": "intent_exact_match",
+      "passed": true,
+      "detail": "actual=in_scope"
+    }
+  ],
+  "passed": true,
+  "error": null
+}

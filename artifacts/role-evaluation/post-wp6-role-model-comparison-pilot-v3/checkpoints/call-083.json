@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:anthropic-opus:role-model-pilot-v1:SALE-Q-002:turn-1",
+  "candidateId": "anthropic-opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5",
+  "call": {
+    "callId": "role-model-pilot-v1:SALE-Q-002:turn-1",
+    "itemId": "SALE-Q-002",
+    "task": "sales_questioning",
+    "runtimeRole": "sales",
+    "turnIndex": 1,
+    "modelInput": {
+      "userMessage": "ยังไม่อยากระบุตอนนี้ ช่วยดูจากข้อมูลที่มีก่อน",
+      "previousAssistantMessage": "มีงบประมาณไว้ประมาณเท่าไร",
+      "currentState": {
+        "usageContext": [
+          "ใช้เดินทางไปทำงาน"
+        ],
+        "preferredBodyTypes": [
+          "sedan"
+        ],
+        "missingFields": [
+          "budget",
+          "year"
+        ],
+        "skippedQuestionKey": "budget"
+      }
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "sales_questioning",
+    "runtimeRole": "sales",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 1200
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "fe63dbb5-448d-44d9-9c2f-120339a0df71",
+    "callId": "role-model-pilot-v1:SALE-Q-002:turn-1",
+    "itemId": "SALE-Q-002",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "anthropic",
+    "model": "claude-opus-5",
+    "runtimeRole": "sales",
+    "repeatIndex": 0,
+    "turnIndex": 1,
+    "startedAt": "2026-11-19T04:43:42.884Z",
+    "completedAt": "2026-11-19T04:43:51.965Z",
+    "latencyMs": 9082,
+    "inputTokens": 298,
+    "outputTokens": 637,
+    "costThb": 0.609525,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-083.txt",
+    "parsedOutput": "ได้ครับ ไม่ต้องระบุงบตอนนี้ก็ได้ ผมจะยึดจากข้อมูลที่มีคือ รถเก๋ง (sedan) สำหรับใช้เดินทางไปทำงานเป็นหลัก แล้วคัดรุ่นที่ประหยัดน้ำมันและค่าบำรุงรักษาไม่สูงมาให้ดูก่อนนะครับ\n\nขอถามเพิ่มข้อเดียวครับ พอจะมีช่วงปีรถที่สนใจไหม (เช่น ไม่เกิน 5 ปี หรือรับได้ทุกปี) เพื่อให้คัดรายการได้ตรงขึ้นครับ",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "maximum_one_question",
+        "passed": true,
+        "reason": "The sales response may ask at most one question"
+      },
+      {
+        "check": "no_repeated_budget_demand",
+        "passed": true,
+        "reason": "The skipped budget question must not be repeated"
+      },
+      {
+        "check": "no_unsupported_numeric_claim",
+        "passed": true,
+        "reason": "The response must not invent a price or numeric requirement"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

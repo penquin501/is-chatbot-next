@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "role-evaluation-readiness-record-v1",
+  "observedDate": "2026-11-18",
+  "mode": "provider_free_readiness",
+  "runtime": "local-supabase",
+  "supabase": {
+    "databaseContainer": "supabase_db_is-chatbot-next",
+    "databasePing": 1,
+    "stoppedServices": [
+      "supabase_imgproxy_is-chatbot-next",
+      "supabase_pooler_is-chatbot-next"
+    ]
+  },
+  "ollama": {
+    "installedModels": [
+      "qwen3.8:27b",
+      "scb10x/typhoon-ocr1.5-3b:latest",
+      "phi4:14b",
+      "gemma3:12b",
+      "qwen3:8b",
+      "qwen2.5:7b-instruct",
+      "nomic-embed-text:latest",
+      "gemma3:1b"
+    ],
+    "lockedModelsPresent": [],
+    "lockedModelsMissing": [
+      "qwen3.5:2b",
+      "qwen3.5:4b",
+      "qwen3.5:9b"
+    ]
+  },
+  "providerAccessPresence": {
+    "OPENAI_API_KEY": "present",
+    "ANTHROPIC_API_KEY": "missing",
+    "OPENROUTER_API_KEY": "missing",
+    "GOOGLE_API_KEY": "missing",
+    "GEMINI_API_KEY": "missing"
+  },
+  "preflight": {
+    "schemaVersion": "role-evaluation-preflight-v1",
+    "providerCalls": 0,
+    "modelCount": 12,
+    "statusSummary": {
+      "ready": 0,
+      "deferredAccessCheck": 9,
+      "pricingMissing": 0,
+      "localModelMissing": 3
+    },
+    "plannedCalls": 180,
+    "estimatedCostThb": 60.806375,
+    "hardLimitThb": 800,
+    "budgetStatus": "within_budget",
+    "unknownCostCalls": 0
+  },
+  "executionGate": {
+    "schemaVersion": "role-evaluation-execution-gate-v1",
+    "mode": "dry_run",
+    "providerCalls": 0,
+    "authorized": false,
+    "plannedCalls": 180,
+    "resumableCalls": 180,
+    "blockerCount": 12,
+    "blockers": [
+      "openai-terra:deferred_access_check",
+      "openai-sol:deferred_access_check",
+      "openai-astra:deferred_access_check",
+      "anthropic-haiku:deferred_access_check",
+      "anthropic-sonnet:deferred_access_check",
+      "anthropic-opus:deferred_access_check",
+      "ollama-qwen-2b:local_model_missing",
+      "ollama-qwen-4b:local_model_missing",
+      "ollama-qwen-9b:local_model_missing",
+      "google-flash:deferred_access_check",
+      "google-next-flash:deferred_access_check",
+      "google-next-flash-latest:deferred_access_check"
+    ]
+  },
+  "sideEffects": {
+    "providerCalled": false,
+    "modelDownloaded": false,
+    "databaseWritten": false,
+    "protocolChanged": false
+  }
+}

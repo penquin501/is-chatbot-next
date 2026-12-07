@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-C-06",
+  "turnIndex": 1,
+  "input": "อยากใช้รถยาว ๆ งบไม่เกิน 550,000 ประวัติรถกับเลขไมล์สำคัญ ช่วยแนะนำแบบบอกด้วยว่าข้อมูลไหนต้องตรวจเพิ่ม",
+  "expected": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

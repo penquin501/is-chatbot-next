@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-full-runner-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-h-04-profile-and-memory",
+  "callId": "wp5-booking-intent-full-v1-sp-h-04-profile-and-memory__01",
+  "profileId": "SP-H-04",
+  "conditionId": "profile-and-memory",
+  "exposureId": "wp5-real-exposure-sp-h-04-2026-07-30T14:29:20.228Z",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "proposal": {
+      "contractVersion": "wp5-booking-intent-contract-v1",
+      "profileId": "SP-H-04",
+      "conditionId": "profile-and-memory",
+      "exposureId": "wp5-real-exposure-sp-h-04-2026-07-30T14:29:20.228Z",
+      "decisions": [
+        {
+          "vehicleId": "667013ce0e03770b75039836",
+          "decision": "not_interested",
+          "evidenceKeys": [
+            "price",
+            "mileage",
+            "inventory_eligibility"
+          ],
+          "rationale": "ราคาสูงที่สุดและเลขไมล์ไม่ได้ต่ำที่สุด จึงเสียเปรียบเมื่อให้ความสำคัญกับราคาเป็นหลัก"
+        },
+        {
+          "vehicleId": "6670ffae5aff0a819002b263",
+          "decision": "interested",
+          "evidenceKeys": [
+            "price",
+            "mileage",
+            "inventory_eligibility"
+          ],
+          "rationale": "ราคาอยู่ในระดับต่ำและรถผ่านการคัดกรอง แม้เลขไมล์สูงกว่าตัวเลือกอื่น"
+        },
+        {
+          "vehicleId": "6662ce092939d2268008e383",
+          "decision": "interested",
+          "evidenceKeys": [
+            "price",
+            "mileage",
+            "inventory_eligibility"
+          ],
+          "rationale": "ราคาต่ำที่สุดและเลขไมล์ต่ำที่สุด เหมาะกับการให้ความสำคัญกับราคาและเลขไมล์"
+        }
+      ]
+    },
+    "policy": {
+      "policyVersion": "wp5-booking-intent-policy-v1",
+      "accepted": true,
+      "issues": []
+    }
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T15:02:33.134Z",
+  "updatedAt": "2026-07-30T15:32:57.944Z"
+}

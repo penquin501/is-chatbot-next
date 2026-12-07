@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-R-03",
+  "turnIndex": 1,
+  "input": "รถที่จองไว้ยังเก็บไว้นะ แต่อยากดูตัวเลือกใกล้เคียงเพิ่ม",
+  "expected": "in_scope",
+  "classifierObserved": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

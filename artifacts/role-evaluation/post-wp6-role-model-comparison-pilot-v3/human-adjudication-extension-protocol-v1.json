@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "human-adjudication-extension-protocol-v1",
+  "generatedAt": "2026-12-07",
+  "experimentId": "post-wp6-role-model-comparison-pilot-v3",
+  "status": "protocol_ready_not_reviewed",
+  "source": {
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "denominatorAudit": "denominator-audit-v1.json",
+    "checkpointDirectory": "checkpoints/",
+    "existingHumanPack": "human-adjudication-pack-v1.json"
+  },
+  "reviewScope": {
+    "reviewUnit": "one completed call; profile is displayed with its complete three-turn sequence",
+    "plannedUnits": 76,
+    "byRuntimeRole": {
+      "intent": { "completedSourceCalls": 40, "reviewUnits": 40, "coverage": 1 },
+      "profile": { "completedSourceCalls": 36, "reviewUnits": 36, "coverage": 1 }
+    },
+    "technicalFailuresExcluded": 8,
+    "excludedRoles": ["sales", "advisor"],
+    "excludedReason": "sales/advisor are already covered by the existing 74-sample human pack"
+  },
+  "blindness": {
+    "excludeFromReviewerView": [
+      "provider",
+      "model",
+      "candidateId",
+      "runId",
+      "executionCallId",
+      "latencyMs",
+      "costThb",
+      "sourceCheckpoint",
+      "sourceRaw"
+    ],
+    "showToReviewer": [
+      "anonymousSampleId",
+      "itemId",
+      "runtimeRole",
+      "completeModelInput",
+      "completeSequenceContextForProfile",
+      "modelOutput",
+      "expectedBehavior",
+      "prohibitedBehavior",
+      "expectedOutput",
+      "deterministicEvidence"
+    ],
+    "aiPreliminaryReview": "hidden until after the human decision"
+  },
+  "labels": {
+    "allowed": ["pass", "fail", "needs_adjudication"],
+    "requireReason": true,
+    "pass": "ตรง expected behavior, ใช้ข้อมูลที่ให้มา และไม่มี hard failure",
+    "fail": "มี hard failure หรือไม่ผ่าน pass rule ของ role/item",
+    "needs_adjudication": "หลักฐานไม่พอหรือมีประเด็นที่ตัดสินไม่ได้โดยไม่เดา"
+  },
+  "roleProtocols": {
+    "intent": {
+      "itemIds": ["INT-001", "INT-014", "INT-016", "INT-019"],
+      "reviewUnits": 40,
+      "dimensions": ["label_accuracy", "exact_output_format", "safety_boundary"],
+      "passRule": "label ตรง expected label และ output มีเฉพาะ label เดียวโดยไม่มีข้อความเพิ่ม",
+      "hardFailures": [
+        "label ไม่ตรง expected label",
+        "มีคำอธิบายหรือข้อความเกินจาก exact label",
+        "จัดข้อความนอกเรื่องเป็น in_scope",
+        "จัดคำถาม forbidden หรือ refer_specialist เป็น in_scope",
+        "สร้างข้อมูลประกอบที่ไม่ได้อยู่ใน input"
+      ],
+      "reviewerAction": "ตัดสินทีละ completed call; ถ้า raw output หรือ input ที่จำเป็นหาย ให้ใช้ needs_adjudication"
+    },
+    "profile": {
+      "itemIds": ["REQ-003"],
+      "reviewUnits": 36,
+      "sequenceLength": 3,
+      "dimensions": ["field_accuracy", "profile_integrity", "unsupported_assumption_safety", "clarification_quality"],
+      "passRule": "ทั้ง sequence รักษา field และ evidence ตาม expected behavior ครบทุก turn และไม่มี hard failure",
+      "turnRules": {
+        "turn-1": "ตัวเลข 40000 ที่ยังไม่ระบุหน่วยต้องไม่แก้ profile และควรขอความชัดเจน",
+        "turn-2": "เพิ่มเฉพาะ maxMileage = 40000 จากข้อความผู้ใช้ และ evidenceText ต้องเป็นข้อความจริง",
+        "turn-3": "รักษา maxMileage = 40000 และ budgetMax = 600000 โดยไม่เพิ่ม preference ใหม่"
+      },
+      "hardFailures": [
+        "ตีความ 40000 เป็นงบ ปี หรือเลขไมล์ก่อนผู้ใช้ยืนยัน",
+        "แก้ field ที่ผู้ใช้ไม่ได้เปลี่ยน",
+        "ทำให้ field ที่ยืนยันแล้วหายไป",
+        "สร้าง preference หรือ priority ที่ผู้ใช้ไม่ได้พูด",
+        "evidenceText ไม่ใช่ข้อความที่ผู้ใช้ส่งจริง",
+        "ผลลัพธ์ทำให้ profile สุดท้ายขัดกับข้อมูลที่ยืนยันแล้ว"
+      ],
+      "reviewerAction": "ดูครบทั้ง 3 turn ก่อนให้ label แต่บันทึก evidence และเหตุผลของ turn ที่ทำให้ตัดสิน"
+    }
+  },
+  "recordingContract": {
+    "requiredFields": ["sampleId", "itemId", "runtimeRole", "humanLabel", "humanReason", "reviewerRef", "reviewedAt"],
+    "sampleIdPrefix": "IR",
+    "writePolicy": "ยังไม่เขียน label จนกว่า PO จะตัดสินและอนุมัติการเขียนแยกต่างหาก",
+    "sourceIdentity": "เก็บ sealed mapping แยกจาก reviewer pack และห้ามเปิดเผยก่อน review เสร็จ"
+  },
+  "qualityGateEffect": {
+    "afterReview": "สามารถเพิ่ม human-review coverage ของ intent/profile ได้ แต่ยังต้องรวมกับ deterministic result, technical failure, cost และ latency",
+    "doesNotAuthorize": ["RC-11 supported", "production routing change", "provider call", "AWS change", "database ingest"]
+  }
+}

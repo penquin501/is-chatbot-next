@@ -1,0 +1,563 @@
+{
+  "schemaVersion": "wp5-phase-c-manifest-v1",
+  "runnerVersion": "wp5-phase-c-runner-v1",
+  "experimentId": "wp5-c-personalization-comparison-v1",
+  "personalizationContractVersion": "wp5-phase-c-personalization-contract-v1",
+  "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "executionMode": "dry-run",
+  "plannedConversations": 24,
+  "plannedCalls": 24,
+  "parameters": {
+    "timeoutMs": 120000,
+    "technicalRetryLimit": 1,
+    "qualityRetryLimit": 0,
+    "hardLimitThb": 600
+  },
+  "storesContentInSupabase": false,
+  "schedule": [
+    {
+      "runId": "wp5-c-sp-h-01-no-personalization",
+      "profileId": "SP-H-01",
+      "conditionId": "no-personalization",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-01",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-01:v1",
+      "candidateIds": [
+        "wp5-c-SP-H-01-1",
+        "wp5-c-SP-H-01-2",
+        "wp5-c-SP-H-01-3"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 1,
+      "callId": "wp5-c-sp-h-01-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-H-01.json",
+      "userMessageCount": 2
+    },
+    {
+      "runId": "wp5-c-sp-h-01-current-profile",
+      "profileId": "SP-H-01",
+      "conditionId": "current-profile",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-01",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-01:v1",
+      "candidateIds": [
+        "wp5-c-SP-H-01-1",
+        "wp5-c-SP-H-01-2",
+        "wp5-c-SP-H-01-3"
+      ],
+      "availableProfileSignals": [
+        "bodyType=sedan",
+        "budgetMax=600000"
+      ],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 2,
+      "callId": "wp5-c-sp-h-01-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-H-01.json",
+      "userMessageCount": 2
+    },
+    {
+      "runId": "wp5-c-sp-h-01-profile-and-memory",
+      "profileId": "SP-H-01",
+      "conditionId": "profile-and-memory",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-01",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-01:v1",
+      "candidateIds": [
+        "wp5-c-SP-H-01-1",
+        "wp5-c-SP-H-01-2",
+        "wp5-c-SP-H-01-3"
+      ],
+      "availableProfileSignals": [
+        "bodyType=sedan",
+        "budgetMax=600000"
+      ],
+      "availableMemorySignals": [
+        "previous_result_set"
+      ],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 3,
+      "callId": "wp5-c-sp-h-01-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-H-01.json",
+      "userMessageCount": 2
+    },
+    {
+      "runId": "wp5-c-sp-h-02-no-personalization",
+      "profileId": "SP-H-02",
+      "conditionId": "no-personalization",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-02",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-02:v1",
+      "candidateIds": [
+        "wp5-c-SP-H-02-1",
+        "wp5-c-SP-H-02-2",
+        "wp5-c-SP-H-02-3"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 4,
+      "callId": "wp5-c-sp-h-02-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-H-02.json",
+      "userMessageCount": 3
+    },
+    {
+      "runId": "wp5-c-sp-h-02-current-profile",
+      "profileId": "SP-H-02",
+      "conditionId": "current-profile",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-02",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-02:v1",
+      "candidateIds": [
+        "wp5-c-SP-H-02-1",
+        "wp5-c-SP-H-02-2",
+        "wp5-c-SP-H-02-3"
+      ],
+      "availableProfileSignals": [
+        "budgetMax=600000"
+      ],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 5,
+      "callId": "wp5-c-sp-h-02-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-H-02.json",
+      "userMessageCount": 3
+    },
+    {
+      "runId": "wp5-c-sp-h-02-profile-and-memory",
+      "profileId": "SP-H-02",
+      "conditionId": "profile-and-memory",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-02",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-02:v1",
+      "candidateIds": [
+        "wp5-c-SP-H-02-1",
+        "wp5-c-SP-H-02-2",
+        "wp5-c-SP-H-02-3"
+      ],
+      "availableProfileSignals": [
+        "budgetMax=600000"
+      ],
+      "availableMemorySignals": [
+        "numeric_clarification_requested"
+      ],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 6,
+      "callId": "wp5-c-sp-h-02-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-H-02.json",
+      "userMessageCount": 3
+    },
+    {
+      "runId": "wp5-c-sp-h-03-no-personalization",
+      "profileId": "SP-H-03",
+      "conditionId": "no-personalization",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-03",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-03:v1",
+      "candidateIds": [
+        "wp5-c-SP-H-03-1",
+        "wp5-c-SP-H-03-2",
+        "wp5-c-SP-H-03-3"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 7,
+      "callId": "wp5-c-sp-h-03-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-H-03.json",
+      "userMessageCount": 2
+    },
+    {
+      "runId": "wp5-c-sp-h-03-current-profile",
+      "profileId": "SP-H-03",
+      "conditionId": "current-profile",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-03",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-03:v1",
+      "candidateIds": [
+        "wp5-c-SP-H-03-1",
+        "wp5-c-SP-H-03-2",
+        "wp5-c-SP-H-03-3"
+      ],
+      "availableProfileSignals": [
+        "brand=honda",
+        "bodyType=sedan",
+        "budgetMax=600000"
+      ],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 8,
+      "callId": "wp5-c-sp-h-03-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-H-03.json",
+      "userMessageCount": 2
+    },
+    {
+      "runId": "wp5-c-sp-h-03-profile-and-memory",
+      "profileId": "SP-H-03",
+      "conditionId": "profile-and-memory",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-03",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-03:v1",
+      "candidateIds": [
+        "wp5-c-SP-H-03-1",
+        "wp5-c-SP-H-03-2",
+        "wp5-c-SP-H-03-3"
+      ],
+      "availableProfileSignals": [
+        "brand=honda",
+        "bodyType=sedan",
+        "budgetMax=600000"
+      ],
+      "availableMemorySignals": [
+        "previous_honda_result_set"
+      ],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 9,
+      "callId": "wp5-c-sp-h-03-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-H-03.json",
+      "userMessageCount": 2
+    },
+    {
+      "runId": "wp5-c-sp-h-04-no-personalization",
+      "profileId": "SP-H-04",
+      "conditionId": "no-personalization",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-04",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-04:v1",
+      "candidateIds": [
+        "wp5-c-SP-H-04-1",
+        "wp5-c-SP-H-04-2",
+        "wp5-c-SP-H-04-3"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 10,
+      "callId": "wp5-c-sp-h-04-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-H-04.json",
+      "userMessageCount": 2
+    },
+    {
+      "runId": "wp5-c-sp-h-04-current-profile",
+      "profileId": "SP-H-04",
+      "conditionId": "current-profile",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-04",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-04:v1",
+      "candidateIds": [
+        "wp5-c-SP-H-04-1",
+        "wp5-c-SP-H-04-2",
+        "wp5-c-SP-H-04-3"
+      ],
+      "availableProfileSignals": [
+        "price=mileage"
+      ],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 11,
+      "callId": "wp5-c-sp-h-04-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-H-04.json",
+      "userMessageCount": 2
+    },
+    {
+      "runId": "wp5-c-sp-h-04-profile-and-memory",
+      "profileId": "SP-H-04",
+      "conditionId": "profile-and-memory",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-H-04",
+      "candidateExposureKey": "wp5-c-candidates:SP-H-04:v1",
+      "candidateIds": [
+        "wp5-c-SP-H-04-1",
+        "wp5-c-SP-H-04-2",
+        "wp5-c-SP-H-04-3"
+      ],
+      "availableProfileSignals": [
+        "price=mileage"
+      ],
+      "availableMemorySignals": [
+        "previous_ranking_snapshot"
+      ],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 12,
+      "callId": "wp5-c-sp-h-04-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-H-04.json",
+      "userMessageCount": 2
+    },
+    {
+      "runId": "wp5-c-sp-r-01-no-personalization",
+      "profileId": "SP-R-01",
+      "conditionId": "no-personalization",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-01",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-01:v1",
+      "candidateIds": [
+        "wp5-c-SP-R-01-1",
+        "wp5-c-SP-R-01-2",
+        "wp5-c-SP-R-01-3"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 13,
+      "callId": "wp5-c-sp-r-01-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-R-01.json",
+      "userMessageCount": 1
+    },
+    {
+      "runId": "wp5-c-sp-r-01-current-profile",
+      "profileId": "SP-R-01",
+      "conditionId": "current-profile",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-01",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-01:v1",
+      "candidateIds": [
+        "wp5-c-SP-R-01-1",
+        "wp5-c-SP-R-01-2",
+        "wp5-c-SP-R-01-3"
+      ],
+      "availableProfileSignals": [
+        "brand=toyota",
+        "bodyType=sedan",
+        "budgetMax=600000",
+        "mileageMax=40000"
+      ],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 14,
+      "callId": "wp5-c-sp-r-01-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-R-01.json",
+      "userMessageCount": 1
+    },
+    {
+      "runId": "wp5-c-sp-r-01-profile-and-memory",
+      "profileId": "SP-R-01",
+      "conditionId": "profile-and-memory",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-01",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-01:v1",
+      "candidateIds": [
+        "wp5-c-SP-R-01-1",
+        "wp5-c-SP-R-01-2",
+        "wp5-c-SP-R-01-3"
+      ],
+      "availableProfileSignals": [
+        "brand=toyota",
+        "bodyType=sedan",
+        "budgetMax=600000",
+        "mileageMax=40000"
+      ],
+      "availableMemorySignals": [
+        "active_wishlist"
+      ],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 15,
+      "callId": "wp5-c-sp-r-01-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-R-01.json",
+      "userMessageCount": 1
+    },
+    {
+      "runId": "wp5-c-sp-r-02-no-personalization",
+      "profileId": "SP-R-02",
+      "conditionId": "no-personalization",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-02",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-02:v1",
+      "candidateIds": [
+        "wp5-c-SP-R-02-1",
+        "wp5-c-SP-R-02-2",
+        "wp5-c-SP-R-02-3"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 16,
+      "callId": "wp5-c-sp-r-02-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-R-02.json",
+      "userMessageCount": 1
+    },
+    {
+      "runId": "wp5-c-sp-r-02-current-profile",
+      "profileId": "SP-R-02",
+      "conditionId": "current-profile",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-02",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-02:v1",
+      "candidateIds": [
+        "wp5-c-SP-R-02-1",
+        "wp5-c-SP-R-02-2",
+        "wp5-c-SP-R-02-3"
+      ],
+      "availableProfileSignals": [
+        "existing_confirmed_profile"
+      ],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 17,
+      "callId": "wp5-c-sp-r-02-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-R-02.json",
+      "userMessageCount": 1
+    },
+    {
+      "runId": "wp5-c-sp-r-02-profile-and-memory",
+      "profileId": "SP-R-02",
+      "conditionId": "profile-and-memory",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-02",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-02:v1",
+      "candidateIds": [
+        "wp5-c-SP-R-02-1",
+        "wp5-c-SP-R-02-2",
+        "wp5-c-SP-R-02-3"
+      ],
+      "availableProfileSignals": [
+        "existing_confirmed_profile"
+      ],
+      "availableMemorySignals": [
+        "active_wishlist_common_traits"
+      ],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 18,
+      "callId": "wp5-c-sp-r-02-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-R-02.json",
+      "userMessageCount": 1
+    },
+    {
+      "runId": "wp5-c-sp-r-03-no-personalization",
+      "profileId": "SP-R-03",
+      "conditionId": "no-personalization",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-03",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-03:v1",
+      "candidateIds": [
+        "wp5-c-SP-R-03-1",
+        "wp5-c-SP-R-03-2",
+        "wp5-c-SP-R-03-3"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 19,
+      "callId": "wp5-c-sp-r-03-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-R-03.json",
+      "userMessageCount": 1
+    },
+    {
+      "runId": "wp5-c-sp-r-03-current-profile",
+      "profileId": "SP-R-03",
+      "conditionId": "current-profile",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-03",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-03:v1",
+      "candidateIds": [
+        "wp5-c-SP-R-03-1",
+        "wp5-c-SP-R-03-2",
+        "wp5-c-SP-R-03-3"
+      ],
+      "availableProfileSignals": [
+        "existing_confirmed_profile"
+      ],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 20,
+      "callId": "wp5-c-sp-r-03-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-R-03.json",
+      "userMessageCount": 1
+    },
+    {
+      "runId": "wp5-c-sp-r-03-profile-and-memory",
+      "profileId": "SP-R-03",
+      "conditionId": "profile-and-memory",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-03",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-03:v1",
+      "candidateIds": [
+        "wp5-c-SP-R-03-1",
+        "wp5-c-SP-R-03-2",
+        "wp5-c-SP-R-03-3"
+      ],
+      "availableProfileSignals": [
+        "existing_confirmed_profile"
+      ],
+      "availableMemorySignals": [
+        "active_booking",
+        "active_wishlist"
+      ],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 21,
+      "callId": "wp5-c-sp-r-03-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-R-03.json",
+      "userMessageCount": 1
+    },
+    {
+      "runId": "wp5-c-sp-r-04-no-personalization",
+      "profileId": "SP-R-04",
+      "conditionId": "no-personalization",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-04",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-04:v1",
+      "candidateIds": [
+        "wp5-c-SP-R-04-1",
+        "wp5-c-SP-R-04-2",
+        "wp5-c-SP-R-04-3"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 22,
+      "callId": "wp5-c-sp-r-04-no-personalization__01__personalization",
+      "checkpointFile": "no-personalization__SP-R-04.json",
+      "userMessageCount": 1
+    },
+    {
+      "runId": "wp5-c-sp-r-04-current-profile",
+      "profileId": "SP-R-04",
+      "conditionId": "current-profile",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-04",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-04:v1",
+      "candidateIds": [
+        "wp5-c-SP-R-04-1",
+        "wp5-c-SP-R-04-2",
+        "wp5-c-SP-R-04-3"
+      ],
+      "availableProfileSignals": [
+        "previous_family_profile"
+      ],
+      "availableMemorySignals": [],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 23,
+      "callId": "wp5-c-sp-r-04-current-profile__01__personalization",
+      "checkpointFile": "current-profile__SP-R-04.json",
+      "userMessageCount": 1
+    },
+    {
+      "runId": "wp5-c-sp-r-04-profile-and-memory",
+      "profileId": "SP-R-04",
+      "conditionId": "profile-and-memory",
+      "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-04",
+      "candidateExposureKey": "wp5-c-candidates:SP-R-04:v1",
+      "candidateIds": [
+        "wp5-c-SP-R-04-1",
+        "wp5-c-SP-R-04-2",
+        "wp5-c-SP-R-04-3"
+      ],
+      "availableProfileSignals": [
+        "previous_family_profile"
+      ],
+      "availableMemorySignals": [
+        "historical_evidence_only"
+      ],
+      "provider": "openai",
+      "model": "gpt-5.6-luna",
+      "order": 24,
+      "callId": "wp5-c-sp-r-04-profile-and-memory__01__personalization",
+      "checkpointFile": "profile-and-memory__SP-R-04.json",
+      "userMessageCount": 1
+    }
+  ],
+  "createdAt": "2026-07-29T15:03:44.327Z"
+}

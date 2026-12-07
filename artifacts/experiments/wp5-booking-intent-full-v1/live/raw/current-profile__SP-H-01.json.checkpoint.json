@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-full-runner-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-h-01-current-profile",
+  "callId": "wp5-booking-intent-full-v1-sp-h-01-current-profile__01",
+  "profileId": "SP-H-01",
+  "conditionId": "current-profile",
+  "exposureId": "wp5-real-exposure-sp-h-01-2026-07-30T14:29:20.228Z",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "proposal": {
+      "contractVersion": "wp5-booking-intent-contract-v1",
+      "profileId": "SP-H-01",
+      "conditionId": "current-profile",
+      "exposureId": "wp5-real-exposure-sp-h-01-2026-07-30T14:29:20.228Z",
+      "decisions": [
+        {
+          "vehicleId": "667ba6298b692aae5a0ea8a6",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_brand",
+            "must_have_bodyType",
+            "price",
+            "mileage",
+            "rank_1",
+            "filter_status_eligible",
+            "title_TOYOTA YARIS ATIV"
+          ],
+          "rationale": "ผ่านเงื่อนไขงบ แบรนด์ และประเภทรถ ข้อมูลราคาและเลขไมล์เป็นที่ทราบ และอยู่ในอันดับ 1 แต่ยังไม่มีหลักฐานเจตนาจอง"
+        },
+        {
+          "vehicleId": "6679177032870254da047a24",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_brand",
+            "must_have_bodyType",
+            "price",
+            "mileage",
+            "rank_2",
+            "filter_status_eligible",
+            "title_TOYOTA VELOZ"
+          ],
+          "rationale": "ผ่านเงื่อนไขงบ แบรนด์ และประเภทรถ ข้อมูลราคาและเลขไมล์เป็นที่ทราบ แต่ยังไม่มีหลักฐานเจตนาจอง"
+        },
+        {
+          "vehicleId": "667fae5f5ca66a122b0d1823",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_brand",
+            "must_have_bodyType",
+            "price",
+            "mileage",
+            "rank_3",
+            "filter_status_eligible",
+            "title_TOYOTA YARIS 1.2 SPORT"
+          ],
+          "rationale": "ผ่านเงื่อนไขงบ แบรนด์ และประเภทรถ ข้อมูลราคาและเลขไมล์เป็นที่ทราบ แต่ยังไม่มีหลักฐานเจตนาจอง"
+        }
+      ]
+    },
+    "policy": {
+      "policyVersion": "wp5-booking-intent-policy-v1",
+      "accepted": true,
+      "issues": []
+    }
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T15:02:31.697Z",
+  "updatedAt": "2026-07-30T15:32:08.119Z"
+}

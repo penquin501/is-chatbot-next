@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "wp5-phase-b-checkpoint-v2",
+  "runnerVersion": "wp5-phase-b-runner-v2",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "profileId": "SP-C-02",
+  "conditionId": "single",
+  "runId": "wp5-b-sp-c-02-single",
+  "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-C-02",
+  "status": "completed",
+  "calls": [
+    {
+      "callId": "wp5-b-sp-c-02-single__01__generalist",
+      "role": "generalist",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "completed",
+        "thaiResponse": "เมื่อยึดเงื่อนไขเดิมอย่างเคร่งครัด รถ Toyota Yaris Ativ เป็นตัวเลือกเดียวที่ตรงทั้งปี 2022 ขึ้นไปและราคาไม่เกิน 400,000 บาท อีกทั้งมีเลขไมล์ต่ำที่สุดในสามคันตามข้อมูลที่ให้มา แต่ยังขาดประวัติการตรวจสภาพจึงควรตรวจสอบก่อนตัดสินใจ ส่วน Honda City S มีปีตรงตามเงื่อนไขแต่ราคาเกินงบ 29,000 บาท และมีเลขไมล์สูงกว่า Toyota Yaris Ativ ขณะที่ Toyota Vios อยู่ในงบแต่ปี 2021 ไม่ตรงเงื่อนไข และมีเลขไมล์สูงกว่า Toyota Yaris Ativ การเปรียบเทียบนี้ไม่ได้เสนอให้ผ่อนปรนงบหรือปีรถแทนผู้ใช้",
+        "concernsAddressed": [
+          "ความสอดคล้องกับปีรถขั้นต่ำ 2022",
+          "ความสอดคล้องกับงบไม่เกิน 400,000 บาท",
+          "เปรียบเทียบเลขไมล์ระหว่างตัวเลือก",
+          "ผลกระทบของประวัติการตรวจสภาพและประวัติการเข้ารับบริการที่ยังขาด"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "price",
+            "value": 399000
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "mileageKm",
+            "value": 26838
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "price",
+            "value": 429000
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "year",
+            "value": 2022
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "mileageKm",
+            "value": 39500
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "price",
+            "value": 379000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "mileageKm",
+            "value": 47000
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-budget-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "Toyota Yaris Ativ ตรงตามเงื่อนไขปีและงบที่ระบุ และมีเลขไมล์ต่ำกว่าอีกสองตัวเลือกตามข้อมูลชุดนี้",
+          "Honda City S ตรงตามเงื่อนไขปี แต่ราคา 429,000 บาทสูงกว่างบที่กำหนด 29,000 บาท และมีเลขไมล์มากกว่า Toyota Yaris Ativ",
+          "Toyota Vios อยู่ในงบ แต่ปี 2021 ต่ำกว่าเกณฑ์ขั้นต่ำปี 2022 และมีเลขไมล์มากกว่า Toyota Yaris Ativ",
+          "คำว่าเลขไมล์ต่ำยังไม่มีเกณฑ์ตัวเลขที่กำหนด จึงสรุปได้เพียงการเปรียบเทียบระหว่างคันที่ให้มา ไม่สามารถยืนยันว่าเลขไมล์ของคันใดต่ำตามเกณฑ์ภายนอกได้",
+          "Toyota Yaris Ativ ยังขาด inspection_history และ Toyota Vios ยังขาดทั้ง inspection_history กับ service_history จึงยังประเมินสภาพและความเสี่ยงด้านการบำรุงรักษาได้ไม่ครบ",
+          "Honda City S ยังขาด service_history จึงยังยืนยันประวัติการดูแลรักษาไม่ได้"
+        ],
+        "missingData": [
+          "pb-budget-1.inspection_history",
+          "pb-budget-2.service_history",
+          "pb-budget-3.inspection_history",
+          "pb-budget-3.service_history"
+        ],
+        "nextStep": "ขอและตรวจสอบประวัติการตรวจสภาพหรือประวัติการเข้ารับบริการของแต่ละคัน โดยเฉพาะคันที่ตรงเงื่อนไขปีและงบ จากนั้นตรวจสภาพรถจริงและยืนยันว่าไม่มีเงื่อนไขสำคัญอื่นที่ยังไม่ได้ระบุ",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:09:17.920Z",
+      "completedAt": "2026-07-29T14:09:27.294Z"
+    }
+  ],
+  "createdAt": "2026-07-29T14:09:17.885Z",
+  "updatedAt": "2026-07-29T14:09:27.296Z"
+}

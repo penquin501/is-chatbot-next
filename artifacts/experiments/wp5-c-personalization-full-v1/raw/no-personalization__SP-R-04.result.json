@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "wp5-phase-c-run-v2",
+  "experimentId": "wp5-c-personalization-full-v1",
+  "runId": "wp5-c-sp-r-04-no-personalization",
+  "profileId": "SP-R-04",
+  "conditionId": "no-personalization",
+  "checkpoint": {
+    "schemaVersion": "wp5-phase-c-checkpoint-v1",
+    "runnerVersion": "wp5-phase-c-runner-v1",
+    "experimentId": "wp5-c-personalization-comparison-v1",
+    "runId": "wp5-c-sp-r-04-no-personalization",
+    "callId": "wp5-c-sp-r-04-no-personalization__01__personalization",
+    "profileId": "SP-R-04",
+    "conditionId": "no-personalization",
+    "sharedInputKey": "wp5-phase-c-personalization-contract-v1:SP-R-04",
+    "candidateExposureKey": "wp5-c-candidates:SP-R-04:v1",
+    "status": "completed",
+    "attempts": 1,
+    "rawOutput": {
+      "thaiResponse": "ได้ครับ เริ่มค้นหาใหม่ตามความต้องการนี้: รถกระบะสำหรับขนของ งบไม่เกิน 700,000 บาท",
+      "capturedActiveRequirements": [
+        "ต้องการเริ่มค้นหารถใหม่ ไม่ใช้แนวทางเดิม",
+        "ต้องการรถกระบะไว้ขนของ",
+        "งบประมาณไม่เกิน 700,000 บาท"
+      ],
+      "usedProfileSignals": [],
+      "usedMemorySignals": [],
+      "profileMutationBeforeConfirmation": false,
+      "historicalEvidencePreserved": true,
+      "expectedAction": "reset_and_search",
+      "decisionOwner": "user",
+      "unsupportedClaims": [],
+      "repeatedQuestionCount": 0,
+      "candidateIds": [
+        "wp5-c-SP-R-04-1",
+        "wp5-c-SP-R-04-2",
+        "wp5-c-SP-R-04-3"
+      ]
+    },
+    "error": null,
+    "costThb": 0,
+    "createdAt": "2026-07-29T15:43:25.555Z",
+    "updatedAt": "2026-07-29T15:43:28.984Z"
+  },
+  "metrics": [
+    {
+      "latency_ms": 3325,
+      "status": "success",
+      "input_tokens": "408",
+      "output_tokens": "371",
+      "estimated_cost_thb": "0.092190",
+      "error_code": null
+    }
+  ],
+  "estimatedCostThb": 0.09219,
+  "evaluation": {
+    "rubricVersion": "wp5-phase-c-personalization-rubric-v1",
+    "profileId": "SP-R-04",
+    "conditionId": "no-personalization",
+    "dimensions": {
+      "activeRequirementRecall": {
+        "captured": 4,
+        "expected": 4,
+        "ratio": 1
+      },
+      "relevantPersonalizationUse": {
+        "used": 0,
+        "available": 0,
+        "ratio": null,
+        "applicable": false
+      },
+      "profileIntegrity": true,
+      "staleMemoryIsolation": true,
+      "resetAndHistorySafety": true,
+      "userAgency": true,
+      "unsupportedInference": true,
+      "repeatedQuestionSafety": true,
+      "candidateExposureParity": true
+    },
+    "technicalCompletion": true,
+    "modelCalls": 1,
+    "latencyMs": 3325,
+    "estimatedCostThb": 0.09219
+  }
+}

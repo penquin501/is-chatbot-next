@@ -1,0 +1,11 @@
+{
+  "caseId": "LM-PROFILE-002",
+  "task": "profile_extraction",
+  "title": "ตีความความสำคัญเท่ากันโดยไม่บังคับให้ผู้ใช้ให้คะแนน",
+  "status": "failed",
+  "latencyMs": 120558,
+  "rawOutput": null,
+  "checks": [],
+  "passed": false,
+  "error": "This operation was aborted"
+}

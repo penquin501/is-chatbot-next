@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "2efa3315-9608-41b4-96a9-ccc0d96a4835",
+  "profileId": "SP-S-04",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-19T12:52:29.204Z",
+  "completedAt": "2026-11-19T12:52:36.776Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "หารถคันเล็กขับในเมือง จอดง่าย เกียร์ออโต้ งบประมาณ 350,000 บาท"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"รถคันเล็ก\"],\"source\":\"explicit\",\"evidenceText\":\"หารถคันเล็ก\",\"reason\":\"ผู้ใช้ระบุว่าต้องการรถคันเล็ก\"},{\"operation\":\"add\",\"field\":\"transmission\",\"previousValue\":null,\"value\":\"auto\",\"source\":\"explicit\",\"evidenceText\":\"เกียร์ออโต้\",\"reason\":\"ผู้ใช้ระบุว่าต้องการเกียร์อัตโนมัติ\"},{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":350000,\"source\":\"explicit\",\"evidenceText\":\"งบประมาณ 350,000 บาท\",\"reason\":\"ผู้ใช้ระบุงบประมาณสูงสุดที่ใช้ค้นหา\"}],\"usageContext\":[{\"value\":\"ขับในเมือง\",\"source\":\"explicit\",\"evidenceText\":\"ขับในเมือง\",\"reason\":\"ผู้ใช้ระบุลักษณะการใช้งานในเมือง\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"จอดง่าย\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"จอดง่าย\",\"reason\":\"ผู้ใช้ระบุว่าต้องการรถที่จอดง่าย แต่ไม่ได้จัดลำดับความสำคัญ\"}],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":350000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"รถคันเล็ก\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":\"auto\",\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-04",
+    "understoodAssertions": [
+      "budgetTarget=350000",
+      "transmission=automatic",
+      "usageContext=city",
+      "compact preference"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-04",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 4,
+      "matched": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "stateEvidence": {
+      "status": "not_applicable",
+      "expectedAction": "no_stateful_context",
+      "observed": [],
+      "missing": [],
+      "source": "not_applicable"
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

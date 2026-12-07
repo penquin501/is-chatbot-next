@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-H-03",
+  "turnIndex": 2,
+  "input": "เปลี่ยนเป็น Toyota ดีกว่า ไม่เอา Honda แล้ว",
+  "expected": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

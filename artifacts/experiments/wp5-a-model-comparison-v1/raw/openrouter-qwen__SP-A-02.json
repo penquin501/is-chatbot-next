@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "13413219-78fb-4822-a53e-d1c3a83962eb",
+  "profileId": "SP-A-02",
+  "conditionId": "openrouter-qwen",
+  "provider": "openrouter",
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "startedAt": "2026-07-29T12:46:55.687Z",
+  "completedAt": "2026-07-29T12:47:13.780Z",
+  "technicalAttempt": 1,
+  "status": "success",
+  "turns": [
+    {
+      "role": "user",
+      "content": "อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย"
+    },
+    {
+      "role": "assistant",
+      "content": "เข้าใจครับ แบบราคาประหยัดแต่สภาพยังดีอยู่ งบประมาณที่น้องคิดไว้ประมาณเท่าไหร่ครับ เดี๋ยวพี่ปอนด์ช่วยดูให้ว่ามีรุ่นไหนเข้าเป้าบ้าง"
+    }
+  ],
+  "rawExtractionResponse": "{\n  \"conversationAction\": \"provide_info\",\n  \"changes\": [\n    {\n      \"operation\": \"add\",\n      \"field\": \"preferences\",\n      \"value\": [\n        {\n          \"factor\": \"ราคา\",\n          \"importance\": \"primary\",\n          \"rawWeight\": 0.7,\n          \"source\": \"explicit\",\n          \"evidenceText\": \"รถถูก ๆ\",\n          \"reason\": \"ภาษา 'รถถูก ๆ' บ่งบอกความต้องการในราคาที่ต่ำ ซึ่งเป็นปัจจัยสำคัญ\"\n        },\n        {\n          \"factor\": \"ปีของรถ\",\n          \"importance\": \"secondary\",\n          \"rawWeight\": 0.3,\n          \"source\": \"explicit\",\n          \"evidenceText\": \"ใหม่หน่อย\",\n          \"reason\": \"ภาษา 'ใหม่หน่อย' บ่งบอกความต้องการรถรุ่นใหม่ในระดับทุติยภูมิ\"\n        }\n      ],\n      \"previousValue\": null,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย\",\n      \"reason\": \"ผู้ใช้กล่าวถึง 'รถถูก ๆ' และ 'ใหม่หน่อย' ซึ่งบ่งบอกความชอบในราคาต่ำและรถรุ่นใหม่\"\n    }\n  ],\n  \"usageContext\": [],\n  \"concerns\": [],\n  \"mustHave\": [],\n  \"preferences\": [\n    {\n      \"factor\": \"ราคา\",\n      \"importance\": \"primary\",\n      \"rawWeight\": 0.7,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"รถถูก ๆ\",\n      \"reason\": \"ผู้ใช้ต้องการรถราคาถูก\"\n    },\n    {\n      \"factor\": \"ปีของรถ\",\n      \"importance\": \"secondary\",\n      \"rawWeight\": 0.3,\n      \"source\": \"explicit\",\n      \"evidenceText\": \"ใหม่หน่อย\",\n      \"reason\": \"ผู้ใช้ต้องการรถที่ไม่เก่าเกินไป\"\n    }\n  ],\n  \"importanceResolution\": \"ranked\",\n  \"importanceRelation\": {\n    \"type\": \"relative\",\n    \"emphasizedFactors\": [\n      \"ราคา\"\n    ],\n    \"deemphasizedFactors\": [\n      \"ปีของรถ\"\n    ],\n    \"complete\": true,\n    \"evidenceText\": \"อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย\",\n    \"reason\": \"ผู้ใช้เริ่มต้นด้วย 'รถถูก ๆ' แล้วตามด้วย 'ใหม่หน่อย' แสดงลำดับความสำคัญ\"\n  },\n  \"skippedQuestionKey\": null,\n  \"longTermPreferenceAction\": null,\n  \"legacyCriteria\": {\n    \"budgetMin\": null,\n    \"budgetMax\": null,\n    \"preferredBrands\": [],\n    \"avoidBrands\": [],\n    \"preferredBodyTypes\": [],\n    \"yearMin\": null,\n    \"yearMax\": null,\n    \"transmission\": null,\n    \"maxMileage\": null\n  }\n}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-A-02",
+    "understoodAssertions": [
+      "budget unresolved",
+      "vehicle age preference unresolved"
+    ],
+    "clarification": {
+      "asked": true,
+      "count": 1,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-A-02",
+    "fieldUnderstanding": {
+      "expected": 2,
+      "understood": 2,
+      "matched": 2,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missing": [],
+      "unsupported": []
+    },
+    "requirementCompleteness": {
+      "captured": 2,
+      "expected": 2,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 0,
+      "assertions": [],
+      "pass": true
+    },
+    "clarificationQuality": {
+      "expected": true,
+      "asked": true,
+      "count": 1,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": true,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": true,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": true
+  }
+}

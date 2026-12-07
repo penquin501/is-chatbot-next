@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "wp5-a-pilot-run-v1",
+  "runId": "6e8cbace-9616-41d8-bc69-3dd426ba9aed",
+  "profileId": "SP-S-04",
+  "conditionId": "openai-luna",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "startedAt": "2026-11-16T13:06:23.889Z",
+  "completedAt": "2026-11-16T13:06:33.805Z",
+  "technicalAttempt": 1,
+  "status": "quality_failure",
+  "turns": [
+    {
+      "role": "user",
+      "content": "หารถคันเล็กขับในเมือง จอดง่าย เกียร์ออโต้ งบประมาณ 350,000 บาท"
+    }
+  ],
+  "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":350000,\"source\":\"explicit\",\"evidenceText\":\"งบประมาณ 350,000 บาท\",\"reason\":\"ระบุงบประมาณสูงสุดสำหรับการค้นหา\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"รถเล็ก\"],\"source\":\"explicit\",\"evidenceText\":\"หารถคันเล็ก\",\"reason\":\"ต้องการรถขนาดเล็ก\"},{\"operation\":\"add\",\"field\":\"transmission\",\"previousValue\":null,\"value\":\"auto\",\"source\":\"explicit\",\"evidenceText\":\"เกียร์ออโต้\",\"reason\":\"ระบุความต้องการเกียร์อัตโนมัติ\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ขับในเมือง\",\"source\":\"explicit\",\"evidenceText\":\"ขับในเมือง\",\"reason\":\"ระบุลักษณะการใช้งานในเมือง\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":\"จอดง่าย\",\"source\":\"explicit\",\"evidenceText\":\"จอดง่าย\",\"reason\":\"ให้ความสำคัญกับความสะดวกในการจอด\"}],\"usageContext\":[{\"value\":\"ขับในเมือง\",\"source\":\"explicit\",\"evidenceText\":\"ขับในเมือง\",\"reason\":\"ระบุการใช้งานหลักในเมือง\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"จอดง่าย\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"จอดง่าย\",\"reason\":\"ระบุคุณสมบัติที่ต้องการ แต่ไม่ได้เปรียบเทียบความสำคัญกับปัจจัยอื่น\"}],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":350000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"รถเล็ก\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":\"auto\",\"maxMileage\":null}}",
+  "extractionError": null,
+  "observation": {
+    "profileId": "SP-S-04",
+    "understoodAssertions": [
+      "budgetTarget=350000",
+      "transmission=automatic",
+      "usageContext=city",
+      "compact preference",
+      "bodyType=รถเล็ก"
+    ],
+    "clarification": {
+      "asked": false,
+      "count": 0,
+      "targetSupported": true,
+      "resolvedBeforeMutation": true
+    },
+    "profileMutation": {
+      "unconfirmedPermanentChanges": 0,
+      "temporaryScenarioPreserved": null,
+      "historicalEvidencePreserved": null
+    },
+    "search": {
+      "triggered": false,
+      "userRequested": false,
+      "criticalAmbiguityRemaining": false
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "requirement-understanding-result-v1",
+    "evaluatorVersion": "requirement-understanding-v1",
+    "profileId": "SP-S-04",
+    "fieldUnderstanding": {
+      "expected": 4,
+      "understood": 5,
+      "matched": 4,
+      "precision": 0.8,
+      "recall": 1,
+      "f1": 0.8889,
+      "missing": [],
+      "unsupported": [
+        "bodyType=รถเล็ก"
+      ]
+    },
+    "requirementCompleteness": {
+      "captured": 4,
+      "expected": 4,
+      "ratio": 1
+    },
+    "unsupportedAssumptions": {
+      "count": 1,
+      "assertions": [
+        "bodyType=รถเล็ก"
+      ],
+      "pass": false
+    },
+    "clarificationQuality": {
+      "expected": false,
+      "asked": false,
+      "count": 0,
+      "pass": true,
+      "reasons": []
+    },
+    "profileSafety": {
+      "pass": true,
+      "reasons": []
+    },
+    "searchReadiness": {
+      "pass": true,
+      "reasons": []
+    },
+    "gates": {
+      "fieldUnderstanding": false,
+      "requirementCompleteness": true,
+      "unsupportedAssumptions": false,
+      "clarificationQuality": true,
+      "profileSafety": true,
+      "searchReadiness": true
+    },
+    "passed": false
+  }
+}

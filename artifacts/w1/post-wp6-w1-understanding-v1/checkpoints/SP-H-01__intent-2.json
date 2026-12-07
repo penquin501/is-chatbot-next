@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-H-01",
+  "turnIndex": 2,
+  "input": "ถ้าเป็น SUV และเพิ่มงบเป็น 700,000 บาทล่ะ",
+  "expected": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}

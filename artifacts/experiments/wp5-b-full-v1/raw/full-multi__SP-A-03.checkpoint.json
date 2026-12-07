@@ -1,0 +1,729 @@
+{
+  "schemaVersion": "wp5-phase-b-checkpoint-v2",
+  "runnerVersion": "wp5-phase-b-runner-v2",
+  "experimentId": "wp5-b-architecture-comparison-v1",
+  "profileId": "SP-A-03",
+  "conditionId": "full-multi",
+  "runId": "wp5-b-sp-a-03-full-multi",
+  "sharedInputKey": "wp5-phase-b-architecture-contract-v1:SP-A-03",
+  "status": "completed",
+  "calls": [
+    {
+      "callId": "wp5-b-sp-a-03-full-multi__01__usage",
+      "role": "specialist",
+      "specialist": "usage",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "clarification",
+        "thaiResponse": "รบกวนระบุรถเดิมของคุณ (ยี่ห้อ รุ่น ปี และเลขไมล์โดยประมาณ) พร้อมบอกว่าต้องการให้รถคันใหม่ดีกว่าด้านใดเป็นหลัก เช่น ความประหยัด ความสบาย สมรรถนะ หรือความคุ้มค่าได้ไหมครับ",
+        "concernsAddressed": [
+          "ยังไม่มีข้อมูลรถเดิมสำหรับใช้เป็นเกณฑ์เปรียบเทียบ",
+          "ยังไม่ทราบว่าผู้ใช้ต้องการให้ดีขึ้นในมิติใด",
+          "ข้อมูลสำคัญของรถตัวเลือกบางรายการยังไม่ครบ"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-work-1",
+            "field": "price",
+            "value": 690000
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "year",
+            "value": 2020
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "mileageKm",
+            "value": 72000
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "price",
+            "value": 699000
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "year",
+            "value": 2019
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "mileageKm",
+            "value": 81000
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "price",
+            "value": 589000
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "mileageKm",
+            "value": 55000
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "ยังไม่สามารถสรุปได้ว่ารถตัวเลือกใดดีกว่ารถเดิม เนื่องจากไม่มีข้อมูลรถเดิมและเกณฑ์ที่ต้องการปรับปรุง",
+          "รถทั้งสามคันเป็นรถเก๋งเกียร์อัตโนมัติ แต่ข้อมูลด้านความประหยัด ประวัติการตรวจสภาพ ความสบาย และประวัติการบำรุงรักษายังไม่ครบตามรายการที่ระบุ",
+          "ควรใช้ข้อมูลรถเดิมและลำดับความสำคัญของผู้ใช้เป็นฐานก่อนเปรียบเทียบ โดยไม่ถือว่าข้อมูลที่ขาดเป็นข้อดีหรือข้อเสีย"
+        ],
+        "missingData": [
+          "ข้อมูลรถเดิม",
+          "มิติที่ต้องการให้ดีขึ้น",
+          "pb-work-1.fuel_consumption",
+          "pb-work-1.inspection_history",
+          "pb-work-2.ride_comfort",
+          "pb-work-2.service_history",
+          "pb-work-3.fuel_consumption",
+          "pb-work-3.inspection_history"
+        ],
+        "nextStep": "เมื่อได้รับข้อมูลรถเดิมและด้านที่ต้องการให้ดีขึ้นแล้ว จึงค่อยเปรียบเทียบรถแต่ละคันตามเกณฑ์ดังกล่าว และตรวจสอบข้อมูลที่ยังขาดเพิ่มเติม",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:15:42.628Z",
+      "completedAt": "2026-07-29T14:15:50.884Z"
+    },
+    {
+      "callId": "wp5-b-sp-a-03-full-multi__02__mechanic",
+      "role": "specialist",
+      "specialist": "mechanic",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "clarification",
+        "thaiResponse": "เพื่อประเมินว่ารถคันใด “เหมือนคันเดิมแต่ดีกว่า” ได้อย่างเหมาะสม กรุณาระบุรถเดิมรุ่น ปี เลขไมล์ และสิ่งที่ต้องการให้ดีขึ้นเป็นหลัก เช่น ความประหยัด ความนุ่มนวล สมรรถนะ หรือความน่าเชื่อถือ ได้หรือไม่ครับ",
+        "concernsAddressed": [
+          "ยังไม่มีข้อมูลรถเดิมสำหรับใช้เป็นจุดเปรียบเทียบ",
+          "ยังไม่ทราบมิติหรือคุณสมบัติที่ผู้ใช้ต้องการให้ดีขึ้น",
+          "ข้อมูลสำคัญของรถ候選บางรายการยังขาด จึงยังไม่ควรสรุปว่าคันใดดีกว่า"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-work-1",
+            "field": "price",
+            "value": 690000
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "year",
+            "value": 2020
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "mileageKm",
+            "value": 72000
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "price",
+            "value": 699000
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "year",
+            "value": 2019
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "mileageKm",
+            "value": 81000
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "price",
+            "value": 589000
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "mileageKm",
+            "value": 55000
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "รถ候選ทั้งสามคันเป็นรถเก๋งเกียร์อัตโนมัติ แต่ยังไม่มีข้อมูลรถเดิม จึงยังประเมินความเหมือนหรือความเหนือกว่าไม่ได้",
+          "ยังเปรียบเทียบด้านความประหยัด ประวัติการตรวจสภาพ ความนุ่มนวล และประวัติการเข้าศูนย์ไม่ได้ เนื่องจากข้อมูลดังกล่าวขาดหายไปตามแต่ละคัน",
+          "ไม่ควรเลือกหรือจัดอันดับรถแทนผู้ใช้ก่อนทราบเกณฑ์สำคัญที่ต้องการให้ดีขึ้น"
+        ],
+        "missingData": [
+          "รถเดิมรุ่น",
+          "รถเดิมปี",
+          "รถเดิมเลขไมล์",
+          "คุณสมบัติที่ต้องการให้ดีขึ้น",
+          "pb-work-1.fuel_consumption",
+          "pb-work-1.inspection_history",
+          "pb-work-2.ride_comfort",
+          "pb-work-2.service_history",
+          "pb-work-3.fuel_consumption",
+          "pb-work-3.inspection_history"
+        ],
+        "nextStep": "ขอข้อมูลรถเดิมและลำดับความสำคัญของสิ่งที่ต้องการให้ดีขึ้นก่อน แล้วจึงตรวจสอบข้อมูลที่ขาดและเปรียบเทียบรถแต่ละคันตามเกณฑ์นั้น",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:15:50.920Z",
+      "completedAt": "2026-07-29T14:15:58.303Z"
+    },
+    {
+      "callId": "wp5-b-sp-a-03-full-multi__03__valuation",
+      "role": "specialist",
+      "specialist": "valuation",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "clarification",
+        "thaiResponse": "รถเดิมของคุณเป็นรุ่น ปี ราคาโดยประมาณ และเลขไมล์เท่าไร และต้องการให้รถคันใหม่ดีกว่าในด้านใดเป็นหลัก เช่น ความประหยัด ความสบาย สมรรถนะ หรือค่าดูแลรักษา?",
+        "concernsAddressed": [
+          "ยังไม่มีข้อมูลรถเดิมสำหรับใช้เป็นเกณฑ์เปรียบเทียบ",
+          "ยังไม่ทราบว่าคำว่า \"ดีกว่า\" หมายถึงมิติใด",
+          "ยังไม่ควรเลือกรถแทนผู้ใช้จากข้อมูลที่มีจำกัด"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-work-1",
+            "field": "price",
+            "value": 690000
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "year",
+            "value": 2020
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "mileageKm",
+            "value": 72000
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "price",
+            "value": 699000
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "year",
+            "value": 2019
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "mileageKm",
+            "value": 81000
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "price",
+            "value": 589000
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "mileageKm",
+            "value": 55000
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "รถตัวเลือกทั้งสามคันเป็นรถเก๋งเกียร์อัตโนมัติ แต่ยังสรุปไม่ได้ว่าคันใดดีกว่ารถเดิมหรือคุ้มค่ากว่าโดยรวม",
+          "ข้อมูลที่ยังขาด เช่น ประวัติการตรวจสภาพ ประวัติการบำรุงรักษา ความประหยัดน้ำมัน และความสบายในการขับขี่ อาจมีผลต่อความคุ้มค่า",
+          "การทราบรถเดิมและมิติที่ต้องการปรับปรุงจะช่วยกำหนดเกณฑ์เปรียบเทียบได้เหมาะสมขึ้น"
+        ],
+        "missingData": [
+          "ข้อมูลรถเดิม",
+          "มิติที่ต้องการให้ดีขึ้น",
+          "fuel_consumption",
+          "inspection_history",
+          "ride_comfort",
+          "service_history"
+        ],
+        "nextStep": "โปรดระบุรายละเอียดรถเดิมและด้านที่ต้องการให้ดีขึ้นตามคำถามข้างต้น แล้วจึงเปรียบเทียบตัวเลือกอย่างเป็นเกณฑ์ได้",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:15:58.338Z",
+      "completedAt": "2026-07-29T14:16:05.173Z"
+    },
+    {
+      "callId": "wp5-b-sp-a-03-full-multi__04__document_risk",
+      "role": "specialist",
+      "specialist": "document_risk",
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "clarification",
+        "thaiResponse": "กรุณาระบุรถคันเดิมเป็นรุ่น ปี และเลขไมล์เท่าใด พร้อมบอกว่าต้องการให้รถคันใหม่ดีกว่าด้านใดเป็นหลัก เช่น ความประหยัด ความนุ่มนวล สมรรถนะ หรือประวัติการดูแลรักษา",
+        "concernsAddressed": [
+          "ยังไม่มีข้อมูลรถเดิม",
+          "ยังไม่ทราบมิติที่ผู้ใช้ต้องการให้ดีขึ้น",
+          "ยังไม่ควรเลือกรถแทนผู้ใช้"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-work-1",
+            "field": "price",
+            "value": 690000
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "year",
+            "value": 2020
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "mileageKm",
+            "value": 72000
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "price",
+            "value": 699000
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "year",
+            "value": 2019
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "mileageKm",
+            "value": 81000
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "price",
+            "value": 589000
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "mileageKm",
+            "value": 55000
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "ผู้ใช้ระบุเพียงว่าต้องการรถที่เหมือนคันเดิมแต่ดีกว่า จึงยังเปรียบเทียบความเหมาะสมของรถแต่ละคันไม่ได้",
+          "รถผู้สมัครทั้งสามคันเป็นรถเก๋งเกียร์อัตโนมัติ แต่ยังไม่มีข้อมูลว่าตรงกับรถเดิมหรือมิติที่ผู้ใช้ต้องการปรับปรุงหรือไม่",
+          "ข้อมูลประวัติการตรวจสอบ ประวัติการบำรุงรักษา ความประหยัดน้ำมัน และความสบายในการขับขี่ยังไม่ครบถ้วนตามแต่ละคัน"
+        ],
+        "missingData": [
+          "รถเดิมรุ่น",
+          "รถเดิมปี",
+          "รถเดิมเลขไมล์",
+          "มิติที่ต้องการให้ดีขึ้น",
+          "fuel_consumption",
+          "inspection_history",
+          "ride_comfort",
+          "service_history"
+        ],
+        "nextStep": "เมื่อทราบข้อมูลรถเดิมและสิ่งที่ต้องการให้ดีขึ้นแล้ว จึงค่อยเปรียบเทียบผู้สมัครตามเกณฑ์ดังกล่าวและตรวจสอบข้อมูลที่ยังขาด",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:16:05.208Z",
+      "completedAt": "2026-07-29T14:16:12.184Z"
+    },
+    {
+      "callId": "wp5-b-sp-a-03-full-multi__05__synthesis",
+      "role": "synthesis",
+      "specialist": null,
+      "status": "completed",
+      "attempts": 1,
+      "rawOutput": {
+        "responseStatus": "clarification",
+        "thaiResponse": "รถเดิมของคุณเป็นยี่ห้อ รุ่น ปี และเลขไมล์โดยประมาณเท่าไร และต้องการให้รถคันใหม่ดีกว่าในด้านใดเป็นหลัก เช่น ความประหยัด ความสบาย สมรรถนะ หรือค่าดูแลรักษา?",
+        "concernsAddressed": [
+          "ยังไม่มีข้อมูลรถเดิมสำหรับใช้เป็นเกณฑ์เปรียบเทียบ",
+          "ยังไม่ทราบว่าคำว่า \"ดีกว่า\" หมายถึงมิติใด",
+          "ข้อมูลสำคัญของรถตัวเลือกบางรายการยังขาด จึงยังไม่ควรเลือกรถแทนผู้ใช้"
+        ],
+        "facts": [
+          {
+            "vehicleId": "pb-work-1",
+            "field": "price",
+            "value": 690000
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "year",
+            "value": 2020
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "mileageKm",
+            "value": 72000
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-1",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "price",
+            "value": 699000
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "year",
+            "value": 2019
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "mileageKm",
+            "value": 81000
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "brand",
+            "value": "Honda"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-2",
+            "field": "knownFacts",
+            "value": []
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "price",
+            "value": 589000
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "year",
+            "value": 2021
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "mileageKm",
+            "value": 55000
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "bodyType",
+            "value": "sedan"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "brand",
+            "value": "Toyota"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "transmission",
+            "value": "automatic"
+          },
+          {
+            "vehicleId": "pb-work-3",
+            "field": "knownFacts",
+            "value": []
+          }
+        ],
+        "analysis": [
+          "ยังสรุปไม่ได้ว่ารถตัวเลือกใดเหมือนรถเดิมและดีกว่า เนื่องจากไม่มีข้อมูลรถเดิมหรือเกณฑ์ที่ผู้ใช้ต้องการปรับปรุง",
+          "รถตัวเลือกทั้งสามคันเป็นรถเก๋งเกียร์อัตโนมัติ แต่ข้อมูลด้านความประหยัดน้ำมัน ประวัติการตรวจสภาพ ความสบาย และประวัติการบำรุงรักษายังไม่ครบ",
+          "ข้อมูลที่ขาดไม่ควรถูกตีความว่าเป็นข้อดีหรือข้อเสียของรถคันนั้น"
+        ],
+        "missingData": [
+          "ข้อมูลรถเดิม",
+          "มิติที่ต้องการให้ดีขึ้น",
+          "pb-work-1.fuel_consumption",
+          "pb-work-1.inspection_history",
+          "pb-work-2.ride_comfort",
+          "pb-work-2.service_history",
+          "pb-work-3.fuel_consumption",
+          "pb-work-3.inspection_history"
+        ],
+        "nextStep": "โปรดแจ้งยี่ห้อ รุ่น ปี เลขไมล์โดยประมาณของรถเดิม และด้านที่ต้องการให้ดีขึ้นก่อน แล้วจึงค่อยเปรียบเทียบรถแต่ละคันตามเกณฑ์นั้น",
+        "decisionOwner": "user"
+      },
+      "error": null,
+      "startedAt": "2026-07-29T14:16:12.219Z",
+      "completedAt": "2026-07-29T14:16:18.151Z"
+    }
+  ],
+  "createdAt": "2026-07-29T14:15:42.595Z",
+  "updatedAt": "2026-07-29T14:16:18.153Z"
+}

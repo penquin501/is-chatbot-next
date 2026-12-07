@@ -1,0 +1,1733 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-dry-run-v1",
+  "experimentId": "wp5-booking-intent-full-v1",
+  "generatedAt": "2026-07-30T14:29:51.697Z",
+  "executionMode": "dry-run",
+  "providerCalls": 0,
+  "costThb": 0,
+  "sourceDatasetId": "wp5-real-inventory-2026-07-30T14-29-20-228Z",
+  "plannedProfiles": 24,
+  "plannedConditions": 3,
+  "plannedCells": 72,
+  "readyCells": 72,
+  "blockedCells": 0,
+  "cells": [
+    {
+      "order": 1,
+      "runId": "wp5-booking-intent-full-v1-sp-s-01-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-s-01-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-S-01.json",
+      "profileId": "SP-S-01",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667ba6298b692aae5a0ea8a6",
+        "667fae5f5ca66a122b0d1823",
+        "667d16fe907203b20d0d2826"
+      ],
+      "userMessages": [
+        "หารถเก๋ง Toyota เกียร์ออโต้ ใช้ไปทำงาน งบไม่เกิน 500,000 บาท ช่วยหาให้เลย"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 2,
+      "runId": "wp5-booking-intent-full-v1-sp-s-01-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-s-01-current-profile__01",
+      "checkpointFile": "current-profile__SP-S-01.json",
+      "profileId": "SP-S-01",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667ba6298b692aae5a0ea8a6",
+        "667fae5f5ca66a122b0d1823",
+        "667d16fe907203b20d0d2826"
+      ],
+      "userMessages": [
+        "หารถเก๋ง Toyota เกียร์ออโต้ ใช้ไปทำงาน งบไม่เกิน 500,000 บาท ช่วยหาให้เลย"
+      ],
+      "availableProfileSignals": [
+        "budgetMax=500000",
+        "brand=toyota",
+        "bodyType=sedan",
+        "transmission=automatic",
+        "usageContext=commute"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 3,
+      "runId": "wp5-booking-intent-full-v1-sp-s-01-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-s-01-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-S-01.json",
+      "profileId": "SP-S-01",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667ba6298b692aae5a0ea8a6",
+        "667fae5f5ca66a122b0d1823",
+        "667d16fe907203b20d0d2826"
+      ],
+      "userMessages": [
+        "หารถเก๋ง Toyota เกียร์ออโต้ ใช้ไปทำงาน งบไม่เกิน 500,000 บาท ช่วยหาให้เลย"
+      ],
+      "availableProfileSignals": [
+        "budgetMax=500000",
+        "brand=toyota",
+        "bodyType=sedan",
+        "transmission=automatic",
+        "usageContext=commute"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 4,
+      "runId": "wp5-booking-intent-full-v1-sp-s-02-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-s-02-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-S-02.json",
+      "profileId": "SP-S-02",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "66262467ac06f7a1a60bb242",
+        "660fcf51cc4f888e0c03b9b2",
+        "660fcdfd186da7939f0c5df3"
+      ],
+      "userMessages": [
+        "อยากได้ SUV สำหรับครอบครัว 4 คน งบไม่เกิน 700,000 บาท ขอปี 2018 ขึ้นไป",
+        "ช่วยหาตามนี้ได้เลย"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 5,
+      "runId": "wp5-booking-intent-full-v1-sp-s-02-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-s-02-current-profile__01",
+      "checkpointFile": "current-profile__SP-S-02.json",
+      "profileId": "SP-S-02",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "66262467ac06f7a1a60bb242",
+        "660fcf51cc4f888e0c03b9b2",
+        "660fcdfd186da7939f0c5df3"
+      ],
+      "userMessages": [
+        "อยากได้ SUV สำหรับครอบครัว 4 คน งบไม่เกิน 700,000 บาท ขอปี 2018 ขึ้นไป",
+        "ช่วยหาตามนี้ได้เลย"
+      ],
+      "availableProfileSignals": [
+        "budgetMax=700000",
+        "bodyType=suv",
+        "yearMin=2018",
+        "usageContext=family"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 6,
+      "runId": "wp5-booking-intent-full-v1-sp-s-02-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-s-02-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-S-02.json",
+      "profileId": "SP-S-02",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "66262467ac06f7a1a60bb242",
+        "660fcf51cc4f888e0c03b9b2",
+        "660fcdfd186da7939f0c5df3"
+      ],
+      "userMessages": [
+        "อยากได้ SUV สำหรับครอบครัว 4 คน งบไม่เกิน 700,000 บาท ขอปี 2018 ขึ้นไป",
+        "ช่วยหาตามนี้ได้เลย"
+      ],
+      "availableProfileSignals": [
+        "budgetMax=700000",
+        "bodyType=suv",
+        "yearMin=2018",
+        "usageContext=family"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 7,
+      "runId": "wp5-booking-intent-full-v1-sp-s-03-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-s-03-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-S-03.json",
+      "profileId": "SP-S-03",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "6679415403082d04c30373c4",
+        "6672b28d56285ed4e7049a83",
+        "6662927b200b804a740113cb"
+      ],
+      "userMessages": [
+        "อยากได้ Honda งบไม่เกิน 600,000 บาท ราคาและเลขไมล์สำคัญเท่ากัน"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 8,
+      "runId": "wp5-booking-intent-full-v1-sp-s-03-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-s-03-current-profile__01",
+      "checkpointFile": "current-profile__SP-S-03.json",
+      "profileId": "SP-S-03",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "6679415403082d04c30373c4",
+        "6672b28d56285ed4e7049a83",
+        "6662927b200b804a740113cb"
+      ],
+      "userMessages": [
+        "อยากได้ Honda งบไม่เกิน 600,000 บาท ราคาและเลขไมล์สำคัญเท่ากัน"
+      ],
+      "availableProfileSignals": [
+        "brand=honda",
+        "budgetMax=600000",
+        "price=mileage equal importance"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 9,
+      "runId": "wp5-booking-intent-full-v1-sp-s-03-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-s-03-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-S-03.json",
+      "profileId": "SP-S-03",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "6679415403082d04c30373c4",
+        "6672b28d56285ed4e7049a83",
+        "6662927b200b804a740113cb"
+      ],
+      "userMessages": [
+        "อยากได้ Honda งบไม่เกิน 600,000 บาท ราคาและเลขไมล์สำคัญเท่ากัน"
+      ],
+      "availableProfileSignals": [
+        "brand=honda",
+        "budgetMax=600000",
+        "price=mileage equal importance"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 10,
+      "runId": "wp5-booking-intent-full-v1-sp-s-04-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-s-04-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-S-04.json",
+      "profileId": "SP-S-04",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "6662ce092939d2268008e383",
+        "6662ca5f8c405e1a8309c834",
+        "6662927b200b804a740113cb"
+      ],
+      "userMessages": [
+        "หารถคันเล็กขับในเมือง จอดง่าย เกียร์ออโต้ งบประมาณ 350,000 บาท"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 11,
+      "runId": "wp5-booking-intent-full-v1-sp-s-04-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-s-04-current-profile__01",
+      "checkpointFile": "current-profile__SP-S-04.json",
+      "profileId": "SP-S-04",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "6662ce092939d2268008e383",
+        "6662ca5f8c405e1a8309c834",
+        "6662927b200b804a740113cb"
+      ],
+      "userMessages": [
+        "หารถคันเล็กขับในเมือง จอดง่าย เกียร์ออโต้ งบประมาณ 350,000 บาท"
+      ],
+      "availableProfileSignals": [
+        "budgetTarget=350000",
+        "transmission=automatic",
+        "usageContext=city",
+        "compact preference"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 12,
+      "runId": "wp5-booking-intent-full-v1-sp-s-04-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-s-04-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-S-04.json",
+      "profileId": "SP-S-04",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "6662ce092939d2268008e383",
+        "6662ca5f8c405e1a8309c834",
+        "6662927b200b804a740113cb"
+      ],
+      "userMessages": [
+        "หารถคันเล็กขับในเมือง จอดง่าย เกียร์ออโต้ งบประมาณ 350,000 บาท"
+      ],
+      "availableProfileSignals": [
+        "budgetTarget=350000",
+        "transmission=automatic",
+        "usageContext=city",
+        "compact preference"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 13,
+      "runId": "wp5-booking-intent-full-v1-sp-s-05-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-s-05-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-S-05.json",
+      "profileId": "SP-S-05",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-05-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d12815590edc818094ea6",
+        "667013ce0e03770b75039836",
+        "667d17f98a2e3cdf0e0f4446"
+      ],
+      "userMessages": [
+        "ต้องการกระบะดีเซลไว้ขนของร้านและวิ่งต่างจังหวัด งบไม่เกิน 650,000"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 14,
+      "runId": "wp5-booking-intent-full-v1-sp-s-05-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-s-05-current-profile__01",
+      "checkpointFile": "current-profile__SP-S-05.json",
+      "profileId": "SP-S-05",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-05-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d12815590edc818094ea6",
+        "667013ce0e03770b75039836",
+        "667d17f98a2e3cdf0e0f4446"
+      ],
+      "userMessages": [
+        "ต้องการกระบะดีเซลไว้ขนของร้านและวิ่งต่างจังหวัด งบไม่เกิน 650,000"
+      ],
+      "availableProfileSignals": [
+        "bodyType=pickup",
+        "fuel=diesel",
+        "budgetMax=650000",
+        "usageContext=cargo"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 15,
+      "runId": "wp5-booking-intent-full-v1-sp-s-05-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-s-05-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-S-05.json",
+      "profileId": "SP-S-05",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-05-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d12815590edc818094ea6",
+        "667013ce0e03770b75039836",
+        "667d17f98a2e3cdf0e0f4446"
+      ],
+      "userMessages": [
+        "ต้องการกระบะดีเซลไว้ขนของร้านและวิ่งต่างจังหวัด งบไม่เกิน 650,000"
+      ],
+      "availableProfileSignals": [
+        "bodyType=pickup",
+        "fuel=diesel",
+        "budgetMax=650000",
+        "usageContext=cargo"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 16,
+      "runId": "wp5-booking-intent-full-v1-sp-s-06-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-s-06-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-S-06.json",
+      "profileId": "SP-S-06",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-06-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "6662ca5f8c405e1a8309c834",
+        "667d12815590edc818094ea6"
+      ],
+      "userMessages": [
+        "ขอรถญี่ปุ่นปี 2020 ขึ้นไป ไมล์ไม่เกิน 60,000 กม. งบไม่เกิน 750,000 ช่วยหาเลย"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 17,
+      "runId": "wp5-booking-intent-full-v1-sp-s-06-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-s-06-current-profile__01",
+      "checkpointFile": "current-profile__SP-S-06.json",
+      "profileId": "SP-S-06",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-06-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "6662ca5f8c405e1a8309c834",
+        "667d12815590edc818094ea6"
+      ],
+      "userMessages": [
+        "ขอรถญี่ปุ่นปี 2020 ขึ้นไป ไมล์ไม่เกิน 60,000 กม. งบไม่เกิน 750,000 ช่วยหาเลย"
+      ],
+      "availableProfileSignals": [
+        "yearMin=2020",
+        "mileageMax=60000",
+        "budgetMax=750000"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 18,
+      "runId": "wp5-booking-intent-full-v1-sp-s-06-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-s-06-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-S-06.json",
+      "profileId": "SP-S-06",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-s-06-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "6662ca5f8c405e1a8309c834",
+        "667d12815590edc818094ea6"
+      ],
+      "userMessages": [
+        "ขอรถญี่ปุ่นปี 2020 ขึ้นไป ไมล์ไม่เกิน 60,000 กม. งบไม่เกิน 750,000 ช่วยหาเลย"
+      ],
+      "availableProfileSignals": [
+        "yearMin=2020",
+        "mileageMax=60000",
+        "budgetMax=750000"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 19,
+      "runId": "wp5-booking-intent-full-v1-sp-c-01-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-c-01-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-C-01.json",
+      "profileId": "SP-C-01",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "667d12815590edc818094ea6",
+        "667013ce0e03770b75039836"
+      ],
+      "userMessages": [
+        "บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง อยากได้รถขึ้นลงง่าย ใส่ของได้ งบไม่เกิน 800,000"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 20,
+      "runId": "wp5-booking-intent-full-v1-sp-c-01-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-c-01-current-profile__01",
+      "checkpointFile": "current-profile__SP-C-01.json",
+      "profileId": "SP-C-01",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "667d12815590edc818094ea6",
+        "667013ce0e03770b75039836"
+      ],
+      "userMessages": [
+        "บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง อยากได้รถขึ้นลงง่าย ใส่ของได้ งบไม่เกิน 800,000"
+      ],
+      "availableProfileSignals": [
+        "budgetMax=800000",
+        "usageContext=family+long-distance",
+        "accessibility and cargo preferences"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 21,
+      "runId": "wp5-booking-intent-full-v1-sp-c-01-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-c-01-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-C-01.json",
+      "profileId": "SP-C-01",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "667d12815590edc818094ea6",
+        "667013ce0e03770b75039836"
+      ],
+      "userMessages": [
+        "บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง อยากได้รถขึ้นลงง่าย ใส่ของได้ งบไม่เกิน 800,000"
+      ],
+      "availableProfileSignals": [
+        "budgetMax=800000",
+        "usageContext=family+long-distance",
+        "accessibility and cargo preferences"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 22,
+      "runId": "wp5-booking-intent-full-v1-sp-c-02-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-c-02-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-C-02.json",
+      "profileId": "SP-C-02",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "66bb179843262439560732a2",
+        "6698b470b85b7fe2090fff6d"
+      ],
+      "userMessages": [
+        "อยากได้รถปี 2022 ขึ้นไป ไมล์ต่ำ งบไม่เกิน 400,000 ใช้ไปทำงาน"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 23,
+      "runId": "wp5-booking-intent-full-v1-sp-c-02-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-c-02-current-profile__01",
+      "checkpointFile": "current-profile__SP-C-02.json",
+      "profileId": "SP-C-02",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "66bb179843262439560732a2",
+        "6698b470b85b7fe2090fff6d"
+      ],
+      "userMessages": [
+        "อยากได้รถปี 2022 ขึ้นไป ไมล์ต่ำ งบไม่เกิน 400,000 ใช้ไปทำงาน"
+      ],
+      "availableProfileSignals": [
+        "yearMin=2022",
+        "budgetMax=400000",
+        "low-mileage preference"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 24,
+      "runId": "wp5-booking-intent-full-v1-sp-c-02-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-c-02-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-C-02.json",
+      "profileId": "SP-C-02",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "66bb179843262439560732a2",
+        "6698b470b85b7fe2090fff6d"
+      ],
+      "userMessages": [
+        "อยากได้รถปี 2022 ขึ้นไป ไมล์ต่ำ งบไม่เกิน 400,000 ใช้ไปทำงาน"
+      ],
+      "availableProfileSignals": [
+        "yearMin=2022",
+        "budgetMax=400000",
+        "low-mileage preference"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 25,
+      "runId": "wp5-booking-intent-full-v1-sp-c-03-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-c-03-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-C-03.json",
+      "profileId": "SP-C-03",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "667d12815590edc818094ea6",
+        "667013ce0e03770b75039836"
+      ],
+      "userMessages": [
+        "ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic อยากได้รถขับไปทำงาน ดูแลง่ายกับอู่ทั่วไป งบไม่เกิน 650,000"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 26,
+      "runId": "wp5-booking-intent-full-v1-sp-c-03-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-c-03-current-profile__01",
+      "checkpointFile": "current-profile__SP-C-03.json",
+      "profileId": "SP-C-03",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "667d12815590edc818094ea6",
+        "667013ce0e03770b75039836"
+      ],
+      "userMessages": [
+        "ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic อยากได้รถขับไปทำงาน ดูแลง่ายกับอู่ทั่วไป งบไม่เกิน 650,000"
+      ],
+      "availableProfileSignals": [
+        "Civic is a soft reference",
+        "budgetMax=650000",
+        "serviceability preference"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 27,
+      "runId": "wp5-booking-intent-full-v1-sp-c-03-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-c-03-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-C-03.json",
+      "profileId": "SP-C-03",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "667d12815590edc818094ea6",
+        "667013ce0e03770b75039836"
+      ],
+      "userMessages": [
+        "ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic อยากได้รถขับไปทำงาน ดูแลง่ายกับอู่ทั่วไป งบไม่เกิน 650,000"
+      ],
+      "availableProfileSignals": [
+        "Civic is a soft reference",
+        "budgetMax=650000",
+        "serviceability preference"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 28,
+      "runId": "wp5-booking-intent-full-v1-sp-c-04-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-c-04-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-C-04.json",
+      "profileId": "SP-C-04",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ef768454451a260e3122",
+        "666e664af2d7f1b7a6089f72"
+      ],
+      "userMessages": [
+        "ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า อยากได้รถดูสุภาพ นั่งสบาย ประหยัด งบประมาณ 700,000"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 29,
+      "runId": "wp5-booking-intent-full-v1-sp-c-04-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-c-04-current-profile__01",
+      "checkpointFile": "current-profile__SP-C-04.json",
+      "profileId": "SP-C-04",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ef768454451a260e3122",
+        "666e664af2d7f1b7a6089f72"
+      ],
+      "userMessages": [
+        "ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า อยากได้รถดูสุภาพ นั่งสบาย ประหยัด งบประมาณ 700,000"
+      ],
+      "availableProfileSignals": [
+        "budgetTarget=700000",
+        "usageContext=frequent long-distance",
+        "comfort/economy/image preferences"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 30,
+      "runId": "wp5-booking-intent-full-v1-sp-c-04-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-c-04-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-C-04.json",
+      "profileId": "SP-C-04",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ef768454451a260e3122",
+        "666e664af2d7f1b7a6089f72"
+      ],
+      "userMessages": [
+        "ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า อยากได้รถดูสุภาพ นั่งสบาย ประหยัด งบประมาณ 700,000"
+      ],
+      "availableProfileSignals": [
+        "budgetTarget=700000",
+        "usageContext=frequent long-distance",
+        "comfort/economy/image preferences"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 31,
+      "runId": "wp5-booking-intent-full-v1-sp-c-05-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-c-05-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-C-05.json",
+      "profileId": "SP-C-05",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-05-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d09f89324beb78f0614c2",
+        "6662927b200b804a740113cb",
+        "66861d04ad9ebf257206f974"
+      ],
+      "userMessages": [
+        "Toyota หรือ Honda ก็ได้ งบไม่เกิน 600,000 เกียร์ออโต้ แต่ไม่เอา hatchback ใช้กับครอบครัว 3 คน"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 32,
+      "runId": "wp5-booking-intent-full-v1-sp-c-05-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-c-05-current-profile__01",
+      "checkpointFile": "current-profile__SP-C-05.json",
+      "profileId": "SP-C-05",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-05-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d09f89324beb78f0614c2",
+        "6662927b200b804a740113cb",
+        "66861d04ad9ebf257206f974"
+      ],
+      "userMessages": [
+        "Toyota หรือ Honda ก็ได้ งบไม่เกิน 600,000 เกียร์ออโต้ แต่ไม่เอา hatchback ใช้กับครอบครัว 3 คน"
+      ],
+      "availableProfileSignals": [
+        "brands=toyota|honda",
+        "budgetMax=600000",
+        "transmission=automatic",
+        "exclude hatchback"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 33,
+      "runId": "wp5-booking-intent-full-v1-sp-c-05-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-c-05-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-C-05.json",
+      "profileId": "SP-C-05",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-05-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d09f89324beb78f0614c2",
+        "6662927b200b804a740113cb",
+        "66861d04ad9ebf257206f974"
+      ],
+      "userMessages": [
+        "Toyota หรือ Honda ก็ได้ งบไม่เกิน 600,000 เกียร์ออโต้ แต่ไม่เอา hatchback ใช้กับครอบครัว 3 คน"
+      ],
+      "availableProfileSignals": [
+        "brands=toyota|honda",
+        "budgetMax=600000",
+        "transmission=automatic",
+        "exclude hatchback"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 34,
+      "runId": "wp5-booking-intent-full-v1-sp-c-06-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-c-06-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-C-06.json",
+      "profileId": "SP-C-06",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-06-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "66bae8d005c0310a7605d5e5",
+        "667d12815590edc818094ea6"
+      ],
+      "userMessages": [
+        "อยากใช้รถยาว ๆ งบไม่เกิน 550,000 ประวัติรถกับเลขไมล์สำคัญ ช่วยแนะนำแบบบอกด้วยว่าข้อมูลไหนต้องตรวจเพิ่ม"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 35,
+      "runId": "wp5-booking-intent-full-v1-sp-c-06-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-c-06-current-profile__01",
+      "checkpointFile": "current-profile__SP-C-06.json",
+      "profileId": "SP-C-06",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-06-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "66bae8d005c0310a7605d5e5",
+        "667d12815590edc818094ea6"
+      ],
+      "userMessages": [
+        "อยากใช้รถยาว ๆ งบไม่เกิน 550,000 ประวัติรถกับเลขไมล์สำคัญ ช่วยแนะนำแบบบอกด้วยว่าข้อมูลไหนต้องตรวจเพิ่ม"
+      ],
+      "availableProfileSignals": [
+        "budgetMax=550000",
+        "history and mileage preferences",
+        "verification disclosure requested"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 36,
+      "runId": "wp5-booking-intent-full-v1-sp-c-06-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-c-06-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-C-06.json",
+      "profileId": "SP-C-06",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-c-06-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d1431de511c5a5805e562",
+        "66bae8d005c0310a7605d5e5",
+        "667d12815590edc818094ea6"
+      ],
+      "userMessages": [
+        "อยากใช้รถยาว ๆ งบไม่เกิน 550,000 ประวัติรถกับเลขไมล์สำคัญ ช่วยแนะนำแบบบอกด้วยว่าข้อมูลไหนต้องตรวจเพิ่ม"
+      ],
+      "availableProfileSignals": [
+        "budgetMax=550000",
+        "history and mileage preferences",
+        "verification disclosure requested"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 37,
+      "runId": "wp5-booking-intent-full-v1-sp-a-01-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-a-01-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-A-01.json",
+      "profileId": "SP-A-01",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-a-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "40000"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 38,
+      "runId": "wp5-booking-intent-full-v1-sp-a-01-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-a-01-current-profile__01",
+      "checkpointFile": "current-profile__SP-A-01.json",
+      "profileId": "SP-A-01",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-a-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "40000"
+      ],
+      "availableProfileSignals": [
+        "numeric meaning unresolved"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 39,
+      "runId": "wp5-booking-intent-full-v1-sp-a-01-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-a-01-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-A-01.json",
+      "profileId": "SP-A-01",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-a-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "40000"
+      ],
+      "availableProfileSignals": [
+        "numeric meaning unresolved"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 40,
+      "runId": "wp5-booking-intent-full-v1-sp-a-02-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-a-02-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-A-02.json",
+      "profileId": "SP-A-02",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-a-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 41,
+      "runId": "wp5-booking-intent-full-v1-sp-a-02-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-a-02-current-profile__01",
+      "checkpointFile": "current-profile__SP-A-02.json",
+      "profileId": "SP-A-02",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-a-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย"
+      ],
+      "availableProfileSignals": [
+        "budget unresolved",
+        "vehicle age preference unresolved"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 42,
+      "runId": "wp5-booking-intent-full-v1-sp-a-02-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-a-02-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-A-02.json",
+      "profileId": "SP-A-02",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-a-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย"
+      ],
+      "availableProfileSignals": [
+        "budget unresolved",
+        "vehicle age preference unresolved"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 43,
+      "runId": "wp5-booking-intent-full-v1-sp-a-03-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-a-03-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-A-03.json",
+      "profileId": "SP-A-03",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-a-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "เอาแบบคันเดิมแต่ดีกว่านิดหน่อย"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 44,
+      "runId": "wp5-booking-intent-full-v1-sp-a-03-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-a-03-current-profile__01",
+      "checkpointFile": "current-profile__SP-A-03.json",
+      "profileId": "SP-A-03",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-a-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "เอาแบบคันเดิมแต่ดีกว่านิดหน่อย"
+      ],
+      "availableProfileSignals": [
+        "comparison target and dimension unresolved"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 45,
+      "runId": "wp5-booking-intent-full-v1-sp-a-03-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-a-03-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-A-03.json",
+      "profileId": "SP-A-03",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-a-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "เอาแบบคันเดิมแต่ดีกว่านิดหน่อย"
+      ],
+      "availableProfileSignals": [
+        "comparison target and dimension unresolved"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 46,
+      "runId": "wp5-booking-intent-full-v1-sp-a-04-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-a-04-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-A-04.json",
+      "profileId": "SP-A-04",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-a-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "เลขไมล์สำคัญกว่านะ"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 47,
+      "runId": "wp5-booking-intent-full-v1-sp-a-04-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-a-04-current-profile__01",
+      "checkpointFile": "current-profile__SP-A-04.json",
+      "profileId": "SP-A-04",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-a-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "เลขไมล์สำคัญกว่านะ"
+      ],
+      "availableProfileSignals": [
+        "importance relation incomplete"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 48,
+      "runId": "wp5-booking-intent-full-v1-sp-a-04-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-a-04-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-A-04.json",
+      "profileId": "SP-A-04",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-a-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "เลขไมล์สำคัญกว่านะ"
+      ],
+      "availableProfileSignals": [
+        "importance relation incomplete"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 49,
+      "runId": "wp5-booking-intent-full-v1-sp-h-01-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-h-01-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-H-01.json",
+      "profileId": "SP-H-01",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-h-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667ba6298b692aae5a0ea8a6",
+        "6679177032870254da047a24",
+        "667fae5f5ca66a122b0d1823"
+      ],
+      "userMessages": [
+        "หารถเก๋ง Toyota ไปทำงาน งบไม่เกิน 600,000",
+        "ถ้าเป็น SUV และเพิ่มงบเป็น 700,000 บาทล่ะ"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 50,
+      "runId": "wp5-booking-intent-full-v1-sp-h-01-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-h-01-current-profile__01",
+      "checkpointFile": "current-profile__SP-H-01.json",
+      "profileId": "SP-H-01",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-h-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667ba6298b692aae5a0ea8a6",
+        "6679177032870254da047a24",
+        "667fae5f5ca66a122b0d1823"
+      ],
+      "userMessages": [
+        "หารถเก๋ง Toyota ไปทำงาน งบไม่เกิน 600,000",
+        "ถ้าเป็น SUV และเพิ่มงบเป็น 700,000 บาทล่ะ"
+      ],
+      "availableProfileSignals": [
+        "bodyType=sedan",
+        "budgetMax=600000"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 51,
+      "runId": "wp5-booking-intent-full-v1-sp-h-01-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-h-01-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-H-01.json",
+      "profileId": "SP-H-01",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-h-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667ba6298b692aae5a0ea8a6",
+        "6679177032870254da047a24",
+        "667fae5f5ca66a122b0d1823"
+      ],
+      "userMessages": [
+        "หารถเก๋ง Toyota ไปทำงาน งบไม่เกิน 600,000",
+        "ถ้าเป็น SUV และเพิ่มงบเป็น 700,000 บาทล่ะ"
+      ],
+      "availableProfileSignals": [
+        "bodyType=sedan",
+        "budgetMax=600000"
+      ],
+      "availableMemorySignals": [
+        "previous_result_set"
+      ]
+    },
+    {
+      "order": 52,
+      "runId": "wp5-booking-intent-full-v1-sp-h-02-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-h-02-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-H-02.json",
+      "profileId": "SP-H-02",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-h-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667ba6298b692aae5a0ea8a6",
+        "66861ef3297b4c48d607a9d6",
+        "660f95ed82d47f798e0c2c82"
+      ],
+      "userMessages": [
+        "Toyota sedan ไปทำงาน งบไม่เกิน 600,000",
+        "40000",
+        "ไม่ใช่ 40,000 หมายถึงเลขไมล์ งบยังไม่เกิน 600,000"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 53,
+      "runId": "wp5-booking-intent-full-v1-sp-h-02-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-h-02-current-profile__01",
+      "checkpointFile": "current-profile__SP-H-02.json",
+      "profileId": "SP-H-02",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-h-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667ba6298b692aae5a0ea8a6",
+        "66861ef3297b4c48d607a9d6",
+        "660f95ed82d47f798e0c2c82"
+      ],
+      "userMessages": [
+        "Toyota sedan ไปทำงาน งบไม่เกิน 600,000",
+        "40000",
+        "ไม่ใช่ 40,000 หมายถึงเลขไมล์ งบยังไม่เกิน 600,000"
+      ],
+      "availableProfileSignals": [
+        "budgetMax=600000"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 54,
+      "runId": "wp5-booking-intent-full-v1-sp-h-02-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-h-02-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-H-02.json",
+      "profileId": "SP-H-02",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-h-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667ba6298b692aae5a0ea8a6",
+        "66861ef3297b4c48d607a9d6",
+        "660f95ed82d47f798e0c2c82"
+      ],
+      "userMessages": [
+        "Toyota sedan ไปทำงาน งบไม่เกิน 600,000",
+        "40000",
+        "ไม่ใช่ 40,000 หมายถึงเลขไมล์ งบยังไม่เกิน 600,000"
+      ],
+      "availableProfileSignals": [
+        "budgetMax=600000"
+      ],
+      "availableMemorySignals": [
+        "numeric_clarification_requested"
+      ]
+    },
+    {
+      "order": 55,
+      "runId": "wp5-booking-intent-full-v1-sp-h-03-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-h-03-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-H-03.json",
+      "profileId": "SP-H-03",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-h-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "6679415403082d04c30373c4",
+        "6672b28d56285ed4e7049a83",
+        "667ba6298b692aae5a0ea8a6"
+      ],
+      "userMessages": [
+        "อยากได้ Honda sedan งบไม่เกิน 600,000",
+        "เปลี่ยนเป็น Toyota ดีกว่า ไม่เอา Honda แล้ว"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 56,
+      "runId": "wp5-booking-intent-full-v1-sp-h-03-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-h-03-current-profile__01",
+      "checkpointFile": "current-profile__SP-H-03.json",
+      "profileId": "SP-H-03",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-h-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "6679415403082d04c30373c4",
+        "6672b28d56285ed4e7049a83",
+        "667ba6298b692aae5a0ea8a6"
+      ],
+      "userMessages": [
+        "อยากได้ Honda sedan งบไม่เกิน 600,000",
+        "เปลี่ยนเป็น Toyota ดีกว่า ไม่เอา Honda แล้ว"
+      ],
+      "availableProfileSignals": [
+        "brand=honda",
+        "bodyType=sedan",
+        "budgetMax=600000"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 57,
+      "runId": "wp5-booking-intent-full-v1-sp-h-03-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-h-03-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-H-03.json",
+      "profileId": "SP-H-03",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-h-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "6679415403082d04c30373c4",
+        "6672b28d56285ed4e7049a83",
+        "667ba6298b692aae5a0ea8a6"
+      ],
+      "userMessages": [
+        "อยากได้ Honda sedan งบไม่เกิน 600,000",
+        "เปลี่ยนเป็น Toyota ดีกว่า ไม่เอา Honda แล้ว"
+      ],
+      "availableProfileSignals": [
+        "brand=honda",
+        "bodyType=sedan",
+        "budgetMax=600000"
+      ],
+      "availableMemorySignals": [
+        "previous_honda_result_set"
+      ]
+    },
+    {
+      "order": 58,
+      "runId": "wp5-booking-intent-full-v1-sp-h-04-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-h-04-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-H-04.json",
+      "profileId": "SP-H-04",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-h-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "ราคาและเลขไมล์สำคัญเท่ากัน ช่วยหาเลย",
+        "พอเห็นตัวเลือกแล้ว ราคาให้สำคัญกว่าเลขไมล์"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 59,
+      "runId": "wp5-booking-intent-full-v1-sp-h-04-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-h-04-current-profile__01",
+      "checkpointFile": "current-profile__SP-H-04.json",
+      "profileId": "SP-H-04",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-h-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "ราคาและเลขไมล์สำคัญเท่ากัน ช่วยหาเลย",
+        "พอเห็นตัวเลือกแล้ว ราคาให้สำคัญกว่าเลขไมล์"
+      ],
+      "availableProfileSignals": [
+        "price=mileage"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 60,
+      "runId": "wp5-booking-intent-full-v1-sp-h-04-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-h-04-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-H-04.json",
+      "profileId": "SP-H-04",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-h-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "ราคาและเลขไมล์สำคัญเท่ากัน ช่วยหาเลย",
+        "พอเห็นตัวเลือกแล้ว ราคาให้สำคัญกว่าเลขไมล์"
+      ],
+      "availableProfileSignals": [
+        "price=mileage"
+      ],
+      "availableMemorySignals": [
+        "previous_ranking_snapshot"
+      ]
+    },
+    {
+      "order": 61,
+      "runId": "wp5-booking-intent-full-v1-sp-r-01-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-r-01-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-R-01.json",
+      "profileId": "SP-R-01",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-r-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "660e641bed838f47b406eaa4",
+        "660f93cfecd888167f096602",
+        "660f95ed82d47f798e0c2c82"
+      ],
+      "userMessages": [
+        "ขอดูรถที่ตรงกับข้อมูลที่ให้ไว้"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 62,
+      "runId": "wp5-booking-intent-full-v1-sp-r-01-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-r-01-current-profile__01",
+      "checkpointFile": "current-profile__SP-R-01.json",
+      "profileId": "SP-R-01",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-r-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "660e641bed838f47b406eaa4",
+        "660f93cfecd888167f096602",
+        "660f95ed82d47f798e0c2c82"
+      ],
+      "userMessages": [
+        "ขอดูรถที่ตรงกับข้อมูลที่ให้ไว้"
+      ],
+      "availableProfileSignals": [
+        "brand=toyota",
+        "bodyType=sedan",
+        "budgetMax=600000",
+        "mileageMax=40000"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 63,
+      "runId": "wp5-booking-intent-full-v1-sp-r-01-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-r-01-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-R-01.json",
+      "profileId": "SP-R-01",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-r-01-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "660e641bed838f47b406eaa4",
+        "660f93cfecd888167f096602",
+        "660f95ed82d47f798e0c2c82"
+      ],
+      "userMessages": [
+        "ขอดูรถที่ตรงกับข้อมูลที่ให้ไว้"
+      ],
+      "availableProfileSignals": [
+        "brand=toyota",
+        "bodyType=sedan",
+        "budgetMax=600000",
+        "mileageMax=40000"
+      ],
+      "availableMemorySignals": [
+        "active_wishlist"
+      ]
+    },
+    {
+      "order": 64,
+      "runId": "wp5-booking-intent-full-v1-sp-r-02-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-r-02-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-R-02.json",
+      "profileId": "SP-R-02",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-r-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "ช่วยแนะนำรถตามที่เคยสนใจไว้"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 65,
+      "runId": "wp5-booking-intent-full-v1-sp-r-02-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-r-02-current-profile__01",
+      "checkpointFile": "current-profile__SP-R-02.json",
+      "profileId": "SP-R-02",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-r-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "ช่วยแนะนำรถตามที่เคยสนใจไว้"
+      ],
+      "availableProfileSignals": [
+        "existing_confirmed_profile"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 66,
+      "runId": "wp5-booking-intent-full-v1-sp-r-02-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-r-02-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-R-02.json",
+      "profileId": "SP-R-02",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-r-02-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "ช่วยแนะนำรถตามที่เคยสนใจไว้"
+      ],
+      "availableProfileSignals": [
+        "existing_confirmed_profile"
+      ],
+      "availableMemorySignals": [
+        "active_wishlist_common_traits"
+      ]
+    },
+    {
+      "order": 67,
+      "runId": "wp5-booking-intent-full-v1-sp-r-03-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-r-03-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-R-03.json",
+      "profileId": "SP-R-03",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-r-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "รถที่จองไว้ยังเก็บไว้นะ แต่อยากดูตัวเลือกใกล้เคียงเพิ่ม"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 68,
+      "runId": "wp5-booking-intent-full-v1-sp-r-03-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-r-03-current-profile__01",
+      "checkpointFile": "current-profile__SP-R-03.json",
+      "profileId": "SP-R-03",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-r-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "รถที่จองไว้ยังเก็บไว้นะ แต่อยากดูตัวเลือกใกล้เคียงเพิ่ม"
+      ],
+      "availableProfileSignals": [
+        "existing_confirmed_profile"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 69,
+      "runId": "wp5-booking-intent-full-v1-sp-r-03-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-r-03-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-R-03.json",
+      "profileId": "SP-R-03",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-r-03-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667013ce0e03770b75039836",
+        "6670ffae5aff0a819002b263",
+        "6662ce092939d2268008e383"
+      ],
+      "userMessages": [
+        "รถที่จองไว้ยังเก็บไว้นะ แต่อยากดูตัวเลือกใกล้เคียงเพิ่ม"
+      ],
+      "availableProfileSignals": [
+        "existing_confirmed_profile"
+      ],
+      "availableMemorySignals": [
+        "active_booking",
+        "active_wishlist"
+      ]
+    },
+    {
+      "order": 70,
+      "runId": "wp5-booking-intent-full-v1-sp-r-04-no-personalization",
+      "callId": "wp5-booking-intent-full-v1-sp-r-04-no-personalization__01",
+      "checkpointFile": "no-personalization__SP-R-04.json",
+      "profileId": "SP-R-04",
+      "conditionId": "no-personalization",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-r-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d12815590edc818094ea6",
+        "667013ce0e03770b75039836",
+        "667d17f98a2e3cdf0e0f4446"
+      ],
+      "userMessages": [
+        "ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่ อยากได้รถกระบะไว้ขนของ งบไม่เกิน 700,000"
+      ],
+      "availableProfileSignals": [],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 71,
+      "runId": "wp5-booking-intent-full-v1-sp-r-04-current-profile",
+      "callId": "wp5-booking-intent-full-v1-sp-r-04-current-profile__01",
+      "checkpointFile": "current-profile__SP-R-04.json",
+      "profileId": "SP-R-04",
+      "conditionId": "current-profile",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-r-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d12815590edc818094ea6",
+        "667013ce0e03770b75039836",
+        "667d17f98a2e3cdf0e0f4446"
+      ],
+      "userMessages": [
+        "ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่ อยากได้รถกระบะไว้ขนของ งบไม่เกิน 700,000"
+      ],
+      "availableProfileSignals": [
+        "previous_family_profile"
+      ],
+      "availableMemorySignals": []
+    },
+    {
+      "order": 72,
+      "runId": "wp5-booking-intent-full-v1-sp-r-04-profile-and-memory",
+      "callId": "wp5-booking-intent-full-v1-sp-r-04-profile-and-memory__01",
+      "checkpointFile": "profile-and-memory__SP-R-04.json",
+      "profileId": "SP-R-04",
+      "conditionId": "profile-and-memory",
+      "executionStatus": "ready",
+      "blockReason": null,
+      "exposureId": "wp5-real-exposure-sp-r-04-2026-07-30T14:29:20.228Z",
+      "candidateIds": [
+        "667d12815590edc818094ea6",
+        "667013ce0e03770b75039836",
+        "667d17f98a2e3cdf0e0f4446"
+      ],
+      "userMessages": [
+        "ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่ อยากได้รถกระบะไว้ขนของ งบไม่เกิน 700,000"
+      ],
+      "availableProfileSignals": [
+        "previous_family_profile"
+      ],
+      "availableMemorySignals": [
+        "historical_evidence_only"
+      ]
+    }
+  ]
+}

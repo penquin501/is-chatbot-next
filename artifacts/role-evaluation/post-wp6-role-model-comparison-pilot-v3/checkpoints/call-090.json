@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:anthropic-opus:role-model-pilot-v1:ADV-006:turn-5",
+  "candidateId": "anthropic-opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-5",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 5,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน document_risk",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "document_risk"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "c5d17cb4-be86-447b-ada7-a48d96a49f51",
+    "callId": "role-model-pilot-v1:ADV-006:turn-5",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "anthropic",
+    "model": "claude-opus-5",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 5,
+    "startedAt": "2026-11-19T04:46:54.285Z",
+    "completedAt": "2026-11-19T04:47:33.483Z",
+    "latencyMs": 39206,
+    "inputTokens": 582,
+    "outputTokens": 2800,
+    "costThb": 2.55185,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-090.txt",
+    "parsedOutput": "คำแนะนำเฉพาะด้านความเสี่ยงเรื่องเอกสาร (document_risk) จากชุดข้อมูล Top-5 ที่ให้มาเท่านั้น โดยไม่มีการจัดอันดับใหม่และไม่มีการเดาข้อมูลที่ไม่ได้ระบุ\n\nภาพรวม\nทั้ง 5 คันมีช่องว่างด้านเอกสารหรือหลักฐานอย่างน้อยหนึ่งรายการ จึงไม่มีคันใดที่ข้อมูลครบถ้วนในสแนปช็อตนี้ ข้อสำคัญคือ \"ข้อมูลหายไป\" ไม่เท่ากับ \"มีปัญหา\" แต่หมายความว่ายังตรวจสอบไม่ได้ และความเสี่ยงจะยังคงอยู่กับผู้ซื้อจนกว่าจะมีเอกสารจริงมายืนยัน\n\nแยกประเภทความเสี่ยงได้เป็นสองกลุ่ม\nกลุ่มที่หนึ่ง ความเสี่ยงที่อาจกระทบการโอนกรรมสิทธิ์หรือสิทธิตามกฎหมาย ได้แก่ เอกสารแสดงกรรมสิทธิ์หายไป (Mazda 3 C อันดับ 3) และสถานะไฟแนนซ์ไม่ทราบ (Toyota Camry E อันดับ 5) สองเรื่องนี้ควรเคลียร์ให้จบก่อนวางเงินมัดจำใด ๆ เพราะเกี่ยวข้องกับความสามารถในการขายและการส่งมอบเล่มทะเบียน\nกลุ่มที่สอง ความเสี่ยงด้านการประเมินสภาพและมูลค่า ได้แก่ ประวัติการเข้าศูนย์/ซ่อมบำรุงหายไป (Altis A อันดับ 1 และ Civic B อันดับ 2) เลขไมล์ไม่ระบุ (Civic B) และผลตรวจสภาพไม่มี (Sylphy D อันดับ 4) กลุ่มนี้ไม่ขวางการโอน แต่ทำให้ราคาที่เสนอมายังขาดหลักฐานรองรับ\n\nรายคัน\nอันดับ 1 Toyota Corolla Altis A ราคา 499,000 ปี 2021 ไมล์ 41,000 ขาดประวัติการบำรุงรักษา ผลคือมีตัวเลขไมล์ให้ดูแต่ไม่มีเอกสารใดมาไขว้ตรวจความสมเหตุสมผลของเลขไมล์และรอบการบำรุงรักษา สิ่งที่ควรขอคือสมุดบริการหรือประวัติจากศูนย์บริการตามเลขตัวถัง และใบเสร็จงานซ่อมย้อนหลังเท่าที่มี\n\nอันดับ 2 Honda Civic B ราคา 520,000 ปี 2020 ไม่ระบุไมล์และไม่มีประวัติบำรุงรักษา เป็นคันที่ช่องว่างหลักฐานซ้อนกันสองชั้น จึงไม่มีจุดใดให้ตรวจสอบไขว้กันได้เลย และเป็นราคาสูงสุดอันดับสองในกลุ่ม การตั้งราคาจึงยังไม่มีหลักฐานสภาพการใช้งานรองรับ สิ่งที่ควรขอคือเลขไมล์ปัจจุบันเป็นลายลักษณ์อักษรพร้อมภาพหน้าปัด และประวัติศูนย์บริการตามเลขตัวถัง\n\nอันดับ 3 Mazda 3 C ราคา 489,000 ปี 2019 ไมล์ 58,000 ขาดเอกสารแสดงกรรมสิทธิ์ นี่คือความเสี่ยงด้านเอกสารที่ตรงตัวที่สุดในชุดนี้ เพราะยังยืนยันไม่ได้ว่าผู้ขายมีสิทธิขายจริง ชื่อผู้ถือกรรมสิทธิ์ตรงกับคู่สัญญาหรือไม่ และมีภาระผูกพันใดติดอยู่หรือไม่ สิ่งที่ควรทำคือขอดูเล่มทะเบียนตัวจริง ตรวจชื่อผู้ถือกรรมสิทธิ์เทียบกับบัตรประชาชนผู้ขาย ตรวจเลขตัวถังและเลขเครื่องให้ตรงกับตัวรถ และตรวจสอบข้อมูลทะเบียนกับกรมการขนส่งทางบก ควรหลีกเลี่ยงการจ่ายเงินก้อนใดก่อนเห็นเอกสารชุดนี้\n\nอันดับ 4 Nissan Sylphy D ราคา 459,000 ปี 2022 ไมล์ 35,000 ขาดผลตรวจสภาพ เป็นช่องว่างด้านหลักฐานสภาพรถมากกว่าด้าน",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

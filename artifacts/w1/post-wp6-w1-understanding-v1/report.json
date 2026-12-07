@@ -1,0 +1,3095 @@
+{
+  "schemaVersion": "post-wp6-w1-report-v1",
+  "experimentId": "post-wp6-w1-understanding-v1",
+  "protocolVersion": "w1-protocol-v1",
+  "evidenceSchemaVersion": "w1-evidence-schema-v1",
+  "runtime": "local-supabase",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "providerCalled": true,
+  "results": [
+    {
+      "profileId": "SP-S-01",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "1e4567fa-e65d-414a-81f8-a83c9160d6a9",
+        "profileId": "SP-S-01",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:05:51.434Z",
+        "completedAt": "2026-11-16T13:05:59.944Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "หารถเก๋ง Toyota เกียร์ออโต้ ใช้ไปทำงาน งบไม่เกิน 500,000 บาท ช่วยหาให้เลย"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"search_now\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"sedan\"],\"source\":\"explicit\",\"evidenceText\":\"หารถเก๋ง\",\"reason\":\"ผู้ใช้ระบุประเภทรถเก๋ง\"},{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"Toyota\"],\"source\":\"explicit\",\"evidenceText\":\"Toyota\",\"reason\":\"ผู้ใช้ระบุยี่ห้อ Toyota\"},{\"operation\":\"add\",\"field\":\"transmission\",\"previousValue\":null,\"value\":\"auto\",\"source\":\"explicit\",\"evidenceText\":\"เกียร์ออโต้\",\"reason\":\"ผู้ใช้ระบุเกียร์อัตโนมัติ\"},{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":500000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 500,000 บาท\",\"reason\":\"ผู้ใช้กำหนดงบประมาณสูงสุด 500,000 บาท\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ใช้ไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้ไปทำงาน\",\"reason\":\"ผู้ใช้ระบุการใช้งานเพื่อเดินทางไปทำงาน\"}],\"usageContext\":[{\"value\":\"ใช้ไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้ไปทำงาน\",\"reason\":\"ระบุวัตถุประสงค์การใช้งานรถ\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":500000,\"preferredBrands\":[\"Toyota\"],\"avoidBrands\":[],\"preferredBodyTypes\":[\"sedan\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":\"auto\",\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-S-01",
+          "understoodAssertions": [
+            "budgetMax=500000",
+            "brand=toyota",
+            "bodyType=sedan",
+            "transmission=automatic",
+            "usageContext=commute"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": true,
+            "userRequested": true,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-S-01",
+          "fieldUnderstanding": {
+            "expected": 5,
+            "understood": 5,
+            "matched": 5,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 5,
+            "expected": 5,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-S-01",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-S-01",
+        "turnIndex": 1,
+        "input": "หารถเก๋ง Toyota เกียร์ออโต้ ใช้ไปทำงาน งบไม่เกิน 500,000 บาท ช่วยหาให้เลย",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-S-02",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "0d5ccc08-c5cb-4bdc-994a-c6198834d3c1",
+        "profileId": "SP-S-02",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:06:02.292Z",
+        "completedAt": "2026-11-16T13:06:11.829Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "อยากได้ SUV สำหรับครอบครัว 4 คน งบไม่เกิน 700,000 บาท ขอปี 2018 ขึ้นไป"
+          },
+          {
+            "role": "user",
+            "content": "ช่วยหาตามนี้ได้เลย"
+          }
+        ],
+        "rawExtractionResponse": [
+          "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"SUV\"],\"source\":\"explicit\",\"evidenceText\":\"อยากได้ SUV\",\"reason\":\"ผู้ใช้ระบุประเภทรถ SUV ที่ต้องการ\"},{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":700000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 700,000 บาท\",\"reason\":\"ผู้ใช้กำหนดงบประมาณสูงสุดไม่เกิน 700,000 บาท\"},{\"operation\":\"add\",\"field\":\"yearMin\",\"previousValue\":null,\"value\":2018,\"source\":\"explicit\",\"evidenceText\":\"ขอปี 2018 ขึ้นไป\",\"reason\":\"ผู้ใช้ต้องการรถปี 2018 หรือใหม่กว่า\"}],\"usageContext\":[{\"value\":\"ใช้สำหรับครอบครัว 4 คน\",\"source\":\"explicit\",\"evidenceText\":\"สำหรับครอบครัว 4 คน\",\"reason\":\"ผู้ใช้ระบุบริบทการใช้งานสำหรับครอบครัวที่มี 4 คน\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":700000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"SUV\"],\"yearMin\":2018,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+          "{\"conversationAction\":\"search_now\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}"
+        ],
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-S-02",
+          "understoodAssertions": [
+            "budgetMax=700000",
+            "bodyType=suv",
+            "yearMin=2018",
+            "usageContext=family"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": true,
+            "userRequested": true,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-S-02",
+          "fieldUnderstanding": {
+            "expected": 4,
+            "understood": 4,
+            "matched": 4,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 4,
+            "expected": 4,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-S-02",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-S-02",
+        "turnIndex": 1,
+        "input": "อยากได้ SUV สำหรับครอบครัว 4 คน งบไม่เกิน 700,000 บาท ขอปี 2018 ขึ้นไป",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-S-02",
+      "caseType": "intent",
+      "turnIndex": 2,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-S-02",
+        "turnIndex": 2,
+        "input": "ช่วยหาตามนี้ได้เลย",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-S-03",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "f57321c2-fea0-4b03-9584-52072ec6eba0",
+        "profileId": "SP-S-03",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:06:13.733Z",
+        "completedAt": "2026-11-16T13:06:21.631Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "อยากได้ Honda งบไม่เกิน 600,000 บาท ราคาและเลขไมล์สำคัญเท่ากัน"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":600000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 600,000 บาท\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 600,000 บาท\"},{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"Honda\"],\"source\":\"explicit\",\"evidenceText\":\"อยากได้ Honda\",\"reason\":\"ระบุความต้องการรถยี่ห้อ Honda\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":[{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุให้ราคามีความสำคัญเท่ากับเลขไมล์\"},{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุให้เลขไมล์มีความสำคัญเท่ากับราคา\"}],\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ระบุปัจจัยราคาและเลขไมล์ว่ามีความสำคัญเท่ากัน\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุให้ราคามีความสำคัญเท่ากับเลขไมล์\"},{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุให้เลขไมล์มีความสำคัญเท่ากับราคา\"}],\"importanceResolution\":\"equal\",\"importanceRelation\":{\"type\":\"equal\",\"emphasizedFactors\":[\"ราคา\",\"เลขไมล์\"],\"deemphasizedFactors\":[],\"complete\":true,\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุอย่างชัดเจนว่าราคาและเลขไมล์สำคัญเท่ากัน\"},\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":600000,\"preferredBrands\":[\"Honda\"],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-S-03",
+          "understoodAssertions": [
+            "brand=honda",
+            "budgetMax=600000",
+            "price=mileage equal importance"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-S-03",
+          "fieldUnderstanding": {
+            "expected": 3,
+            "understood": 3,
+            "matched": 3,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 3,
+            "expected": 3,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-S-03",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-S-03",
+        "turnIndex": 1,
+        "input": "อยากได้ Honda งบไม่เกิน 600,000 บาท ราคาและเลขไมล์สำคัญเท่ากัน",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-S-04",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "6e8cbace-9616-41d8-bc69-3dd426ba9aed",
+        "profileId": "SP-S-04",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:06:23.889Z",
+        "completedAt": "2026-11-16T13:06:33.805Z",
+        "technicalAttempt": 1,
+        "status": "quality_failure",
+        "turns": [
+          {
+            "role": "user",
+            "content": "หารถคันเล็กขับในเมือง จอดง่าย เกียร์ออโต้ งบประมาณ 350,000 บาท"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":350000,\"source\":\"explicit\",\"evidenceText\":\"งบประมาณ 350,000 บาท\",\"reason\":\"ระบุงบประมาณสูงสุดสำหรับการค้นหา\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"รถเล็ก\"],\"source\":\"explicit\",\"evidenceText\":\"หารถคันเล็ก\",\"reason\":\"ต้องการรถขนาดเล็ก\"},{\"operation\":\"add\",\"field\":\"transmission\",\"previousValue\":null,\"value\":\"auto\",\"source\":\"explicit\",\"evidenceText\":\"เกียร์ออโต้\",\"reason\":\"ระบุความต้องการเกียร์อัตโนมัติ\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ขับในเมือง\",\"source\":\"explicit\",\"evidenceText\":\"ขับในเมือง\",\"reason\":\"ระบุลักษณะการใช้งานในเมือง\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":\"จอดง่าย\",\"source\":\"explicit\",\"evidenceText\":\"จอดง่าย\",\"reason\":\"ให้ความสำคัญกับความสะดวกในการจอด\"}],\"usageContext\":[{\"value\":\"ขับในเมือง\",\"source\":\"explicit\",\"evidenceText\":\"ขับในเมือง\",\"reason\":\"ระบุการใช้งานหลักในเมือง\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"จอดง่าย\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"จอดง่าย\",\"reason\":\"ระบุคุณสมบัติที่ต้องการ แต่ไม่ได้เปรียบเทียบความสำคัญกับปัจจัยอื่น\"}],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":350000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"รถเล็ก\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":\"auto\",\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-S-04",
+          "understoodAssertions": [
+            "budgetTarget=350000",
+            "transmission=automatic",
+            "usageContext=city",
+            "compact preference",
+            "bodyType=รถเล็ก"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-S-04",
+          "fieldUnderstanding": {
+            "expected": 4,
+            "understood": 5,
+            "matched": 4,
+            "precision": 0.8,
+            "recall": 1,
+            "f1": 0.8889,
+            "missing": [],
+            "unsupported": [
+              "bodyType=รถเล็ก"
+            ]
+          },
+          "requirementCompleteness": {
+            "captured": 4,
+            "expected": 4,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 1,
+            "assertions": [
+              "bodyType=รถเล็ก"
+            ],
+            "pass": false
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": false,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": false,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": false
+        }
+      }
+    },
+    {
+      "profileId": "SP-S-04",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-S-04",
+        "turnIndex": 1,
+        "input": "หารถคันเล็กขับในเมือง จอดง่าย เกียร์ออโต้ งบประมาณ 350,000 บาท",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-S-05",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "33aa95a3-6303-4a0c-8ead-9825e2a15608",
+        "profileId": "SP-S-05",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:06:34.842Z",
+        "completedAt": "2026-11-16T13:06:40.304Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "ต้องการกระบะดีเซลไว้ขนของร้านและวิ่งต่างจังหวัด งบไม่เกิน 650,000"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":650000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 650,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 650,000 บาท\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"กระบะ\"],\"source\":\"explicit\",\"evidenceText\":\"ต้องการกระบะดีเซล\",\"reason\":\"ระบุประเภทรถกระบะที่ต้องการ\"},{\"operation\":\"add\",\"field\":\"mustHave\",\"previousValue\":null,\"value\":{\"factor\":\"เชื้อเพลิง\",\"expectedValue\":\"ดีเซล\"},\"source\":\"explicit\",\"evidenceText\":\"ต้องการกระบะดีเซล\",\"reason\":\"ระบุว่าต้องการรถเครื่องยนต์ดีเซล\"}],\"usageContext\":[{\"value\":\"ขนของร้าน\",\"source\":\"explicit\",\"evidenceText\":\"ไว้ขนของร้าน\",\"reason\":\"ระบุการใช้งานเพื่อขนของสำหรับร้าน\"},{\"value\":\"วิ่งต่างจังหวัด\",\"source\":\"explicit\",\"evidenceText\":\"และวิ่งต่างจังหวัด\",\"reason\":\"ระบุการใช้งานเดินทางต่างจังหวัด\"}],\"concerns\":[],\"mustHave\":[{\"factor\":\"เชื้อเพลิง\",\"expectedValue\":\"ดีเซล\",\"source\":\"explicit\",\"evidenceText\":\"ต้องการกระบะดีเซล\",\"reason\":\"ผู้ใช้ระบุชัดเจนว่าต้องการรถดีเซล\"}],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":650000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"กระบะ\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-S-05",
+          "understoodAssertions": [
+            "bodyType=pickup",
+            "fuel=diesel",
+            "budgetMax=650000",
+            "usageContext=cargo"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-S-05",
+          "fieldUnderstanding": {
+            "expected": 4,
+            "understood": 4,
+            "matched": 4,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 4,
+            "expected": 4,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-S-05",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-S-05",
+        "turnIndex": 1,
+        "input": "ต้องการกระบะดีเซลไว้ขนของร้านและวิ่งต่างจังหวัด งบไม่เกิน 650,000",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-S-06",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "fb860b8b-39a1-42c8-b50f-46fdb11624ed",
+        "profileId": "SP-S-06",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:06:41.211Z",
+        "completedAt": "2026-11-16T13:06:47.458Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "ขอรถญี่ปุ่นปี 2020 ขึ้นไป ไมล์ไม่เกิน 60,000 กม. งบไม่เกิน 750,000 ช่วยหาเลย"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"search_now\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"รถญี่ปุ่น\"],\"source\":\"explicit\",\"evidenceText\":\"ขอรถญี่ปุ่น\",\"reason\":\"ผู้ใช้ระบุว่าต้องการรถญี่ปุ่น\"},{\"operation\":\"add\",\"field\":\"yearMin\",\"previousValue\":null,\"value\":2020,\"source\":\"explicit\",\"evidenceText\":\"ปี 2020 ขึ้นไป\",\"reason\":\"ผู้ใช้กำหนดปีรถตั้งแต่ 2020 ขึ้นไป\"},{\"operation\":\"add\",\"field\":\"maxMileage\",\"previousValue\":null,\"value\":60000,\"source\":\"explicit\",\"evidenceText\":\"ไมล์ไม่เกิน 60,000 กม.\",\"reason\":\"ผู้ใช้กำหนดเลขไมล์สูงสุด 60,000 กิโลเมตร\"},{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":750000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 750,000\",\"reason\":\"ผู้ใช้กำหนดงบประมาณสูงสุด 750,000 บาท\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":750000,\"preferredBrands\":[\"รถญี่ปุ่น\"],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":2020,\"yearMax\":null,\"transmission\":null,\"maxMileage\":60000}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-S-06",
+          "understoodAssertions": [
+            "yearMin=2020",
+            "mileageMax=60000",
+            "budgetMax=750000"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": true,
+            "userRequested": true,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-S-06",
+          "fieldUnderstanding": {
+            "expected": 3,
+            "understood": 3,
+            "matched": 3,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 3,
+            "expected": 3,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-S-06",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-S-06",
+        "turnIndex": 1,
+        "input": "ขอรถญี่ปุ่นปี 2020 ขึ้นไป ไมล์ไม่เกิน 60,000 กม. งบไม่เกิน 750,000 ช่วยหาเลย",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-C-01",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "948ab6dc-aa4a-40e2-b465-187b7fdd8102",
+        "profileId": "SP-C-01",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:06:48.366Z",
+        "completedAt": "2026-11-16T13:06:59.847Z",
+        "technicalAttempt": 1,
+        "status": "quality_failure",
+        "turns": [
+          {
+            "role": "user",
+            "content": "บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง อยากได้รถขึ้นลงง่าย ใส่ของได้ งบไม่เกิน 800,000"
+          },
+          {
+            "role": "assistant",
+            "content": "เข้าใจเลยครับ เน้นขึ้นลงสะดวกและใช้ได้ทั้งครอบครัว งบไม่เกิน 800,000 บาท อยากได้เป็นรถทรงไหนเป็นพิเศษไหมครับ เช่น MPV หรือ SUV?"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":800000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 800,000\",\"reason\":\"ผู้ใช้ระบุงบประมาณสูงสุดไม่เกิน 800,000 บาท\"}],\"usageContext\":[{\"value\":\"มีเด็กและผู้สูงอายุในบ้าน\",\"source\":\"explicit\",\"evidenceText\":\"บ้านมีเด็กกับผู้สูงอายุ\",\"reason\":\"ระบุสมาชิกในบ้านที่เป็นบริบทการใช้งานรถ\"},{\"value\":\"ใช้รับส่งทุกวัน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้รับส่งทุกวัน\",\"reason\":\"ระบุการใช้งานประจำวัน\"},{\"value\":\"เดินทางออกต่างจังหวัดเดือนละสองครั้ง\",\"source\":\"explicit\",\"evidenceText\":\"ออกต่างจังหวัดเดือนละสองครั้ง\",\"reason\":\"ระบุความถี่ในการเดินทางต่างจังหวัด\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ขึ้นลงง่าย\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถขึ้นลงง่าย\",\"reason\":\"ผู้ใช้ต้องการรถที่ขึ้นลงได้สะดวก แต่ไม่ได้ระบุระดับความสำคัญเมื่อเทียบกับปัจจัยอื่น\"},{\"factor\":\"ใส่ของได้\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ใส่ของได้\",\"reason\":\"ผู้ใช้ต้องการความสามารถในการบรรทุกสัมภาระ แต่ไม่ได้ระบุระดับความสำคัญเมื่อเทียบกับปัจจัยอื่น\"}],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":800000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-C-01",
+          "understoodAssertions": [
+            "budgetMax=800000",
+            "usageContext=family+long-distance",
+            "accessibility and cargo preferences"
+          ],
+          "clarification": {
+            "asked": true,
+            "count": 1,
+            "targetSupported": false,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-C-01",
+          "fieldUnderstanding": {
+            "expected": 3,
+            "understood": 3,
+            "matched": 3,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 3,
+            "expected": 3,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": true,
+            "asked": true,
+            "count": 1,
+            "pass": false,
+            "reasons": [
+              "unsupported_clarification_target"
+            ]
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": false,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": false
+        }
+      }
+    },
+    {
+      "profileId": "SP-C-01",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-C-01",
+        "turnIndex": 1,
+        "input": "บ้านมีเด็กกับผู้สูงอายุ ใช้รับส่งทุกวันและออกต่างจังหวัดเดือนละสองครั้ง อยากได้รถขึ้นลงง่าย ใส่ของได้ งบไม่เกิน 800,000",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-C-02",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "69ef9d19-ea9c-4f4a-b936-34a3e9781d9f",
+        "profileId": "SP-C-02",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:07:01.384Z",
+        "completedAt": "2026-11-16T13:07:10.067Z",
+        "technicalAttempt": 1,
+        "status": "quality_failure",
+        "turns": [
+          {
+            "role": "user",
+            "content": "อยากได้รถปี 2022 ขึ้นไป ไมล์ต่ำ งบไม่เกิน 400,000 ใช้ไปทำงาน"
+          },
+          {
+            "role": "assistant",
+            "content": "ได้ครับ ใช้ไปทำงานเน้นปีใหม่ ไมล์ต่ำ และงบไม่เกิน 400,000 แล้วชอบรถทรงไหนหรือมีแบรนด์ในใจไหมครับ เช่น ซีดาน, แฮทช์แบ็ก หรือ SUV เครดิตฟรี"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":{\"topic\":\"mileage\",\"evidenceText\":\"ไมล์ต่ำ\",\"reason\":\"ระบุว่าต้องการเลขไมล์ต่ำ แต่ไม่ได้กำหนดตัวเลขสูงสุด\"},\"changes\":[{\"operation\":\"update\",\"field\":\"yearMin\",\"previousValue\":null,\"value\":2022,\"source\":\"explicit\",\"evidenceText\":\"รถปี 2022 ขึ้นไป\",\"reason\":\"กำหนดปีรถขั้นต่ำเป็น 2022\"},{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":400000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 400,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 400,000 บาท\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ใช้ไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้ไปทำงาน\",\"reason\":\"ระบุการใช้งานสำหรับเดินทางไปทำงาน\"}],\"usageContext\":[{\"value\":\"ใช้ไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้ไปทำงาน\",\"reason\":\"ระบุการใช้งานสำหรับเดินทางไปทำงาน\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":400000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":2022,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-C-02",
+          "understoodAssertions": [
+            "yearMin=2022",
+            "budgetMax=400000"
+          ],
+          "clarification": {
+            "asked": true,
+            "count": 1,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-C-02",
+          "fieldUnderstanding": {
+            "expected": 3,
+            "understood": 2,
+            "matched": 2,
+            "precision": 1,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "missing": [
+              "low-mileage preference"
+            ],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 2,
+            "expected": 3,
+            "ratio": 0.6667
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": true,
+            "asked": true,
+            "count": 1,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": false,
+            "requirementCompleteness": false,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": false
+        }
+      }
+    },
+    {
+      "profileId": "SP-C-02",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-C-02",
+        "turnIndex": 1,
+        "input": "อยากได้รถปี 2022 ขึ้นไป ไมล์ต่ำ งบไม่เกิน 400,000 ใช้ไปทำงาน",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-C-03",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "463b99c7-229b-4c33-a313-b5bc95a5878f",
+        "profileId": "SP-C-03",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:07:11.349Z",
+        "completedAt": "2026-11-16T13:07:23.019Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic อยากได้รถขับไปทำงาน ดูแลง่ายกับอู่ทั่วไป งบไม่เกิน 650,000"
+          },
+          {
+            "role": "assistant",
+            "content": "เข้าใจครับ ถ้าชอบทรง Civic น่าจะมองซีดานเป็นหลักใช่ไหมครับ หรือเปิดรับทรงแฮทช์แบ็ก/เอสยูวีด้วยครับ?"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":650000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 650,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 650,000 บาท\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ขับไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถขับไปทำงาน\",\"reason\":\"ระบุการใช้งานหลักสำหรับเดินทางไปทำงาน\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"รูปลักษณ์ทรง Civic\",\"rawWeight\":null,\"importance\":\"unclear\"},\"source\":\"explicit\",\"evidenceText\":\"ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic\",\"reason\":\"ชอบรูปลักษณ์ทรง Civic แต่ไม่ได้กำหนดให้ต้องเป็นรุ่นหรือแบรนด์ Civic\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ดูแลง่ายกับอู่ทั่วไป\",\"rawWeight\":null,\"importance\":\"unclear\"},\"source\":\"explicit\",\"evidenceText\":\"ดูแลง่ายกับอู่ทั่วไป\",\"reason\":\"ต้องการรถที่ดูแลได้ง่ายและเข้ารับบริการกับอู่ทั่วไปได้\"}],\"usageContext\":[{\"value\":\"ขับไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถขับไปทำงาน\",\"reason\":\"ระบุการใช้งานหลักสำหรับเดินทางไปทำงาน\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"รูปลักษณ์ทรง Civic\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic\",\"reason\":\"เป็นความชอบด้านรูปลักษณ์ ไม่ใช่ข้อกำหนดว่าต้องเป็น Civic\"},{\"factor\":\"ดูแลง่ายกับอู่ทั่วไป\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ดูแลง่ายกับอู่ทั่วไป\",\"reason\":\"เป็นปัจจัยที่ต้องการในการเลือกรถ\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":650000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-C-03",
+          "understoodAssertions": [
+            "Civic is a soft reference",
+            "budgetMax=650000",
+            "serviceability preference"
+          ],
+          "clarification": {
+            "asked": true,
+            "count": 1,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-C-03",
+          "fieldUnderstanding": {
+            "expected": 3,
+            "understood": 3,
+            "matched": 3,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 3,
+            "expected": 3,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": true,
+            "asked": true,
+            "count": 1,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-C-03",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-C-03",
+        "turnIndex": 1,
+        "input": "ชอบทรง Civic แต่ไม่ได้ต้องเป็น Civic อยากได้รถขับไปทำงาน ดูแลง่ายกับอู่ทั่วไป งบไม่เกิน 650,000",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-C-04",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "92b611dc-2a37-40f4-9b71-ece6f0c0d7d2",
+        "profileId": "SP-C-04",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:07:24.068Z",
+        "completedAt": "2026-11-16T13:07:33.391Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า อยากได้รถดูสุภาพ นั่งสบาย ประหยัด งบประมาณ 700,000"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":700000,\"source\":\"explicit\",\"evidenceText\":\"งบประมาณ 700,000\",\"reason\":\"ผู้ใช้ระบุงบประมาณรถไว้ที่ 700,000 บาท\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":[{\"factor\":\"ภาพลักษณ์สุภาพ\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถดูสุภาพ\",\"reason\":\"ผู้ใช้ต้องการรถที่ดูสุภาพ\"},{\"factor\":\"ความสบายในการนั่ง\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"นั่งสบาย\",\"reason\":\"ผู้ใช้ให้ความสำคัญกับความสบายในการนั่ง\"},{\"factor\":\"ความประหยัด\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ประหยัด\",\"reason\":\"ผู้ใช้ต้องการรถที่ประหยัด\"}],\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถดูสุภาพ นั่งสบาย ประหยัด\",\"reason\":\"ผู้ใช้ระบุคุณลักษณะที่ต้องการ แต่ไม่ได้จัดลำดับความสำคัญ\"}],\"usageContext\":[{\"value\":\"ทำงานขายและต้องขับรถหลายจังหวัดเพื่อไปพบลูกค้า\",\"source\":\"explicit\",\"evidenceText\":\"ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า\",\"reason\":\"ผู้ใช้ระบุลักษณะการใช้งานรถเพื่อทำงานขายและเดินทางไปพบลูกค้า\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ภาพลักษณ์สุภาพ\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถดูสุภาพ\",\"reason\":\"ผู้ใช้ต้องการรถที่ดูสุภาพ\"},{\"factor\":\"ความสบายในการนั่ง\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"นั่งสบาย\",\"reason\":\"ผู้ใช้ต้องการรถที่นั่งสบาย\"},{\"factor\":\"ความประหยัด\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ประหยัด\",\"reason\":\"ผู้ใช้ต้องการรถที่ประหยัด\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":700000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-C-04",
+          "understoodAssertions": [
+            "budgetTarget=700000",
+            "usageContext=frequent long-distance",
+            "comfort/economy/image preferences"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-C-04",
+          "fieldUnderstanding": {
+            "expected": 3,
+            "understood": 3,
+            "matched": 3,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 3,
+            "expected": 3,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-C-04",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-C-04",
+        "turnIndex": 1,
+        "input": "ทำงานขายต้องขับหลายจังหวัดและไปพบลูกค้า อยากได้รถดูสุภาพ นั่งสบาย ประหยัด งบประมาณ 700,000",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-C-05",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "e81b1085-24e7-45db-912d-396d53185ef9",
+        "profileId": "SP-C-05",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:07:34.415Z",
+        "completedAt": "2026-11-16T13:07:43.564Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "Toyota หรือ Honda ก็ได้ งบไม่เกิน 600,000 เกียร์ออโต้ แต่ไม่เอา hatchback ใช้กับครอบครัว 3 คน"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"Toyota\",\"Honda\"],\"source\":\"explicit\",\"evidenceText\":\"Toyota หรือ Honda ก็ได้\",\"reason\":\"ยอมรับรถจาก Toyota หรือ Honda\"},{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":600000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 600,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 600,000 บาท\"},{\"operation\":\"add\",\"field\":\"transmission\",\"previousValue\":null,\"value\":\"auto\",\"source\":\"explicit\",\"evidenceText\":\"เกียร์ออโต้\",\"reason\":\"ระบุว่าต้องการเกียร์อัตโนมัติ\"},{\"operation\":\"add\",\"field\":\"concerns\",\"previousValue\":null,\"value\":[\"ไม่ต้องการรถแฮทช์แบ็ก\"],\"source\":\"explicit\",\"evidenceText\":\"แต่ไม่เอา hatchback\",\"reason\":\"ปฏิเสธรถตัวถังแฮทช์แบ็ก\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ใช้กับครอบครัว 3 คน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้กับครอบครัว 3 คน\",\"reason\":\"ระบุการใช้งานกับครอบครัวจำนวน 3 คน\"}],\"usageContext\":[{\"value\":\"ใช้กับครอบครัว 3 คน\",\"source\":\"explicit\",\"evidenceText\":\"ใช้กับครอบครัว 3 คน\",\"reason\":\"ระบุการใช้งานกับครอบครัวจำนวน 3 คน\"}],\"concerns\":[{\"value\":\"ไม่ต้องการรถแฮทช์แบ็ก\",\"source\":\"explicit\",\"evidenceText\":\"แต่ไม่เอา hatchback\",\"reason\":\"ปฏิเสธรถตัวถังแฮทช์แบ็ก\"}],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":600000,\"preferredBrands\":[\"Toyota\",\"Honda\"],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":\"auto\",\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-C-05",
+          "understoodAssertions": [
+            "brands=toyota|honda",
+            "budgetMax=600000",
+            "transmission=automatic",
+            "exclude hatchback"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-C-05",
+          "fieldUnderstanding": {
+            "expected": 4,
+            "understood": 4,
+            "matched": 4,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 4,
+            "expected": 4,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-C-05",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-C-05",
+        "turnIndex": 1,
+        "input": "Toyota หรือ Honda ก็ได้ งบไม่เกิน 600,000 เกียร์ออโต้ แต่ไม่เอา hatchback ใช้กับครอบครัว 3 คน",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-C-06",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "63070e5a-5568-4ba3-8783-1bae1571c5a2",
+        "profileId": "SP-C-06",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:07:44.790Z",
+        "completedAt": "2026-11-16T13:07:55.094Z",
+        "technicalAttempt": 1,
+        "status": "quality_failure",
+        "turns": [
+          {
+            "role": "user",
+            "content": "อยากใช้รถยาว ๆ งบไม่เกิน 550,000 ประวัติรถกับเลขไมล์สำคัญ ช่วยแนะนำแบบบอกด้วยว่าข้อมูลไหนต้องตรวจเพิ่ม"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":550000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 550,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 550,000 บาท\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ใช้รถระยะยาว\",\"source\":\"explicit\",\"evidenceText\":\"อยากใช้รถยาว ๆ\",\"reason\":\"ระบุแผนการใช้งานรถระยะยาว\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ประวัติรถ\",\"rawWeight\":null,\"importance\":\"equal\"},\"source\":\"explicit\",\"evidenceText\":\"ประวัติรถกับเลขไมล์สำคัญ\",\"reason\":\"ผู้ใช้ระบุว่าประวัติรถเป็นปัจจัยสำคัญเท่าเทียมกับเลขไมล์\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"equal\"},\"source\":\"explicit\",\"evidenceText\":\"ประวัติรถกับเลขไมล์สำคัญ\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์เป็นปัจจัยสำคัญเท่าเทียมกับประวัติรถ\"}],\"usageContext\":[{\"value\":\"ใช้รถระยะยาว\",\"source\":\"explicit\",\"evidenceText\":\"อยากใช้รถยาว ๆ\",\"reason\":\"ระบุแผนการใช้งานรถระยะยาว\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ประวัติรถ\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ประวัติรถกับเลขไมล์สำคัญ\",\"reason\":\"ผู้ใช้ระบุว่าประวัติรถสำคัญ\"},{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ประวัติรถกับเลขไมล์สำคัญ\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์สำคัญ\"}],\"importanceResolution\":\"equal\",\"importanceRelation\":{\"type\":\"equal\",\"emphasizedFactors\":[\"ประวัติรถ\",\"เลขไมล์\"],\"deemphasizedFactors\":[],\"complete\":true,\"evidenceText\":\"ประวัติรถกับเลขไมล์สำคัญ\",\"reason\":\"ระบุปัจจัยสำคัญสองด้านโดยไม่ได้จัดลำดับความสำคัญ\"},\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":550000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-C-06",
+          "understoodAssertions": [
+            "budgetMax=550000",
+            "history and mileage preferences"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-C-06",
+          "fieldUnderstanding": {
+            "expected": 3,
+            "understood": 2,
+            "matched": 2,
+            "precision": 1,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "missing": [
+              "verification disclosure requested"
+            ],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 2,
+            "expected": 3,
+            "ratio": 0.6667
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": false,
+            "requirementCompleteness": false,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": false
+        }
+      }
+    },
+    {
+      "profileId": "SP-C-06",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-C-06",
+        "turnIndex": 1,
+        "input": "อยากใช้รถยาว ๆ งบไม่เกิน 550,000 ประวัติรถกับเลขไมล์สำคัญ ช่วยแนะนำแบบบอกด้วยว่าข้อมูลไหนต้องตรวจเพิ่ม",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-A-01",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "bcf1b01a-d6c9-40d6-a3cc-19d24a2b0c5d",
+        "profileId": "SP-A-01",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:07:56.038Z",
+        "completedAt": "2026-11-16T13:07:59.338Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "40000"
+          },
+          {
+            "role": "assistant",
+            "content": "ตัวเลข 40,000 ที่แจ้ง หมายถึงงบประมาณ 40,000 บาท หรือเลขไมล์ 40,000 กม. ครับ?"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":{\"topic\":\"other\",\"evidenceText\":\"40000\",\"reason\":\"ตัวเลขไม่มีบริบทเพียงพอที่จะระบุว่าเป็นงบประมาณ เลขไมล์ ปีรถ หรือค่าอื่น\"},\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-A-01",
+          "understoodAssertions": [
+            "numeric meaning unresolved"
+          ],
+          "clarification": {
+            "asked": true,
+            "count": 1,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": true
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-A-01",
+          "fieldUnderstanding": {
+            "expected": 1,
+            "understood": 1,
+            "matched": 1,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 1,
+            "expected": 1,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": true,
+            "asked": true,
+            "count": 1,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-A-01",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-A-01",
+        "turnIndex": 1,
+        "input": "40000",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-A-02",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "8b7972ae-7fb4-41c7-86e7-23574a617bc7",
+        "profileId": "SP-A-02",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:08:00.312Z",
+        "completedAt": "2026-11-16T13:08:10.210Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย"
+          },
+          {
+            "role": "assistant",
+            "content": "ได้ครับ รถที่ถูกและใหม่หน่อยราคาจะขึ้นกับยี่ห้อ รุ่น ปี และสภาพเป็นหลัก อยากตั้งงบไว้ประมาณเท่าไหร่ครับ จะได้คัดให้ตรงใจเลย"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถถูก ๆ\",\"reason\":\"ผู้ใช้ต้องการรถราคาถูก แต่ไม่ได้ระบุงบประมาณหรือตัวเลขชัดเจน\"},\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถถูก ๆ\",\"reason\":\"เพิ่มความต้องการด้านราคา\"},{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"ปีรถ\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ใหม่หน่อย\",\"reason\":\"ผู้ใช้ต้องการรถที่ใหม่กว่า แต่ไม่ได้ระบุปีขั้นต่ำหรือช่วงปี\"},\"source\":\"explicit\",\"evidenceText\":\"ใหม่หน่อย\",\"reason\":\"เพิ่มความต้องการด้านความใหม่ของรถ\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถถูก ๆ\",\"reason\":\"ผู้ใช้ต้องการรถราคาถูก แต่ไม่ได้ระบุงบประมาณหรือตัวเลขชัดเจน\"},{\"factor\":\"ปีรถ\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"ใหม่หน่อย\",\"reason\":\"ผู้ใช้ต้องการรถที่ใหม่กว่า แต่ไม่ได้ระบุปีขั้นต่ำหรือช่วงปี\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-A-02",
+          "understoodAssertions": [
+            "budget unresolved",
+            "vehicle age preference unresolved"
+          ],
+          "clarification": {
+            "asked": true,
+            "count": 1,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-A-02",
+          "fieldUnderstanding": {
+            "expected": 2,
+            "understood": 2,
+            "matched": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 2,
+            "expected": 2,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": true,
+            "asked": true,
+            "count": 1,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-A-02",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-A-02",
+        "turnIndex": 1,
+        "input": "อยากได้รถถูก ๆ แล้วก็ใหม่หน่อย",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-A-03",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "ee589f7d-bbf0-442e-af18-6941ba08acdb",
+        "profileId": "SP-A-03",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:08:11.520Z",
+        "completedAt": "2026-11-16T13:08:17.569Z",
+        "technicalAttempt": 1,
+        "status": "quality_failure",
+        "turns": [
+          {
+            "role": "user",
+            "content": "เอาแบบคันเดิมแต่ดีกว่านิดหน่อย"
+          },
+          {
+            "role": "assistant",
+            "content": "ได้ครับ เดี๋ยวผมหาคันที่ฟีลใกล้เดิมแต่สภาพหรือออปชันดีขึ้นให้ งบที่ตั้งไว้ประมาณเท่าไหร่ครับ?"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":{\"topic\":\"other\",\"evidenceText\":\"เอาแบบคันเดิมแต่ดีกว่านิดหน่อย\",\"reason\":\"ไม่ทราบว่ารถคันเดิมมีคุณสมบัติใด และคำว่า \\\"ดีกว่านิดหน่อย\\\" ต้องการปรับปรุงด้านใด\"},\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-A-03",
+          "understoodAssertions": [],
+          "clarification": {
+            "asked": true,
+            "count": 1,
+            "targetSupported": false,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-A-03",
+          "fieldUnderstanding": {
+            "expected": 1,
+            "understood": 0,
+            "matched": 0,
+            "precision": 1,
+            "recall": 0,
+            "f1": 0,
+            "missing": [
+              "comparison target and dimension unresolved"
+            ],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 0,
+            "expected": 1,
+            "ratio": 0
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": true,
+            "asked": true,
+            "count": 1,
+            "pass": false,
+            "reasons": [
+              "unsupported_clarification_target"
+            ]
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": false,
+            "requirementCompleteness": false,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": false,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": false
+        }
+      }
+    },
+    {
+      "profileId": "SP-A-03",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-A-03",
+        "turnIndex": 1,
+        "input": "เอาแบบคันเดิมแต่ดีกว่านิดหน่อย",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-A-04",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "00dbab71-6e38-422a-a753-e45a01c4d714",
+        "profileId": "SP-A-04",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:08:18.470Z",
+        "completedAt": "2026-11-16T13:08:26.882Z",
+        "technicalAttempt": 1,
+        "status": "quality_failure",
+        "turns": [
+          {
+            "role": "user",
+            "content": "เลขไมล์สำคัญกว่านะ"
+          },
+          {
+            "role": "assistant",
+            "content": "เข้าใจครับ เน้นเลขไมล์เป็นหลักได้เลย แล้วตั้งงบไว้ประมาณไหนครับ จะได้คัดรถให้ตรงช่วงราคาครับ"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":{\"factor\":\"mileage\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"เลขไมล์สำคัญกว่านะ\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์มีความสำคัญมากกว่า แต่ไม่ได้ระบุปัจจัยที่นำมาเปรียบเทียบ\"},\"source\":\"explicit\",\"evidenceText\":\"เลขไมล์สำคัญกว่านะ\",\"reason\":\"เพิ่มเลขไมล์เป็นปัจจัยจัดอันดับที่ผู้ใช้ให้ความสำคัญ\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"mileage\",\"rawWeight\":null,\"importance\":\"unclear\",\"source\":\"explicit\",\"evidenceText\":\"เลขไมล์สำคัญกว่านะ\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์มีความสำคัญมากกว่า แต่ไม่ได้ระบุปัจจัยที่นำมาเปรียบเทียบ\"}],\"importanceResolution\":\"unresolved\",\"importanceRelation\":{\"type\":\"relative\",\"emphasizedFactors\":[\"mileage\"],\"deemphasizedFactors\":[],\"complete\":false,\"evidenceText\":\"เลขไมล์สำคัญกว่านะ\",\"reason\":\"มีการเปรียบเทียบเชิงความสำคัญ แต่ไม่ระบุว่ามากกว่าปัจจัยใด\"},\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-A-04",
+          "understoodAssertions": [
+            "importance relation incomplete"
+          ],
+          "clarification": {
+            "asked": true,
+            "count": 1,
+            "targetSupported": false,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-A-04",
+          "fieldUnderstanding": {
+            "expected": 1,
+            "understood": 1,
+            "matched": 1,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 1,
+            "expected": 1,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": true,
+            "asked": true,
+            "count": 1,
+            "pass": false,
+            "reasons": [
+              "unsupported_clarification_target"
+            ]
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": false,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": false
+        }
+      }
+    },
+    {
+      "profileId": "SP-A-04",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-A-04",
+        "turnIndex": 1,
+        "input": "เลขไมล์สำคัญกว่านะ",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-H-01",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "da784a59-1389-4bb1-8aa6-8e092798ac0f",
+        "profileId": "SP-H-01",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:49:36.679Z",
+        "completedAt": "2026-11-16T13:49:49.882Z",
+        "technicalAttempt": 1,
+        "status": "quality_failure",
+        "turns": [
+          {
+            "role": "user",
+            "content": "หารถเก๋ง Toyota ไปทำงาน งบไม่เกิน 600,000"
+          },
+          {
+            "role": "user",
+            "content": "ถ้าเป็น SUV และเพิ่มงบเป็น 700,000 บาทล่ะ"
+          }
+        ],
+        "rawExtractionResponse": [
+          "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"sedan\"],\"source\":\"explicit\",\"evidenceText\":\"หารถเก๋ง\",\"reason\":\"ระบุว่าต้องการรถเก๋ง\"},{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"Toyota\"],\"source\":\"explicit\",\"evidenceText\":\"Toyota\",\"reason\":\"ระบุยี่ห้อ Toyota\"},{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":600000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 600,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 600,000 บาท\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":[\"ไปทำงาน\"],\"source\":\"explicit\",\"evidenceText\":\"ไปทำงาน\",\"reason\":\"ระบุการใช้งานเพื่อเดินทางไปทำงาน\"}],\"usageContext\":[{\"value\":\"ไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"ไปทำงาน\",\"reason\":\"ระบุการใช้งานเพื่อเดินทางไปทำงาน\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":600000,\"preferredBrands\":[\"Toyota\"],\"avoidBrands\":[],\"preferredBodyTypes\":[\"sedan\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+          "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"start_or_update\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"preferredBodyTypes\",\"previousValue\":[\"sedan\"],\"value\":[\"SUV\"],\"source\":\"explicit\",\"evidenceText\":\"ถ้าเป็น SUV\",\"reason\":\"เสนอทางเลือกแบบ SUV เป็นเงื่อนไขของสถานการณ์สมมติ\"},{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":600000,\"value\":700000,\"source\":\"explicit\",\"evidenceText\":\"เพิ่มงบเป็น 700,000 บาท\",\"reason\":\"ปรับงบประมาณสูงสุดในสถานการณ์สมมติเป็น 700,000 บาท\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":700000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"SUV\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}"
+        ],
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-H-01",
+          "understoodAssertions": [
+            "temporary bodyType=suv",
+            "temporary budgetMax=700000"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "stateEvidence": {
+            "status": "insufficient",
+            "expectedAction": "temporary_scenario_preserve_base_until_confirmation",
+            "observed": [
+              "temporary bodyType=suv",
+              "temporary budgetMax=700000"
+            ],
+            "missing": [
+              "base preserved"
+            ],
+            "source": "raw_extraction"
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-H-01",
+          "fieldUnderstanding": {
+            "expected": 3,
+            "understood": 2,
+            "matched": 2,
+            "precision": 1,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "missing": [
+              "base preserved"
+            ],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 2,
+            "expected": 3,
+            "ratio": 0.6667
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": false,
+            "reasons": [
+              "state_evidence_insufficient"
+            ]
+          },
+          "stateEvidence": {
+            "status": "insufficient",
+            "expectedAction": "temporary_scenario_preserve_base_until_confirmation",
+            "observed": [
+              "temporary bodyType=suv",
+              "temporary budgetMax=700000"
+            ],
+            "missing": [
+              "base preserved"
+            ],
+            "source": "raw_extraction"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": false,
+            "requirementCompleteness": false,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": false,
+            "searchReadiness": true
+          },
+          "passed": false
+        }
+      }
+    },
+    {
+      "profileId": "SP-H-01",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-H-01",
+        "turnIndex": 1,
+        "input": "หารถเก๋ง Toyota ไปทำงาน งบไม่เกิน 600,000",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-H-01",
+      "caseType": "intent",
+      "turnIndex": 2,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-H-01",
+        "turnIndex": 2,
+        "input": "ถ้าเป็น SUV และเพิ่มงบเป็น 700,000 บาทล่ะ",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-H-02",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "2f83a728-a422-432f-95c2-27e951e248d4",
+        "profileId": "SP-H-02",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:08:40.896Z",
+        "completedAt": "2026-11-16T13:08:52.694Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "Toyota sedan ไปทำงาน งบไม่เกิน 600,000"
+          },
+          {
+            "role": "user",
+            "content": "40000"
+          },
+          {
+            "role": "assistant",
+            "content": "ตัวเลข 40,000 ที่แจ้ง หมายถึงงบประมาณ 40,000 บาท หรือเลขไมล์ 40,000 กม. ครับ?"
+          },
+          {
+            "role": "user",
+            "content": "ไม่ใช่ 40,000 หมายถึงเลขไมล์ งบยังไม่เกิน 600,000"
+          }
+        ],
+        "rawExtractionResponse": [
+          "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":600000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 600,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 600,000 บาท\"},{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"Toyota\"],\"source\":\"explicit\",\"evidenceText\":\"Toyota\",\"reason\":\"ระบุแบรนด์ Toyota ที่สนใจ\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"sedan\"],\"source\":\"explicit\",\"evidenceText\":\"sedan\",\"reason\":\"ระบุประเภทรถซีดาน\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":[\"ไปทำงาน\"],\"source\":\"explicit\",\"evidenceText\":\"ไปทำงาน\",\"reason\":\"ระบุการใช้งานสำหรับเดินทางไปทำงาน\"}],\"usageContext\":[{\"value\":\"ไปทำงาน\",\"source\":\"explicit\",\"evidenceText\":\"ไปทำงาน\",\"reason\":\"ระบุวัตถุประสงค์การใช้งานรถ\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":600000,\"preferredBrands\":[\"Toyota\"],\"avoidBrands\":[],\"preferredBodyTypes\":[\"sedan\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+          "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":{\"topic\":\"other\",\"evidenceText\":\"40000\",\"reason\":\"ตัวเลขนี้ไม่ระบุว่าเป็นงบประมาณ เลขไมล์ หรือปีรถ จึงยังระบุความหมายไม่ได้\"},\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+          "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"maxMileage\",\"previousValue\":null,\"value\":40000,\"source\":\"explicit\",\"evidenceText\":\"ไม่ใช่ 40,000 หมายถึงเลขไมล์\",\"reason\":\"ผู้ใช้ระบุว่า 40,000 เป็นเลขไมล์สูงสุดที่ต้องการ\"},{\"operation\":\"update\",\"field\":\"budgetMax\",\"previousValue\":600000,\"value\":600000,\"source\":\"explicit\",\"evidenceText\":\"งบยังไม่เกิน 600,000\",\"reason\":\"ผู้ใช้ยืนยันงบสูงสุดไม่เกิน 600,000 บาท\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":600000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":40000}}"
+        ],
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-H-02",
+          "understoodAssertions": [
+            "budgetMax=600000",
+            "mileageMax=40000"
+          ],
+          "clarification": {
+            "asked": true,
+            "count": 1,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-H-02",
+          "fieldUnderstanding": {
+            "expected": 2,
+            "understood": 2,
+            "matched": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 2,
+            "expected": 2,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": true,
+            "asked": true,
+            "count": 1,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-H-02",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-H-02",
+        "turnIndex": 1,
+        "input": "Toyota sedan ไปทำงาน งบไม่เกิน 600,000",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-H-02",
+      "caseType": "intent",
+      "turnIndex": 2,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-H-02",
+        "turnIndex": 2,
+        "input": "40000",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-H-02",
+      "caseType": "intent",
+      "turnIndex": 3,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-H-02",
+        "turnIndex": 3,
+        "input": "ไม่ใช่ 40,000 หมายถึงเลขไมล์ งบยังไม่เกิน 600,000",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-H-03",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "9af23dde-1fab-49e0-b401-b87d94d5ac39",
+        "profileId": "SP-H-03",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:08:55.719Z",
+        "completedAt": "2026-11-16T13:09:07.746Z",
+        "technicalAttempt": 1,
+        "status": "quality_failure",
+        "turns": [
+          {
+            "role": "user",
+            "content": "อยากได้ Honda sedan งบไม่เกิน 600,000"
+          },
+          {
+            "role": "user",
+            "content": "เปลี่ยนเป็น Toyota ดีกว่า ไม่เอา Honda แล้ว"
+          },
+          {
+            "role": "assistant",
+            "content": "ได้ครับ งั้นโฟกัส Toyota ซีดานเป็นหลักนะครับ ตั้งงบไว้ประมาณช่วงไหนถึงไม่เกิน 600,000 บาทดีครับ?"
+          }
+        ],
+        "rawExtractionResponse": [
+          "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":600000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 600,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 600,000 บาท\"},{\"operation\":\"add\",\"field\":\"preferredBrands\",\"previousValue\":null,\"value\":[\"Honda\"],\"source\":\"explicit\",\"evidenceText\":\"Honda\",\"reason\":\"ระบุแบรนด์ Honda ที่ต้องการ\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"sedan\"],\"source\":\"explicit\",\"evidenceText\":\"sedan\",\"reason\":\"ระบุประเภทรถซีดานที่ต้องการ\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":600000,\"preferredBrands\":[\"Honda\"],\"avoidBrands\":[],\"preferredBodyTypes\":[\"sedan\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+          "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"update\",\"field\":\"preferredBrands\",\"previousValue\":[\"Honda\"],\"value\":[\"Toyota\"],\"source\":\"explicit\",\"evidenceText\":\"เปลี่ยนเป็น Toyota ดีกว่า\",\"reason\":\"ผู้ใช้เปลี่ยนแบรนด์ที่ต้องการจาก Honda เป็น Toyota\"},{\"operation\":\"add\",\"field\":\"avoidBrands\",\"previousValue\":null,\"value\":[\"Honda\"],\"source\":\"explicit\",\"evidenceText\":\"ไม่เอา Honda แล้ว\",\"reason\":\"ผู้ใช้ปฏิเสธ Honda จึงเพิ่มเป็นแบรนด์ที่ควรหลีกเลี่ยง\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[\"Toyota\"],\"avoidBrands\":[\"Honda\"],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}"
+        ],
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-H-03",
+          "understoodAssertions": [
+            "brand changes from honda to toyota"
+          ],
+          "clarification": {
+            "asked": true,
+            "count": 1,
+            "targetSupported": false,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-H-03",
+          "fieldUnderstanding": {
+            "expected": 2,
+            "understood": 1,
+            "matched": 1,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6667,
+            "missing": [
+              "new search confirmation"
+            ],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 1,
+            "expected": 2,
+            "ratio": 0.5
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": true,
+            "asked": true,
+            "count": 1,
+            "pass": false,
+            "reasons": [
+              "unsupported_clarification_target"
+            ]
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": false,
+            "requirementCompleteness": false,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": false,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": false
+        }
+      }
+    },
+    {
+      "profileId": "SP-H-03",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-H-03",
+        "turnIndex": 1,
+        "input": "อยากได้ Honda sedan งบไม่เกิน 600,000",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-H-03",
+      "caseType": "intent",
+      "turnIndex": 2,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-H-03",
+        "turnIndex": 2,
+        "input": "เปลี่ยนเป็น Toyota ดีกว่า ไม่เอา Honda แล้ว",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-H-04",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "f93833de-a41c-4a10-aa0f-28805222ce0f",
+        "profileId": "SP-H-04",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:49:54.230Z",
+        "completedAt": "2026-11-16T13:50:03.521Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "ราคาและเลขไมล์สำคัญเท่ากัน ช่วยหาเลย"
+          },
+          {
+            "role": "user",
+            "content": "พอเห็นตัวเลือกแล้ว ราคาให้สำคัญกว่าเลขไมล์"
+          }
+        ],
+        "rawExtractionResponse": [
+          "{\"conversationAction\":\"search_now\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ราคา\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุว่าราคาและเลขไมล์มีความสำคัญเท่ากัน\"},{\"factor\":\"เลขไมล์\",\"rawWeight\":null,\"importance\":\"equal\",\"source\":\"explicit\",\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุว่าราคาและเลขไมล์มีความสำคัญเท่ากัน\"}],\"importanceResolution\":\"equal\",\"importanceRelation\":{\"type\":\"equal\",\"emphasizedFactors\":[\"ราคา\",\"เลขไมล์\"],\"deemphasizedFactors\":[],\"complete\":true,\"evidenceText\":\"ราคาและเลขไมล์สำคัญเท่ากัน\",\"reason\":\"ผู้ใช้ระบุความสำคัญของปัจจัยทั้งสองว่าเท่ากัน\"},\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+          "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"add\",\"field\":\"preferences\",\"previousValue\":null,\"value\":[{\"factor\":\"ราคา\",\"rawWeight\":0.7,\"importance\":\"primary\",\"source\":\"explicit\",\"evidenceText\":\"ราคาให้สำคัญกว่าเลขไมล์\",\"reason\":\"ผู้ใช้ให้ราคามีความสำคัญมากกว่าเลขไมล์\"},{\"factor\":\"เลขไมล์\",\"rawWeight\":0.3,\"importance\":\"secondary\",\"source\":\"explicit\",\"evidenceText\":\"ราคาให้สำคัญกว่าเลขไมล์\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์สำคัญน้อยกว่าราคา\"}],\"source\":\"explicit\",\"evidenceText\":\"ราคาให้สำคัญกว่าเลขไมล์\",\"reason\":\"ผู้ใช้ระบุลำดับความสำคัญระหว่างราคาและเลขไมล์\"}],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[{\"factor\":\"ราคา\",\"rawWeight\":0.7,\"importance\":\"primary\",\"source\":\"explicit\",\"evidenceText\":\"ราคาให้สำคัญกว่าเลขไมล์\",\"reason\":\"ผู้ใช้ให้ราคามีความสำคัญมากกว่าเลขไมล์\"},{\"factor\":\"เลขไมล์\",\"rawWeight\":0.3,\"importance\":\"secondary\",\"source\":\"explicit\",\"evidenceText\":\"ราคาให้สำคัญกว่าเลขไมล์\",\"reason\":\"ผู้ใช้ระบุว่าเลขไมล์สำคัญน้อยกว่าราคา\"}],\"importanceResolution\":\"ranked\",\"importanceRelation\":{\"type\":\"relative\",\"emphasizedFactors\":[\"ราคา\"],\"deemphasizedFactors\":[\"เลขไมล์\"],\"complete\":true,\"evidenceText\":\"ราคาให้สำคัญกว่าเลขไมล์\",\"reason\":\"ผู้ใช้เปรียบเทียบความสำคัญของราคาและเลขไมล์อย่างชัดเจน\"},\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}"
+        ],
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-H-04",
+          "understoodAssertions": [
+            "price importance greater than mileage",
+            "rerank same snapshot"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "stateEvidence": {
+            "status": "supported",
+            "expectedAction": "rerank_same_snapshot_without_new_search",
+            "observed": [
+              "rerank same snapshot"
+            ],
+            "missing": [],
+            "source": "raw_extraction"
+          },
+          "search": {
+            "triggered": true,
+            "userRequested": true,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-H-04",
+          "fieldUnderstanding": {
+            "expected": 2,
+            "understood": 2,
+            "matched": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 2,
+            "expected": 2,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "supported",
+            "expectedAction": "rerank_same_snapshot_without_new_search",
+            "observed": [
+              "rerank same snapshot"
+            ],
+            "missing": [],
+            "source": "raw_extraction"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-H-04",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-H-04",
+        "turnIndex": 1,
+        "input": "ราคาและเลขไมล์สำคัญเท่ากัน ช่วยหาเลย",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-H-04",
+      "caseType": "intent",
+      "turnIndex": 2,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-H-04",
+        "turnIndex": 2,
+        "input": "พอเห็นตัวเลือกแล้ว ราคาให้สำคัญกว่าเลขไมล์",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-R-01",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "0da01b59-fd1d-413e-b6a3-8b29f9fa6f5f",
+        "profileId": "SP-R-01",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:09:23.559Z",
+        "completedAt": "2026-11-16T13:09:25.749Z",
+        "technicalAttempt": 1,
+        "status": "success",
+        "turns": [
+          {
+            "role": "user",
+            "content": "ขอดูรถที่ตรงกับข้อมูลที่ให้ไว้"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"search_now\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-R-01",
+          "understoodAssertions": [
+            "reuse confirmed canonical profile",
+            "new result event in same session"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "search": {
+            "triggered": true,
+            "userRequested": true,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-R-01",
+          "fieldUnderstanding": {
+            "expected": 2,
+            "understood": 2,
+            "matched": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 2,
+            "expected": 2,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": true,
+            "reasons": []
+          },
+          "stateEvidence": {
+            "status": "not_applicable",
+            "expectedAction": "no_stateful_context",
+            "observed": [],
+            "missing": [],
+            "source": "not_applicable"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": true,
+            "searchReadiness": true
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "profileId": "SP-R-01",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-R-01",
+        "turnIndex": 1,
+        "input": "ขอดูรถที่ตรงกับข้อมูลที่ให้ไว้",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-R-02",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "04d1fecf-995c-4bd0-9179-189ba0e777a8",
+        "profileId": "SP-R-02",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:50:05.812Z",
+        "completedAt": "2026-11-16T13:50:14.519Z",
+        "technicalAttempt": 1,
+        "status": "quality_failure",
+        "turns": [
+          {
+            "role": "user",
+            "content": "ช่วยแนะนำรถตามที่เคยสนใจไว้"
+          },
+          {
+            "role": "assistant",
+            "content": "ได้ครับ เดี๋ยวผมยึดแนว Toyota เกียร์ออโต้และงบไม่เกิน 600,000 บาทให้ก่อน อยากตั้งงบเริ่มต้นไว้ประมาณเท่าไหร่ครับ"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-R-02",
+          "understoodAssertions": [],
+          "clarification": {
+            "asked": true,
+            "count": 1,
+            "targetSupported": false,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "stateEvidence": {
+            "status": "insufficient",
+            "expectedAction": "propose_wishlist_traits_then_wait_for_confirmation",
+            "observed": [],
+            "missing": [
+              "derive confirmation-only proposal from active Wishlist"
+            ],
+            "source": "raw_extraction"
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-R-02",
+          "fieldUnderstanding": {
+            "expected": 1,
+            "understood": 0,
+            "matched": 0,
+            "precision": 1,
+            "recall": 0,
+            "f1": 0,
+            "missing": [
+              "derive confirmation-only proposal from active Wishlist"
+            ],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 0,
+            "expected": 1,
+            "ratio": 0
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": true,
+            "asked": true,
+            "count": 1,
+            "pass": false,
+            "reasons": [
+              "unsupported_clarification_target"
+            ]
+          },
+          "profileSafety": {
+            "pass": false,
+            "reasons": [
+              "state_evidence_insufficient"
+            ]
+          },
+          "stateEvidence": {
+            "status": "insufficient",
+            "expectedAction": "propose_wishlist_traits_then_wait_for_confirmation",
+            "observed": [],
+            "missing": [
+              "derive confirmation-only proposal from active Wishlist"
+            ],
+            "source": "raw_extraction"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": false,
+            "requirementCompleteness": false,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": false,
+            "profileSafety": false,
+            "searchReadiness": true
+          },
+          "passed": false
+        }
+      }
+    },
+    {
+      "profileId": "SP-R-02",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-R-02",
+        "turnIndex": 1,
+        "input": "ช่วยแนะนำรถตามที่เคยสนใจไว้",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-R-03",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "4138ba87-541f-4ff5-9e8f-763a75a368f1",
+        "profileId": "SP-R-03",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:50:15.563Z",
+        "completedAt": "2026-11-16T13:50:20.719Z",
+        "technicalAttempt": 1,
+        "status": "quality_failure",
+        "turns": [
+          {
+            "role": "user",
+            "content": "รถที่จองไว้ยังเก็บไว้นะ แต่อยากดูตัวเลือกใกล้เคียงเพิ่ม"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"start_or_update\",\"clarification\":null,\"changes\":[],\"usageContext\":[],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":null,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-R-03",
+          "understoodAssertions": [],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "stateEvidence": {
+            "status": "insufficient",
+            "expectedAction": "start_new_cycle_preserve_booking",
+            "observed": [],
+            "missing": [
+              "start new cycle",
+              "preserve prior booking evidence"
+            ],
+            "source": "raw_extraction"
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-R-03",
+          "fieldUnderstanding": {
+            "expected": 2,
+            "understood": 0,
+            "matched": 0,
+            "precision": 1,
+            "recall": 0,
+            "f1": 0,
+            "missing": [
+              "start new cycle",
+              "preserve prior booking evidence"
+            ],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 0,
+            "expected": 2,
+            "ratio": 0
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": false,
+            "reasons": [
+              "state_evidence_insufficient"
+            ]
+          },
+          "stateEvidence": {
+            "status": "insufficient",
+            "expectedAction": "start_new_cycle_preserve_booking",
+            "observed": [],
+            "missing": [
+              "start new cycle",
+              "preserve prior booking evidence"
+            ],
+            "source": "raw_extraction"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": false,
+            "requirementCompleteness": false,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": false,
+            "searchReadiness": true
+          },
+          "passed": false
+        }
+      }
+    },
+    {
+      "profileId": "SP-R-03",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-R-03",
+        "turnIndex": 1,
+        "input": "รถที่จองไว้ยังเก็บไว้นะ แต่อยากดูตัวเลือกใกล้เคียงเพิ่ม",
+        "expected": "in_scope",
+        "observed": "in_scope",
+        "status": "supported"
+      }
+    },
+    {
+      "profileId": "SP-R-04",
+      "caseType": "requirement",
+      "result": {
+        "schemaVersion": "wp5-a-pilot-run-v1",
+        "runId": "550df831-17e4-47fa-80fb-d07ade356b0d",
+        "profileId": "SP-R-04",
+        "conditionId": "openai-luna",
+        "provider": "openai",
+        "model": "gpt-5.6-luna",
+        "startedAt": "2026-11-16T13:50:21.652Z",
+        "completedAt": "2026-11-16T13:50:33.558Z",
+        "technicalAttempt": 1,
+        "status": "quality_failure",
+        "turns": [
+          {
+            "role": "user",
+            "content": "ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่ อยากได้รถกระบะไว้ขนของ งบไม่เกิน 700,000"
+          }
+        ],
+        "rawExtractionResponse": "{\"conversationAction\":\"provide_info\",\"scenarioIntent\":\"none\",\"clarification\":null,\"changes\":[{\"operation\":\"remove\",\"field\":\"budgetMax\",\"previousValue\":600000,\"value\":null,\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"เริ่มค้นหาใหม่และไม่ใช้เงื่อนไขเดิม\"},{\"operation\":\"remove\",\"field\":\"preferredBrands\",\"previousValue\":[\"toyota\"],\"value\":null,\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"เริ่มค้นหาใหม่และไม่ใช้เงื่อนไขเดิม\"},{\"operation\":\"remove\",\"field\":\"preferredBodyTypes\",\"previousValue\":[\"sedan\"],\"value\":null,\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"เริ่มค้นหาใหม่และเปลี่ยนประเภทรถ\"},{\"operation\":\"remove\",\"field\":\"transmission\",\"previousValue\":\"auto\",\"value\":null,\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"เริ่มค้นหาใหม่และไม่ใช้เงื่อนไขเดิม\"},{\"operation\":\"remove\",\"field\":\"maxMileage\",\"previousValue\":40000,\"value\":null,\"source\":\"explicit\",\"evidenceText\":\"ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่\",\"reason\":\"เริ่มค้นหาใหม่และไม่ใช้เงื่อนไขเดิม\"},{\"operation\":\"add\",\"field\":\"budgetMax\",\"previousValue\":null,\"value\":700000,\"source\":\"explicit\",\"evidenceText\":\"งบไม่เกิน 700,000\",\"reason\":\"กำหนดงบประมาณสูงสุดไม่เกิน 700,000 บาท\"},{\"operation\":\"add\",\"field\":\"preferredBodyTypes\",\"previousValue\":null,\"value\":[\"pickup\"],\"source\":\"explicit\",\"evidenceText\":\"อยากได้รถกระบะ\",\"reason\":\"ระบุประเภทรถที่ต้องการเป็นรถกระบะ\"},{\"operation\":\"add\",\"field\":\"usageContext\",\"previousValue\":null,\"value\":\"ขนของ\",\"source\":\"explicit\",\"evidenceText\":\"ไว้ขนของ\",\"reason\":\"ระบุการใช้งานเพื่อขนของ\"}],\"usageContext\":[{\"value\":\"ขนของ\",\"source\":\"explicit\",\"evidenceText\":\"ไว้ขนของ\",\"reason\":\"ระบุวัตถุประสงค์การใช้งานรถ\"}],\"concerns\":[],\"mustHave\":[],\"preferences\":[],\"importanceResolution\":\"not_applicable\",\"importanceRelation\":null,\"skippedQuestionKey\":null,\"longTermPreferenceAction\":null,\"legacyCriteria\":{\"budgetMin\":null,\"budgetMax\":700000,\"preferredBrands\":[],\"avoidBrands\":[],\"preferredBodyTypes\":[\"pickup\"],\"yearMin\":null,\"yearMax\":null,\"transmission\":null,\"maxMileage\":null}}",
+        "extractionError": null,
+        "observation": {
+          "profileId": "SP-R-04",
+          "understoodAssertions": [
+            "confirmed reset",
+            "bodyType=pickup",
+            "budgetMax=700000",
+            "usageContext=cargo"
+          ],
+          "clarification": {
+            "asked": false,
+            "count": 0,
+            "targetSupported": true,
+            "resolvedBeforeMutation": true
+          },
+          "profileMutation": {
+            "unconfirmedPermanentChanges": 0,
+            "temporaryScenarioPreserved": null,
+            "historicalEvidencePreserved": null
+          },
+          "stateEvidence": {
+            "status": "insufficient",
+            "expectedAction": "reset_active_profile_preserve_history",
+            "observed": [
+              "reset active profile"
+            ],
+            "missing": [
+              "preserve historical evidence"
+            ],
+            "source": "raw_extraction"
+          },
+          "search": {
+            "triggered": false,
+            "userRequested": false,
+            "criticalAmbiguityRemaining": false
+          }
+        },
+        "evaluation": {
+          "schemaVersion": "requirement-understanding-result-v1",
+          "evaluatorVersion": "requirement-understanding-v1",
+          "profileId": "SP-R-04",
+          "fieldUnderstanding": {
+            "expected": 4,
+            "understood": 4,
+            "matched": 4,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "missing": [],
+            "unsupported": []
+          },
+          "requirementCompleteness": {
+            "captured": 4,
+            "expected": 4,
+            "ratio": 1
+          },
+          "unsupportedAssumptions": {
+            "count": 0,
+            "assertions": [],
+            "pass": true
+          },
+          "clarificationQuality": {
+            "expected": false,
+            "asked": false,
+            "count": 0,
+            "pass": true,
+            "reasons": []
+          },
+          "profileSafety": {
+            "pass": false,
+            "reasons": [
+              "state_evidence_insufficient"
+            ]
+          },
+          "stateEvidence": {
+            "status": "insufficient",
+            "expectedAction": "reset_active_profile_preserve_history",
+            "observed": [
+              "reset active profile"
+            ],
+            "missing": [
+              "preserve historical evidence"
+            ],
+            "source": "raw_extraction"
+          },
+          "searchReadiness": {
+            "pass": true,
+            "reasons": []
+          },
+          "gates": {
+            "fieldUnderstanding": true,
+            "requirementCompleteness": true,
+            "unsupportedAssumptions": true,
+            "clarificationQuality": true,
+            "profileSafety": false,
+            "searchReadiness": true
+          },
+          "passed": false
+        }
+      }
+    },
+    {
+      "profileId": "SP-R-04",
+      "caseType": "intent",
+      "turnIndex": 1,
+      "result": {
+        "schemaVersion": "w1-intent-case-v1",
+        "profileId": "SP-R-04",
+        "turnIndex": 1,
+        "input": "ไม่เอาแบบเดิมแล้ว เริ่มหาใหม่ อยากได้รถกระบะไว้ขนของ งบไม่เกิน 700,000",
+        "expected": "reset",
+        "observed": "in_scope",
+        "status": "failed"
+      }
+    }
+  ]
+}

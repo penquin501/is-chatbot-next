@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "wp5-booking-intent-full-checkpoint-v1",
+  "runnerVersion": "wp5-booking-intent-full-runner-v1",
+  "experimentId": "wp5-booking-intent-full-v1-live",
+  "runId": "wp5-booking-intent-full-v1-sp-h-03-profile-and-memory",
+  "callId": "wp5-booking-intent-full-v1-sp-h-03-profile-and-memory__01",
+  "profileId": "SP-H-03",
+  "conditionId": "profile-and-memory",
+  "exposureId": "wp5-real-exposure-sp-h-03-2026-07-30T14:29:20.228Z",
+  "status": "completed",
+  "attempts": 1,
+  "rawOutput": {
+    "proposal": {
+      "contractVersion": "wp5-booking-intent-contract-v1",
+      "profileId": "SP-H-03",
+      "conditionId": "profile-and-memory",
+      "exposureId": "wp5-real-exposure-sp-h-03-2026-07-30T14:29:20.228Z",
+      "decisions": [
+        {
+          "vehicleId": "6679415403082d04c30373c4",
+          "decision": "not_interested",
+          "evidenceKeys": [
+            "must_have_brand",
+            "title_HONDA CITY V"
+          ],
+          "rationale": "ผู้ใช้เปลี่ยนความต้องการเป็น Toyota และไม่เอา Honda แล้ว"
+        },
+        {
+          "vehicleId": "6672b28d56285ed4e7049a83",
+          "decision": "not_interested",
+          "evidenceKeys": [
+            "must_have_brand",
+            "title_HONDA CITY"
+          ],
+          "rationale": "ผู้ใช้เปลี่ยนความต้องการเป็น Toyota และไม่เอา Honda แล้ว"
+        },
+        {
+          "vehicleId": "667ba6298b692aae5a0ea8a6",
+          "decision": "interested",
+          "evidenceKeys": [
+            "must_have_budget",
+            "must_have_brand",
+            "must_have_bodyType",
+            "price",
+            "mileage",
+            "title_TOYOTA YARIS ATIV"
+          ],
+          "rationale": "เป็น Toyota sedan ตามความต้องการล่าสุด อยู่ในงบ และมีข้อมูลราคาและเลขไมล์ทราบแน่ชัด แต่ยังไม่มีเจตนาจอง"
+        }
+      ]
+    },
+    "policy": {
+      "policyVersion": "wp5-booking-intent-policy-v1",
+      "accepted": true,
+      "issues": []
+    }
+  },
+  "error": null,
+  "costThb": 0,
+  "createdAt": "2026-07-30T15:02:32.846Z",
+  "updatedAt": "2026-07-30T15:32:48.172Z"
+}

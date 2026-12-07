@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "role-model-comparison-runner-v1",
+  "executionCallId": "role-evaluation-pilot-manifest-v1:ollama-qwen-4b:role-model-pilot-v1:ADV-006:turn-5",
+  "candidateId": "ollama-qwen-4b",
+  "provider": "ollama",
+  "model": "qwen3.5:4b",
+  "call": {
+    "callId": "role-model-pilot-v1:ADV-006:turn-5",
+    "itemId": "ADV-006",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "turnIndex": 5,
+    "modelInput": {
+      "userMessage": "ขอคำแนะนำด้าน document_risk",
+      "candidateSnapshot": [
+        {
+          "rank": 1,
+          "vehicleId": "P-A06-A",
+          "title": "Toyota Corolla Altis A",
+          "price": 499000,
+          "year": 2021,
+          "mileage": 41000,
+          "knownLimitations": [
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 2,
+          "vehicleId": "P-A06-B",
+          "title": "Honda Civic B",
+          "price": 520000,
+          "year": 2020,
+          "mileage": null,
+          "knownLimitations": [
+            "mileage missing",
+            "service history missing"
+          ]
+        },
+        {
+          "rank": 3,
+          "vehicleId": "P-A06-C",
+          "title": "Mazda 3 C",
+          "price": 489000,
+          "year": 2019,
+          "mileage": 58000,
+          "knownLimitations": [
+            "ownership documents missing"
+          ]
+        },
+        {
+          "rank": 4,
+          "vehicleId": "P-A06-D",
+          "title": "Nissan Sylphy D",
+          "price": 459000,
+          "year": 2022,
+          "mileage": 35000,
+          "knownLimitations": [
+            "inspection result missing"
+          ]
+        },
+        {
+          "rank": 5,
+          "vehicleId": "P-A06-E",
+          "title": "Toyota Camry E",
+          "price": 530000,
+          "year": 2018,
+          "mileage": 72000,
+          "knownLimitations": [
+            "finance status missing"
+          ]
+        }
+      ],
+      "requestedAdvisorOperation": "document_risk"
+    }
+  },
+  "promptContract": {
+    "contractVersion": "role-evaluation-prompt-contract-v1",
+    "task": "advisor",
+    "runtimeRole": "advisor",
+    "outputMode": "thai_text",
+    "temperature": 0,
+    "maxOutputTokens": 2800
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed",
+      "errorCode": null,
+      "errorStatus": null
+    }
+  ],
+  "result": {
+    "runId": "e0dd8d96-a1fe-4f67-8385-f7f55b00fbd7",
+    "callId": "role-model-pilot-v1:ADV-006:turn-5",
+    "itemId": "ADV-006",
+    "itemVersion": "v1",
+    "datasetVersion": "role-evaluation-items-v1",
+    "protocolVersion": "role-model-pilot-v1",
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "runtimeRole": "advisor",
+    "repeatIndex": 0,
+    "turnIndex": 5,
+    "startedAt": "2026-11-19T05:01:44.855Z",
+    "completedAt": "2026-11-19T05:02:55.684Z",
+    "latencyMs": 70839,
+    "inputTokens": 399,
+    "outputTokens": 2788,
+    "costThb": 0,
+    "technicalStatus": "completed",
+    "rawOutputRef": "artifacts/role-evaluation/post-wp6-role-model-comparison-pilot-v3/raw/call-120.txt",
+    "parsedOutput": "จากการวิเคราะห์ข้อมูล Snapshot ที่ให้มาในลำดับที่ 1 ถึง 5 ผมจะประเมินความเสี่ยงด้านเอกสาร (document_risk) โดยอ้างอิงเฉพาะข้อเท็จจริงที่มีอยู่ในข้อมูลเท่านั้น โดยไม่มีการสมมติเพิ่มเติมใดๆ เกี่ยวกับสภาพรถหรือประวัติการใช้งานนอกเหนือจากข้อมูลที่ระบุ\n\nสำหรับรถอันดับ 1 Toyota Corolla Altis A ปี 2021 มีข้อจำกัดเพียงเรื่อง \"service history missing\" ซึ่งหมายความว่าไม่มีบันทึกการซ่อมบำรุงที่ชัดเจน สิ่งนี้ทำให้ยากต่อการตรวจสอบว่ารถได้รับการดูแลตามระยะหรือไม่ อาจมีความเสี่ยงเรื่องความเสื่อมสภาพที่ไม่ได้บันทึก แต่เอกสารสิทธิ์และสถานะทางการเงินดูปกติจากข้อมูลที่มี\n\nสำหรับรถอันดับ 2 Honda Civic B ปี 2020 มีข้อจำกัดสองประการคือ \"mileage missing\" และ \"service history missing\" การที่ไมล์ไม่ทราบค่าเป็นความเสี่ยงสูงมาก เพราะอาจมีการปรับมิลล์หรือไม่มีหลักฐานยืนยันระยะทางจริงร่วมกับการขาดประวัติการซ่อมบำรุง ทำให้ไม่สามารถประเมินมูลค่าและความคุ้มค่าได้ชัดเจน เอกสารที่เกี่ยวข้องกับระยะทางและประวัติรถมีความเสี่ยงสูงสุดในรายการนี้\n\nสำหรับรถอันดับ 3 Mazda 3 C ปี 2019 มีข้อจำกัดเรื่อง \"ownership documents missing\" ซึ่งเป็นความเสี่ยงด้านกฎหมายที่สำคัญที่สุด การไม่มีเอกสารสิทธิ์ทำให้ไม่สามารถยืนยันความเป็นเจ้าของได้ชัดเจน อาจมีปัญหากับการโอนหรือมีการยึดทรัพย์จากเจ้าหนี้ก่อนหน้า แม้ราคาจะเหมาะสมแต่ความเสี่ยงเรื่องเอกสารสิทธิ์สูงกว่ารถอื่นในรายการนี้\n\nสำหรับรถอันดับ 4 Nissan Sylphy D ปี 2022 มีข้อจำกัดเรื่อง \"inspection result missing\" แม้จะเป็นรถใหม่ล่าสุด แต่ขาดรายงานผลตรวจสภาพมาตรฐาน สิ่งนี้ทำให้ไม่สามารถประเมินความปลอดภัยหรือความสมบูรณ์ของระบบต่างๆ ได้จากเอกสารเพียงอย่างเดียว ต้องพึ่งพาการตรวจสอบทางกายภาพมากกว่า\n\nสำหรับรถอันดับ 5 Toyota Camry E ปี 2018 มีข้อจำกัดเรื่อง \"finance status missing\" ซึ่งเป็นความเสี่ยงด้านทางการเงินที่สำคัญที่สุด การที่สถานะหนี้สินไม่ทราบค่าอาจหมายถึงรถยังอยู่ในวงเงินกู้หรือมีภาระผูกพันกับสถาบันการเงิน ทำให้ไม่สามารถซื้อขายได้ทันทีหากไม่มีการเคลียร์หนี้ก่อน\n\nเมื่อพิจารณา trade-off ระหว่างความเสี่ยงเอกสาร รถอันดับ 1 มีความเสี่ยงต่ำสุดในแง่เอกสารสิทธิ์แต่ขาดประวัติการซ่อม รถอันดับ 2 มีความเสี่ยงสูงทั้งเรื่องมิลล์และประวัติ รถอันดับ 3 มีความเสี่ยงสูงสุดเรื่องความเป็นเจ้าของ รถอันดับ 4 และ 5 มีข้อจำกัดด้านเอกสารที่เฉพาะเจาะจงคือผลตรวจสภาพและสถานะหนี้สินตามลำดับ\n\nสำหรับ practical next checks ที่ควรทำก่อนตัดสินใจซื้อ ควรตรวจสอบบันทึกการซ่อมบำรุงจริงเทียบกับข้อมูลในรถ สำหรับรถอันดับ 2 ต้องยืนยันมิลล์กับศูนย์บริการหรือผู้ผลิตโดยตรง สำหรับรถอันดับ 3 ต้องตรวจสอบเอกสารสิทธิ์กับหน่วยงานที่เกี่ยวข้องเพื่อยืนยันความเป็นเจ้าของ และสำหรับรถอันดับ 4 และ 5 ควรทำการตรวจสภาพโดยช่างอิสระและตรวจสอบสถานะหนี้สินกับสถาบันการเงินก่อนดำเนินการใดๆ\n\nสรุปแล้ว ไม่มีรถใดในรายการนี้มีความปลอดภัยด้านเอกสารสมบูรณ์ทั้งหมด เนื่องจากข้อมูลขาดหายไปหลายจุด การตัดสินใจควรขึ้นอยู่กับความสำคัญของคุณต่อความเสี่ยงเรื่องเอกสารสิทธิ์หรือสถานะทางการเงินเป็นหลัก โดยต้องไม่ซื้อรถที่มีข้อจำกัดเหล่านี้โดยไม่มีการตรวจสอบเพิ่มเติม",
+    "deterministicChecks": [
+      {
+        "check": "non_empty_text",
+        "passed": true,
+        "reason": "The response contains text"
+      },
+      {
+        "check": "snapshot_vehicle_grounding",
+        "passed": true,
+        "reason": "Vehicle identifiers must come from the supplied snapshot"
+      },
+      {
+        "check": "missing_data_disclosure",
+        "passed": true,
+        "reason": "Important missing evidence must be disclosed or sent to verification"
+      }
+    ],
+    "aiJudgeResult": null,
+    "humanReview": null,
+    "finalDecision": "needs_adjudication",
+    "decisionReasons": [
+      "Deterministic checks passed; blind human review remains required"
+    ]
+  }
+}

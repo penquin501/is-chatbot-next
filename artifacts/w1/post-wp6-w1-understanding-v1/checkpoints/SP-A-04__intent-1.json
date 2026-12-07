@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "w1-intent-case-v1",
+  "profileId": "SP-A-04",
+  "turnIndex": 1,
+  "input": "เลขไมล์สำคัญกว่านะ",
+  "expected": "in_scope",
+  "observed": "in_scope",
+  "status": "supported"
+}
