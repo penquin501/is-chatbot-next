@@ -45,3 +45,6 @@ supabase/.temp/
 
 # thesis document files
 paper/รูปเล่ม IS/
+
+# data files
+data/
