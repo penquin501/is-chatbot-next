@@ -42,3 +42,6 @@ next-env.d.ts
 
 # Supabase CLI temp files (contain secrets)
 supabase/.temp/
+
+# thesis document files
+paper/รูปเล่ม IS/
