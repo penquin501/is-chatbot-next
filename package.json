@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test:qa-auto": "node scripts/run-qa-additional-auto.mjs"
   },
   "dependencies": {
     "@ai-sdk/langchain": "^2.0.122",

@@ -1,3 +1,11 @@
+# is-chatbot-next
+
+This repository contains the IS prototype for a conversational used-car recommendation system.
+
+**Resuming project work?** Start with [PROJECT_HANDOFF.md](./PROJECT_HANDOFF.md) for the latest owner decisions, verified progress, remaining QA/RC/Dashboard/Deploy work, and recommended order. Detailed project tracker and session handoff are on `feat/used-car-recommendation`.
+
+The original Next.js starter instructions follow.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

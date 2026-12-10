@@ -18,7 +18,7 @@ import { toUIMessageStream } from '@ai-sdk/langchain'
 import { createUIMessageStreamResponse, UIMessage } from 'ai'
 import { PostgresChatMessageHistory } from '@langchain/community/stores/message/postgres'
 import { Pool } from 'pg'
-import { v4 as uuidv4 } from 'uuid' // 👈 1. Import UUID
+import { randomUUID } from 'node:crypto'
 
 import { BaseMessage, AIMessage, HumanMessage, SystemMessage, MessageContent } from '@langchain/core/messages'
 import { trimMessages } from '@langchain/core/messages'
@@ -152,7 +152,7 @@ export async function POST(req: NextRequest) {
         // สร้าง ID ชั่วคราวสำหรับ session ใหม่ทันที ไม่ต้องรอ DB
         // ===============================================
         const isNewSession = !sessionId
-        const currentSessionId = sessionId || uuidv4()
+        const currentSessionId = sessionId || randomUUID()
 
         // ===============================================
         // Step 2: ดึงข้อมูลที่จำเป็นล่วงหน้า (ทำพร้อมกัน)

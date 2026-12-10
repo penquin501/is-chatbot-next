@@ -3,7 +3,7 @@ import { ChatOpenAI } from "@langchain/openai"
 import { ChatPromptTemplate } from "@langchain/core/prompts"
 import { tool } from "@langchain/core/tools"
 import { ToolMessage } from "@langchain/core/messages"
-import { toUIMessageStream } from "@ai-sdk/langchain"
+import { convertModelMessages, toUIMessageStream } from "@ai-sdk/langchain"
 import {
     createUIMessageStreamResponse,
     UIMessage,
@@ -53,7 +53,8 @@ export async function POST(req: NextRequest) {
         const { messages }: { messages: UIMessage[] } = await req.json()
 
         // แปลง UIMessage จาก Vercel AI SDK ให้เป็นรูปแบบที่ LangChain Core เข้าใจ
-        const coreMessages = await convertToModelMessages(messages)
+        const modelMessages = await convertToModelMessages(messages)
+        const coreMessages = convertModelMessages(modelMessages)
 
         const prompt = ChatPromptTemplate.fromMessages([
             [
